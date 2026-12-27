@@ -105,6 +105,18 @@ function _pi_split(x::Term)
     return (m, rest)
 end
 
+# sin(kπ) for k a multiple of 1/4 or 1/6, else nothing
+function _sinpi_exact(k::Q)
+    denominator(k) in (1, 2, 3, 4, 6) || return nothing
+    k = mod(k, 2)
+    neg = k >= 1
+    neg && (k -= 1)
+    2k > 1 && (k = 1 - k)
+    v = iszero(k) ? ZERO : k == Q(1, 2) ? ONE : k == Q(1, 6) ? HALF :
+        _mul((HALF, _pow(Num(k == Q(1, 4) ? 2 : 3), HALF)))
+    return neg ? _mul((MONE, v)) : v
+end
+
 function _sin(x::Term)::Term
     x == ZERO && return ZERO
     s = _pi_split(x)
@@ -122,6 +134,8 @@ function _sin(x::Term)::Term
         if denominator(k) == 2
             return isodd(div(numerator(k) - 1, 2)) ? MONE : ONE
         end
+        v = _sinpi_exact(k)
+        v === nothing || return v
     end
     x isa Fn && x.head === :asin && return x.args[1]
     _looks_negative(x) && return _mul((MONE, _sin(_mul((MONE, x)))))
@@ -143,6 +157,8 @@ function _cos(x::Term)::Term
     k = _pi_multiple(x)
     if k !== nothing
         _isint(k) && return iseven(numerator(k)) ? ONE : MONE
+        v = _sinpi_exact(k + Q(1, 2))
+        v === nothing || return v
         denominator(k) == 2 && return ZERO
     end
     x isa Fn && x.head === :acos && return x.args[1]
@@ -298,6 +314,7 @@ end
 Base.exp(x::Term) = _exp(x)
 Base.log(x::Term) = _log(x)
 Base.log(b::Number, x::Term) = _log(x) / _log(toterm(b))
+Base.log(::Irrational{:ℯ}, x::Term) = _log(x)
 Base.log(b::Term, x::Number) = _log(toterm(x)) / _log(b)
 Base.log(b::Term, x::Term) = _log(x) / _log(b)
 Base.sqrt(x::Term) = _pow(x, HALF)

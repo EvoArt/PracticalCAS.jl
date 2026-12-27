@@ -7,9 +7,10 @@
 #   4. each square-free part is split by finding factors linear in some
 #      variable (candidates from the divisors of the leading and trailing
 #      coefficients), quadratics whose discriminant is a perfect square, and
-#      polynomials in x^k for k > 1.
-# Irreducible univariate polynomials of degree ≥ 3 without rational roots are
-# returned whole unless they split this way; full Zassenhaus is on the roadmap.
+#      polynomials in x^k for k > 1;
+#   5. in one variable, factors of any degree by recombining the numerical roots
+#      (each checked by exact division), which is complete unless there are very
+#      many roots.
 
 function yun(p::MP, v::Int)
     out = Pair{MP,Int}[]
@@ -175,6 +176,10 @@ function _split_sqfree(p::MP)
             end
         end
     end
+    if length(vs) == 1
+        r = _split_roots(p, v)
+        r === nothing || return vcat([r[1]], _split_sqfree(r[2]))
+    end
     # other variables, if any, may expose a split
     for w in vs
         w == v && continue
@@ -183,6 +188,67 @@ function _split_sqfree(p::MP)
         r !== nothing && return r
     end
     return [p]
+end
+
+# A factor of lowest degree of the square-free p, a polynomial in v alone with integer
+# coefficients, and the cofactor; nothing when p is irreducible. A factor over ℤ is
+# a∏(v - rᵢ) over some of the roots, scaled by the leading coefficient a of p, so try the
+# sets of roots (closed under conjugation) whose product has integer coefficients.
+function _split_roots(p::MP, v::Int; maxsets::Int = 100_000)
+    cs = BigInt[numerator(iszero(c) ? Q(0) : constval(c)) for c in coeffs(p, v)]
+    d = length(cs) - 1
+    d >= 4 || return nothing                    # rational roots have been tried
+    return setprecision(BigFloat, 256 + 8d + 4ndigits(maximum(abs, cs); base = 2)) do
+        dcs = BigInt[k * cs[k+1] for k in 1:d]
+        atoms = Vector{BigFloat}[]              # monic real factors, constant first
+        for z0 in _numroots(ComplexF64.(cs ./ maximum(abs, cs)))
+            z = Complex{BigFloat}(z0)
+            for _ in 1:60                       # Newton; the roots are simple
+                dz = evalpoly(z, cs) / evalpoly(z, dcs)
+                isfinite(abs(dz)) || return nothing
+                z -= dz
+                abs(dz) <= 1e-60 * max(abs(z), 1) && break
+            end
+            if abs(imag(z)) <= 1e-40 * max(abs(z), 1)
+                push!(atoms, [-real(z), big(1.0)])
+            elseif imag(z) > 0
+                push!(atoms, [abs2(z), -2real(z), big(1.0)])
+            end
+        end
+        sum(a -> length(a) - 1, atoms) == d || return nothing
+        tried = 0
+        found = nothing
+        function visit(i, f, left)              # add atoms from i on, `left` degrees to go
+            found === nothing && tried < maxsets || return
+            if left == 0
+                tried += 1
+                g = cs[end] .* f
+                all(c -> abs(c - round(c)) <= 1e-20 * max(abs(c), 1), g) || return
+                q = MP(p.nv)
+                for (k, c) in enumerate(g)
+                    q = q + scale(mpvar(p.nv, v)^(k - 1), Q(round(BigInt, c)))
+                end
+                q = mpnormalize(scale(q, inv(qcontent(q))))
+                r = divexact(p, q)
+                r === nothing || (found = (q, mpnormalize(r)))
+                return
+            end
+            for j in i:length(atoms)
+                length(atoms[j]) - 1 <= left && visit(j + 1, _convolve(f, atoms[j]), left - length(atoms[j]) + 1)
+            end
+        end
+        for m in 1:d÷2
+            visit(1, [big(1.0)], m)
+        end
+        return found
+    end
+end
+function _convolve(a, b)
+    c = zeros(eltype(a), length(a) + length(b) - 1)
+    for i in eachindex(a), j in eachindex(b)
+        c[i+j-1] += a[i] * b[j]
+    end
+    return c
 end
 
 function _split_quadratic(p::MP, v::Int)

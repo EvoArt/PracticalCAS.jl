@@ -28,14 +28,30 @@ assumptions.
 """
 abstract type Cond end
 
+"""
+    Rel(op, lhs, rhs)
+
+The condition `lhs op rhs`, with `op` one of `:<`, `:<=`, `:>`, `:>=`, `:(==)`, `:!=`.
+Built by comparing terms: `x < 1`, or [`eq`](@ref) and [`neq`](@ref).
+"""
 struct Rel <: Cond
     op::Symbol
     lhs::Term
     rhs::Term
 end
+"""
+    And(args)
+
+All of the conditions `args` hold. Built with `a & b`.
+"""
 struct And <: Cond
     args::Vector{Cond}
 end
+"""
+    Or(args)
+
+At least one of the conditions `args` holds. Built with `a | b`.
+"""
 struct Or <: Cond
     args::Vector{Cond}
 end
@@ -71,7 +87,7 @@ The conditions `a == b` and `a ≠ b` (Julia's `==` on terms is structural
 equality and returns a `Bool`).
 """
 eq(a, b) = _rel(:(==), toterm(a), toterm(b))
-neq(a, b) = _rel(:!=, toterm(a), toterm(b))
+@doc (@doc eq) neq(a, b) = _rel(:!=, toterm(a), toterm(b))
 
 const _NEGOP = Dict(:< => :>=, :<= => :>, :> => :<=, :>= => :<, :(==) => :!=, :!= => :(==))
 const _FLIPOP = Dict(:< => :>, :<= => :>=, :> => :<, :>= => :<=, :(==) => :(==), :!= => :!=)

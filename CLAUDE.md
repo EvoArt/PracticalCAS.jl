@@ -21,9 +21,17 @@ even a test suite counts). Test through either:
   `julia --project -e 'using Pkg; Pkg.test()'` in an `sbatch` job. Use a private
   directory (`~/pcas`); `~/pprob` belongs to PracticalProbability sessions.
 
-Precompilation runs an integration workload (`src/calculus/precompile.jl`,
-about 100 s); export `PRACTICALCAS_FAST_PRECOMPILE=1` in test jobs while
+Precompilation runs a workload (`src/precompile.jl`, about 2 min) so that first calls are
+fast; give a new feature with a slow first call an example there. Export `PRACTICALCAS_FAST_PRECOMPILE=1` in test jobs while
 iterating to skip it.
+
+Tests: beside a file for each layer, `properties.jl` (random expressions, seeded),
+`interface.jl` (exports, input types, errors, display), `theory.jl` (models against
+simulation), `numeric.jl` (finite differences, quadrature, Runge–Kutta) and `reference.jl`,
+which compares with stored answers from Mathematica (`test/reference/wolfram.py` writes
+them, on a machine that has it) and SymPy/mpmath (`sympy_cases.py`). To add a reference
+problem, add it to a script and run it. `reference/unsolved.txt` lists the problems left
+unevaluated: anything else that isn't solved, or a wrong value, fails.
 
 ## Layout and layering
 

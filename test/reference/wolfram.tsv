@@ -1,0 +1,582 @@
+# written by wolfram.py; answers from Wolfram Language 14.0.0 for Microsoft Windows (64-bit) (December 13, 2023)
+# at x = 7//10, y = 13//10, a = 6//5, b = 3//5, c = 17//10, r = 4//5, K = 5//2, n = 2//5, t = 11//10, p = 3//10, s = 1//5, V = 2, G = 3
+antiderivatives	list	between(integrate(x^5 - 3*x^2 + 1//2, x), x, 1//3, 7//10)	-0.10325008664837677 0.
+antiderivatives	list	between(integrate(1/x, x), x, 1//3, 7//10)	0.7419373447293773 0.
+antiderivatives	list	between(integrate(1/(x^2+1), x), x, 1//3, 7//10)	0.28897540999256643 0.
+antiderivatives	list	between(integrate(1/(x^2-4), x), x, 1//3, 7//10)	-0.09860381798039485 0.
+antiderivatives	list	between(integrate(1/(x^3+1), x), x, 1//3, 7//10)	0.31918848542902295 0.
+antiderivatives	list	between(integrate(1/(x^4+1), x), x, 1//3, 7//10)	0.3377232397779774 0.
+antiderivatives	list	between(integrate(1/(x^4+x^2+1), x), x, 1//3, 7//10)	0.2723658863310004 0.
+antiderivatives	list	between(integrate(1/(x^6+1), x), x, 1//3, 7//10)	0.35565724629715123 0.
+antiderivatives	list	between(integrate(x/(x^2+2*x+5), x), x, 1//3, 7//10)	0.02978024154285453 0.
+antiderivatives	list	between(integrate((x^3+1)/(x^2+3*x+2), x), x, 1//3, 7//10)	0.11112183280600288 0.
+antiderivatives	list	between(integrate(x^4/(x^2+1)^2, x), x, 1//3, 7//10)	0.018102880536877433 0.
+antiderivatives	list	between(integrate(1/(x^2+1)^3, x), x, 1//3, 7//10)	0.18336555353213202 0.
+antiderivatives	list	between(integrate(1/(x*(x+1)^2), x), x, 1//3, 7//10)	0.3372264602366349 0.
+antiderivatives	list	between(integrate((2*x+3)/(x^2+x+1)^2, x), x, 1//3, 7//10)	0.47340773871844566 0.
+antiderivatives	list	between(integrate(1/(x^5+x), x), x, 1//3, 7//10)	0.6912068624956835 0.
+antiderivatives	list	between(integrate(1/(x^2-2), x), x, 1//3, 7//10)	-0.21383576043331595 0.
+antiderivatives	list	between(integrate(1/(x^3+x+1), x), x, 1//3, 7//10)	0.2222349972643755 0.
+antiderivatives	list	between(integrate(x^2/(x^6+4), x), x, 1//3, 7//10)	0.025221876741388677 0.
+antiderivatives	list	between(integrate(exp(-2*x), x), x, 1//3, 7//10)	0.13341007754549278 0.
+antiderivatives	list	between(integrate(x*exp(x), x), x, 1//3, 7//10)	0.3262824711495834 0.
+antiderivatives	list	between(integrate(x^3*exp(-x), x), x, 1//3, 7//10)	0.03215319702329271 0.
+antiderivatives	list	between(integrate(exp(-x^2), x), x, 1//3, 7//10)	0.2792971469710581 0.
+antiderivatives	list	between(integrate(x*exp(-x^2), x), x, 1//3, 7//10)	0.14110646131497687 0.
+antiderivatives	list	between(integrate(x^2*exp(-x^2), x), x, 1//3, 7//10)	0.07436922165671174 0.
+antiderivatives	list	between(integrate(exp(x^2), x), x, 1//3, 7//10)	0.48720239213134725 0.
+antiderivatives	list	between(integrate(exp(x)/x, x), x, 1//3, 7//10)	1.2229993035954463 0.
+antiderivatives	list	between(integrate(exp(x)*sin(x), x), x, 1//3, 7//10)	0.3096243788103801 0.
+antiderivatives	list	between(integrate(x*exp(x)*sin(x), x), x, 1//3, 7//10)	0.16937969377652792 0.
+antiderivatives	list	between(integrate(exp(-x)*cos(3*x), x), x, 1//3, 7//10)	0.011499300960647439 0.
+antiderivatives	list	between(integrate(1/(1+exp(x)), x), x, 1//3, 7//10)	0.13711952580395056 0.
+antiderivatives	list	between(integrate(exp(x)/(1+exp(2*x)), x), x, 1//3, 7//10)	0.16082273365600916 0.
+antiderivatives	list	between(integrate(1/(1+exp(-x))^2, x), x, 1//3, 7//10)	0.14392957515686466 0.
+antiderivatives	list	between(integrate(exp(2*x)/(1+exp(x)), x), x, 1//3, 7//10)	0.3885931415216709 0.
+antiderivatives	list	between(integrate(exp(sqrt(x)), x), x, 1//3, 7//10)	0.7515547581488514 0.
+antiderivatives	list	between(integrate(1/(exp(x)+exp(-x)), x), x, 1//3, 7//10)	0.16082273365600916 0.
+antiderivatives	list	between(integrate(exp(1/x)/x^2, x), x, 1//3, 7//10)	15.912803039589571 0.
+antiderivatives	list	between(integrate((1+x)*exp(x)*log(x), x), x, 1//3, 7//10)	-0.6098398894090123 0.
+antiderivatives	list	between(integrate(2^x, x), x, 1//3, 7//10)	0.5259831577516857 0.
+antiderivatives	list	between(integrate(x*2^x, x), x, 1//3, 7//10)	0.2758382623648539 0.
+antiderivatives	list	between(integrate(log(x), x), x, 1//3, 7//10)	-0.2501350312010761 0.
+antiderivatives	list	between(integrate(x*log(x), x), x, 1//3, 7//10)	-0.12107356745009445 0.
+antiderivatives	list	between(integrate(log(x)^2, x), x, 1//3, 7//10)	0.18700565307488007 0.
+antiderivatives	list	between(integrate(log(x)/x, x), x, 1//3, 7//10)	-0.539865972589442 0.
+antiderivatives	list	between(integrate(log(x)/x^2, x), x, 1//3, 7//10)	-1.2148726603775686 0.
+antiderivatives	list	between(integrate(1/(x*log(x)), x), x, 1//3, 7//10)	-1.1249782607754222 0.
+antiderivatives	list	between(integrate(log(x^2+1), x), x, 1//3, 7//10)	0.08864059873601485 0.
+antiderivatives	list	between(integrate(x^2*log(x+1), x), x, 1//3, 7//10)	0.04502896686973862 0.
+antiderivatives	list	between(integrate(log(x+1)/x^2, x), x, 1//3, 7//10)	0.6039970248140872 0.
+antiderivatives	list	between(integrate(log(x+sqrt(x^2+1)), x), x, 1//3, 7//10)	0.1811535379946524 0.
+antiderivatives	list	between(integrate(x^3*log(x)^2, x), x, 1//3, 7//10)	0.020037690201254673 0.
+antiderivatives	list	between(integrate(log(1+sqrt(x)), x), x, 1//3, 7//10)	0.19742273786477385 0.
+antiderivatives	list	between(integrate(sin(x)^2, x), x, 1//3, 7//10)	0.09156335160365255 0.
+antiderivatives	list	between(integrate(sin(x)^3, x), x, 1//3, 7//10)	0.04799036840035383 0.
+antiderivatives	list	between(integrate(sin(x)^2*cos(x)^3, x), x, 1//3, 7//10)	0.0560023806681893 0.
+antiderivatives	list	between(integrate(cos(x)^4, x), x, 1//3, 7//10)	0.2093653020044493 0.
+antiderivatives	list	between(integrate(tan(x), x), x, 1//3, 7//10)	0.21146984558636925 0.
+antiderivatives	list	between(integrate(tan(x)^2, x), x, 1//3, 7//10)	0.12936816428583728 0.
+antiderivatives	list	between(integrate(tan(x)^3, x), x, 1//3, 7//10)	0.08330925207085313 0.
+antiderivatives	list	between(integrate(1/sin(x), x), x, 1//3, 7//10)	0.7746598630569642 0.
+antiderivatives	list	between(integrate(1/cos(x), x), x, 1//3, 7//10)	0.42566708251349644 0.
+antiderivatives	list	between(integrate(1/cos(x)^3, x), x, 1//3, 7//10)	0.5802511292027286 0.
+antiderivatives	list	between(integrate(1/(2+cos(x)), x), x, 1//3, 7//10)	0.12804174291875217 0.
+antiderivatives	list	between(integrate(1/(1+sin(x)), x), x, 1//3, 7//10)	0.24682484268035199 0.
+antiderivatives	list	between(integrate(sin(x)/(1+cos(x)^2), x), x, 1//3, 7//10)	0.10417268372035886 0.
+antiderivatives	list	between(integrate(1/(3+5*sin(x)), x), x, 1//3, 7//10)	0.06768719225315291 0.
+antiderivatives	list	between(integrate(x*sin(x), x), x, 1//3, 7//10)	0.09661910811397613 0.
+antiderivatives	list	between(integrate(x^2*cos(2*x), x), x, 1//3, 7//10)	0.043818614054766225 0.
+antiderivatives	list	between(integrate(x*sin(x)^2, x), x, 1//3, 7//10)	0.050789351131308155 0.
+antiderivatives	list	between(integrate(sin(2*x)*cos(3*x), x), x, 1//3, 7//10)	-0.005984065587482544 0.
+antiderivatives	list	between(integrate(sin(x)/x, x), x, 1//3, 7//10)	0.3499396731864229 0.
+antiderivatives	list	between(integrate(cos(x)/x, x), x, 1//3, 7//10)	0.6495608247910507 0.
+antiderivatives	list	between(integrate(sin(log(x)), x), x, 1//3, 7//10)	-0.22594326584437138 0.
+antiderivatives	list	between(integrate(x/cos(x)^2, x), x, 1//3, 7//10)	0.26271417090092786 0.
+antiderivatives	list	between(integrate(sin(x)/(sin(x)+cos(x)), x), x, 1//3, 7//10)	0.1322268072047035 0.
+antiderivatives	list	between(integrate(sin(sqrt(x)), x), x, 1//3, 7//10)	0.23971094592119496 0.
+antiderivatives	list	between(integrate(sin(x)*exp(cos(x)), x), x, 1//3, 7//10)	0.4240473490992365 0.
+antiderivatives	list	between(integrate(1/(1+tan(x)), x), x, 1//3, 7//10)	0.23443985946196316 0.
+antiderivatives	list	between(integrate(atan(x), x), x, 1//3, 7//10)	0.17355018812379455 0.
+antiderivatives	list	between(integrate(x*atan(x), x), x, 1//3, 7//10)	0.09290720213849253 0.
+antiderivatives	list	between(integrate(asin(x), x), x, 1//3, 7//10)	0.20083307908170814 0.
+antiderivatives	list	between(integrate(x*asin(x), x), x, 1//3, 7//10)	0.1086099889451312 0.
+antiderivatives	list	between(integrate(atan(x)/x^2, x), x, 1//3, 7//10)	0.688015542356378 0.
+antiderivatives	list	between(integrate(asin(x)^2, x), x, 1//3, 7//10)	0.11572570943280866 0.
+antiderivatives	list	between(integrate(atan(sqrt(x)), x), x, 1//3, 7//10)	0.22694575585916568 0.
+antiderivatives	list	between(integrate(x^2*atan(x), x), x, 1//3, 7//10)	0.05160855876364974 0.
+antiderivatives	list	between(integrate(acos(x), x), x, 1//3, 7//10)	0.3751255740764206 0.
+antiderivatives	list	between(integrate(sqrt(x), x), x, 1//3, 7//10)	0.26214128589598507 0.
+antiderivatives	list	between(integrate(sqrt(1-x^2), x), x, 1//3, 7//10)	0.3105954483136381 0.
+antiderivatives	list	between(integrate(sqrt(x^2+1), x), x, 1//3, 7//10)	0.4141555622416516 0.
+antiderivatives	list	between(integrate(1/sqrt(x^2+1), x), x, 1//3, 7//10)	0.32521641584509736 0.
+antiderivatives	list	between(integrate(1/sqrt(1-x^2), x), x, 1//3, 7//10)	0.43556058715663115 0.
+antiderivatives	list	between(integrate(x^2/sqrt(1-x^2), x), x, 1//3, 7//10)	0.12496513884299304 0.
+antiderivatives	list	between(integrate(x*sqrt(x+1), x), x, 1//3, 7//10)	0.23483381328211894 0.
+antiderivatives	list	between(integrate(1/(x*sqrt(x+1)), x), x, 1//3, 7//10)	0.6080858403563938 0.
+antiderivatives	list	between(integrate(sqrt(x^2+2*x+3), x), x, 1//3, 7//10)	0.7608223131540849 0.
+antiderivatives	list	between(integrate(x^3/sqrt(x^2+1), x), x, 1//3, 7//10)	0.049291271327359776 0.
+antiderivatives	list	between(integrate(1/(1+sqrt(x)), x), x, 1//3, 7//10)	0.2142148651595961 0.
+antiderivatives	list	between(integrate(sqrt(x)/(1+x), x), x, 1//3, 7//10)	0.17242034353097108 0.
+antiderivatives	list	between(integrate(1/(x^2*sqrt(x^2+1)), x), x, 1//3, 7//10)	1.4184840007778503 0.
+antiderivatives	list	between(integrate(sqrt((1-x)/(1+x)), x), x, 1//3, 7//10)	0.20689438842885277 0.
+antiderivatives	list	between(integrate(1/(x^(1//2)+x^(1//3)), x), x, 1//3, 7//10)	0.24410284188997833 0.
+antiderivatives	list	between(integrate((x+1)^(1//3), x), x, 1//3, 7//10)	0.4210486534091457 0.
+antiderivatives	list	between(integrate(1/(1-x^2)^(3//2), x), x, 1//3, 7//10)	0.6266426682263331 0.
+antiderivatives	list	between(integrate(x*(1+x^2)^(5//2), x), x, 1//3, 7//10)	0.3702747426160238 0.
+antiderivatives	list	between(integrate(sqrt(1+exp(x)), x), x, 1//3, 7//10)	0.6005822995432759 0.
+antiderivatives	list	between(integrate(sinh(x), x), x, 1//3, 7//10)	0.19909713780100363 0.
+antiderivatives	list	between(integrate(cosh(x)^2, x), x, 1//3, 7//10)	0.4801190934434564 0.
+antiderivatives	list	between(integrate(tanh(x), x), x, 1//3, 7//10)	0.17271398973304553 0.
+antiderivatives	list	between(integrate(x*sinh(x), x), x, 1//3, 7//10)	0.10755120341496362 0.
+antiderivatives	list	between(integrate(1/cosh(x)^2, x), x, 1//3, 7//10)	0.28285503958552916 0.
+antiderivatives	list	between(integrate(1/cosh(x), x), x, 1//3, 7//10)	0.3216454673120183 0.
+antiderivatives	list	between(integrate(tanh(x)^2, x), x, 1//3, 7//10)	0.08381162708113751 0.
+antiderivatives	list	between(integrate(exp(x)*sinh(x), x), x, 1//3, 7//10)	0.34353314811416635 0.
+antiderivatives	list	between(integrate(erf(x), x), x, 1//3, 7//10)	0.1943565404737832 0.
+antiderivatives	list	between(integrate(x*erf(x), x), x, 1//3, 7//10)	0.10395583497455972 0.
+antiderivatives	list	between(integrate(exp(-x^2)*erf(x), x), x, 1//3, 7//10)	0.14529726131153547 0.
+antiderivatives	list	between(integrate(exp(-x^2)/x, x), x, 1//3, 7//10)	0.5780097078851324 0.
+antiderivatives	list	between(integrate(log(log(x+2))/(x+2), x), x, 1//3, 7//10)	-0.012279537682355644 0.
+antiderivatives	list	between(integrate(exp(a*x)*cos(b*x), x), x, 1//3, 7//10)	0.6513553725516147 0.
+antiderivatives	list	between(integrate(1/(a+b*x)^2, x), x, 1//3, 7//10)	0.16166960611405057 0.
+antiderivatives	list	between(integrate(x/(a+b*x), x), x, 1//3, 7//10)	0.12459806903417853 0.
+antiderivatives	list	between(integrate(1/(a^2+b^2*x^2), x), x, 1//3, 7//10)	0.23823075273902825 0.
+antiderivatives	list	between(integrate(x^2*exp(-a*x), x), x, 1//3, 7//10)	0.05256809300631969 0.
+antiderivatives	list	between(integrate(1/(x*(K-x)), x), x, 1//3, 7//10)	0.37093622722429603 0.
+antiderivatives	list	between(integrate(1/(r*x*(1-x/K)), x), x, 1//3, 7//10)	1.159175710075925 0.
+antiderivatives	list	between(integrate(exp(-(x-a)^2/(2*b^2)), x), x, 1//3, 7//10)	0.19254121063410465 0.
+antiderivatives	list	between(integrate(sin(a*x+b)^2, x), x, 1//3, 7//10)	0.3188912660759523 0.
+antiderivatives	list	between(integrate(log(a*x+b), x), x, 1//3, 7//10)	0.07090506963882444 0.
+antiderivatives	list	between(integrate(1/(a+b*exp(-r*x)), x), x, 1//3, 7//10)	0.22951380167034946 0.
+antiderivatives	list	between(integrate(x^a, x), x, 1//3, 7//10)	0.16684997797010118 0.
+antiderivatives	list	between(integrate(x^a*log(x), x), x, 1//3, 7//10)	-0.1052721085030389 0.
+definite integrals	list	integrate(exp(-x), x, 0, ∞)	1. 0.
+definite integrals	list	integrate(x^4*exp(-x), x, 0, ∞)	24. 0.
+definite integrals	list	integrate(exp(-x^2), x, -∞, ∞)	1.772453850905516 0.
+definite integrals	list	integrate(x^2*exp(-x^2), x, -∞, ∞)	0.886226925452758 0.
+definite integrals	list	integrate(1/(x^2+1), x, -∞, ∞)	3.141592653589793 0.
+definite integrals	list	integrate(1/(x^4+1), x, 0, ∞)	1.1107207345395915 0.
+definite integrals	list	integrate(1/x^2, x, 1, ∞)	1. 0.
+definite integrals	list	integrate(exp(-a*x)*sin(b*x), x, 0, ∞)	0.3333333333333333 0.
+definite integrals	list	integrate(x*exp(-r*x), x, 0, ∞)	1.5625 0.
+definite integrals	list	integrate(exp(-x)*cos(x), x, 0, ∞)	0.5 0.
+definite integrals	list	integrate(log(x), x, 0, 1)	-1. 0.
+definite integrals	list	integrate(x^3*log(x), x, 0, 1)	-0.0625 0.
+definite integrals	list	integrate(1/sqrt(x), x, 0, 4)	4. 0.
+definite integrals	list	integrate(1/sqrt(1-x^2), x, 0, 1)	1.5707963267948966 0.
+definite integrals	list	integrate(sqrt(4-x^2), x, -2, 2)	6.283185307179586 0.
+definite integrals	list	integrate(sin(x)^4, x, 0, toterm(π))	1.1780972450961724 0.
+definite integrals	list	integrate(1/(2+cos(x)), x, 0, toterm(π))	1.8137993642342178 0.
+definite integrals	list	integrate(1/(2+cos(x)), x, 0, 2*toterm(π))	3.6275987284684357 0.
+definite integrals	list	integrate(1/(5+4*sin(x)), x, 0, 2*toterm(π))	2.0943951023931957 0.
+definite integrals	list	integrate(x*sin(x), x, 0, toterm(π))	3.141592653589793 0.
+definite integrals	list	integrate(abs(x-1), x, 0, 3)	2.5 0.
+definite integrals	list	integrate(sin(x)/x, x, 0, ∞)	1.5707963267948966 0.
+definite integrals	list	integrate(x^2/(exp(x)+exp(-x))^0, x, 0, 2)	2.6666666666666665 0.
+definite integrals	list	integrate(1/(x^2+2*x+2), x, -∞, ∞)	3.141592653589793 0.
+definite integrals	list	integrate(x/(x^3+1), x, 0, ∞)	1.2091995761561452 0.
+definite integrals	list	integrate(exp(-x^2/(2*b^2)), x, 0, ∞)	0.7519884823893002 0.
+definite integrals	list	integrate(x^2*(1-x)^3, x, 0, 1)	0.016666666666666666 0.
+definite integrals	list	integrate(exp(-x^2+a*x), x, -∞, ∞)	2.540510240453624 0.
+definite integrals	list	integrate(1/(1+x)^3, x, 0, ∞)	0.5 0.
+definite integrals	list	integrate(tanh(x), x, -1, 2)	0.8912219168748372 0.
+definite integrals	list	integrate(erf(x), x, 0, 2)	1.4367884391671952 0.
+definite integrals	list	integrate(1/(1+exp(x)), x, 0, ∞)	0.6931471805599453 0.
+definite integrals	list	integrate(log(1+x)/x^2, x, 1, ∞)	1.3862943611198906 0.
+definite integrals	list	integrate(x^2*exp(-x)*sin(x), x, 0, ∞)	0.5 0.
+derivatives	list	nderiv(x^x, x, 1)	0.5011861886935787 0.
+derivatives	list	nderiv(x^x, x, 2)	1.4353626510390711 0.
+derivatives	list	nderiv(x^x, x, 4)	8.118103978332927 0.
+derivatives	list	nderiv(diff(x^x, y), x, 1)	0. 0.
+Taylor series	list	taylor(x^x, x, 1//2, 4)	0.7792521965961079 0.
+derivatives	list	nderiv(x^2*exp(-x)*sin(3*x), x, 1)	0.021550188227032297 0.
+derivatives	list	nderiv(x^2*exp(-x)*sin(3*x), x, 2)	-3.3920788368688273 0.
+derivatives	list	nderiv(x^2*exp(-x)*sin(3*x), x, 4)	58.67049254478379 0.
+derivatives	list	nderiv(diff(x^2*exp(-x)*sin(3*x), y), x, 1)	0. 0.
+Taylor series	list	taylor(x^2*exp(-x)*sin(3*x), x, 1//2, 4)	0.20914842366347353 0.
+derivatives	list	nderiv(log(sin(x)), x, 1)	1.1872418321266793 0.
+derivatives	list	nderiv(log(sin(x)), x, 2)	-2.4095431679515142 0.
+derivatives	list	nderiv(log(sin(x)), x, 4)	-25.19721699752486 0.
+derivatives	list	nderiv(diff(log(sin(x)), y), x, 1)	0. 0.
+Taylor series	list	taylor(log(sin(x)), x, 1//2, 4)	-0.44125704758875334 0.
+derivatives	list	nderiv(atan(x/(1+x^2)), x, 1)	0.1881849378251725 0.
+derivatives	list	nderiv(atan(x/(1+x^2)), x, 2)	-0.9034967246824328 0.
+derivatives	list	nderiv(atan(x/(1+x^2)), x, 4)	-2.5602821848341573 0.
+derivatives	list	nderiv(diff(atan(x/(1+x^2)), y), x, 1)	0. 0.
+Taylor series	list	taylor(atan(x/(1+x^2)), x, 1//2, 4)	0.43935814324209266 0.
+derivatives	list	nderiv(sqrt(1+sqrt(x)), x, 1)	0.22048375754474284 0.
+derivatives	list	nderiv(sqrt(1+sqrt(x)), x, 2)	-0.19335901271814634 0.
+derivatives	list	nderiv(sqrt(1+sqrt(x)), x, 4)	-1.5690616456691309 0.
+derivatives	list	nderiv(diff(sqrt(1+sqrt(x)), y), x, 1)	0. 0.
+Taylor series	list	taylor(sqrt(1+sqrt(x)), x, 1//2, 4)	1.3551597775386999 0.
+derivatives	list	nderiv(exp(-x^2//2)*erf(x), x, 1)	0.16970132110622993 0.
+derivatives	list	nderiv(exp(-x^2//2)*erf(x), x, 2)	-1.7855433330899337 0.
+derivatives	list	nderiv(exp(-x^2//2)*erf(x), x, 4)	9.400581087642324 0.
+derivatives	list	nderiv(diff(exp(-x^2//2)*erf(x), y), x, 1)	0. 0.
+Taylor series	list	taylor(exp(-x^2//2)*erf(x), x, 1//2, 4)	0.5305584915071162 0.
+derivatives	list	nderiv(tan(x)/x, x, 1)	0.7231151441655156 0.
+derivatives	list	nderiv(tan(x)/x, x, 2)	2.0478128242625737 0.
+derivatives	list	nderiv(tan(x)/x, x, 4)	30.77396044854332 0.
+derivatives	list	nderiv(diff(tan(x)/x, y), x, 1)	0. 0.
+Taylor series	list	taylor(tan(x)/x, x, 1//2, 4)	1.2031052810817424 0.
+derivatives	list	nderiv((x^2+1)^(1//3), x, 1)	0.35772498050548923 0.
+derivatives	list	nderiv((x^2+1)^(1//3), x, 2)	0.2869573988714535 0.
+derivatives	list	nderiv((x^2+1)^(1//3), x, 4)	0.7566278175347529 0.
+derivatives	list	nderiv(diff((x^2+1)^(1//3), y), x, 1)	0. 0.
+Taylor series	list	taylor((x^2+1)^(1//3), x, 1//2, 4)	1.1421537017500984 0.
+derivatives	list	nderiv(sinh(x)*cosh(2*x), x, 1)	5.588885252800003 0.
+derivatives	list	nderiv(sinh(x)*cosh(2*x), x, 2)	17.719063488788237 0.
+derivatives	list	nderiv(sinh(x)*cosh(2*x), x, 4)	162.50590620645227 0.
+derivatives	list	nderiv(diff(sinh(x)*cosh(2*x), y), x, 1)	0. 0.
+Taylor series	list	taylor(sinh(x)*cosh(2*x), x, 1//2, 4)	1.6307998678726143 0.
+derivatives	list	nderiv(exp(sin(x)^2), x, 1)	1.4923607546391082 0.
+derivatives	list	nderiv(exp(sin(x)^2), x, 2)	1.985441496144539 0.
+derivatives	list	nderiv(exp(sin(x)^2), x, 4)	-20.636834353985446 0.
+derivatives	list	nderiv(diff(exp(sin(x)^2), y), x, 1)	0. 0.
+Taylor series	list	taylor(exp(sin(x)^2), x, 1//2, 4)	1.5145479176696413 0.
+derivatives	list	nderiv(asin(x^2), x, 1)	1.6060157995039617 0.
+derivatives	list	nderiv(asin(x^2), x, 2)	3.744139629208473 0.
+derivatives	list	nderiv(asin(x^2), x, 4)	129.4174255732739 0.
+derivatives	list	nderiv(diff(asin(x^2), y), x, 1)	0. 0.
+Taylor series	list	taylor(asin(x^2), x, 1//2, 4)	0.5114991282381319 0.
+derivatives	list	nderiv(acos(x/2), x, 1)	-0.5337605126836238 0.
+derivatives	list	nderiv(acos(x/2), x, 2)	-0.10644796549246058 0.
+derivatives	list	nderiv(acos(x/2), x, 4)	-0.33644887430105397 0.
+derivatives	list	nderiv(diff(acos(x/2), y), x, 1)	0. 0.
+Taylor series	list	taylor(acos(x/2), x, 1//2, 4)	1.213226884749426 0.
+derivatives	list	nderiv(log(x+sqrt(1+x^2)), x, 1)	0.8192319205190405 0.
+derivatives	list	nderiv(log(x+sqrt(1+x^2)), x, 2)	-0.38487405661968344 0.
+derivatives	list	nderiv(log(x+sqrt(1+x^2)), x, 4)	1.0505548322666913 0.
+derivatives	list	nderiv(diff(log(x+sqrt(1+x^2)), y), x, 1)	0. 0.
+Taylor series	list	taylor(log(x+sqrt(1+x^2)), x, 1//2, 4)	0.6526747101438753 0.
+derivatives	list	nderiv(tanh(x)^3, x, 1)	0.6955357286740769 0.
+derivatives	list	nderiv(tanh(x)^3, x, 2)	0.6202594012984761 0.
+derivatives	list	nderiv(tanh(x)^3, x, 4)	-0.5641893419722179 0.
+derivatives	list	nderiv(diff(tanh(x)^3, y), x, 1)	0. 0.
+Taylor series	list	taylor(tanh(x)^3, x, 1//2, 4)	0.22056250027385996 0.
+derivatives	list	nderiv(a*x/(b+x), x, 1)	0.4260355029585799 0.
+derivatives	list	nderiv(a*x/(b+x), x, 2)	-0.6554392353208921 0.
+derivatives	list	nderiv(a*x/(b+x), x, 4)	-4.654006404645388 0.
+derivatives	list	nderiv(diff(a*x/(b+x), y), x, 1)	0. 0.
+Taylor series	list	taylor(a*x/(b+x), x, 1//2, 4)	0.6460437997901286 0.
+derivatives	list	nderiv(r*x*(1-x/K), x, 1)	0.352 0.
+derivatives	list	nderiv(r*x*(1-x/K), x, 2)	-0.64 0.
+derivatives	list	nderiv(r*x*(1-x/K), x, 4)	0. 0.
+derivatives	list	nderiv(diff(r*x*(1-x/K), y), x, 1)	0. 0.
+Taylor series	list	taylor(r*x*(1-x/K), x, 1//2, 4)	0.4032 0.
+derivatives	list	nderiv(a*x^2/(1+a*b*x^2), x, 1)	0.917998755718258 0.
+derivatives	list	nderiv(a*x^2/(1+a*b*x^2), x, 2)	-0.05661393019129241 0.
+derivatives	list	nderiv(a*x^2/(1+a*b*x^2), x, 4)	8.721729472259229 0.
+derivatives	list	nderiv(diff(a*x^2/(1+a*b*x^2), y), x, 1)	0. 0.
+Taylor series	list	taylor(a*x^2/(1+a*b*x^2), x, 1//2, 4)	0.4345788210508145 0.
+derivatives	list	nderiv(exp(r*(1-x/K))*x, x, 1)	1.3804330319307232 0.
+derivatives	list	nderiv(exp(r*(1-x/K))*x, x, 2)	-1.0109893050346246 0.
+derivatives	list	nderiv(exp(r*(1-x/K))*x, x, 4)	-0.22010785532602478 0.
+derivatives	list	nderiv(diff(exp(r*(1-x/K))*x, y), x, 1)	0. 0.
+Taylor series	list	taylor(exp(r*(1-x/K))*x, x, 1//2, 4)	1.245235729017531 0.
+derivatives	list	nderiv(x^y*y^x, x, 1)	1.6018530732337102 0.
+derivatives	list	nderiv(x^y*y^x, x, 2)	1.3900434567814786 0.
+derivatives	list	nderiv(x^y*y^x, x, 4)	1.1829880260373158 0.
+derivatives	list	nderiv(diff(x^y*y^x, y), x, 1)	1.9522213059937275 0.
+Taylor series	list	taylor(x^y*y^x, x, 1//2, 4)	0.7557978954093539 0.
+derivatives	list	nderiv(sin(x*y)/(x+y), x, 1)	0.2015588022452399 0.
+derivatives	list	nderiv(sin(x*y)/(x+y), x, 2)	-0.868689462283248 0.
+derivatives	list	nderiv(sin(x*y)/(x+y), x, 4)	-0.13021815975859136 0.
+derivatives	list	nderiv(diff(sin(x*y)/(x+y), y), x, 1)	-0.16184826663643984 0.
+Taylor series	list	taylor(sin(x*y)/(x+y), x, 1//2, 4)	0.39474418266062017 0.
+derivatives	list	nderiv(Si(x)*x, x, 1)	1.3254399263543024 0.
+derivatives	list	nderiv(Si(x)*x, x, 2)	1.6851531690526185 0.
+derivatives	list	nderiv(Si(x)*x, x, 4)	-1.050586660956122 0.
+derivatives	list	nderiv(diff(Si(x)*x, y), x, 1)	0. 0.
+Taylor series	list	taylor(Si(x)*x, x, 1//2, 4)	0.47685393733953885 0.
+derivatives	list	nderiv(Ei(2*x), x, 1)	5.793142809778106 0.
+derivatives	list	nderiv(Ei(2*x), x, 2)	3.3103673198732038 0.
+derivatives	list	nderiv(Ei(2*x), x, 4)	-12.430767078707541 0.
+derivatives	list	nderiv(diff(Ei(2*x), y), x, 1)	0. 0.
+Taylor series	list	taylor(Ei(2*x), x, 1//2, 4)	3.005626552675739 0.
+derivatives	list	nderiv(Ci(x^2), x, 1)	2.5209510246003473 0.
+derivatives	list	nderiv(Ci(x^2), x, 2)	-5.483862159256557 0.
+derivatives	list	nderiv(Ci(x^2), x, 4)	-51.93409364385127 0.
+derivatives	list	nderiv(diff(Ci(x^2), y), x, 1)	0. 0.
+Taylor series	list	taylor(Ci(x^2), x, 1//2, 4)	-0.19866752072895869 0.
+derivatives	list	nderiv(erfi(x)/x, x, 1)	0.7123004038026831 0.
+derivatives	list	nderiv(erfi(x)/x, x, 2)	1.648599222554683 0.
+derivatives	list	nderiv(erfi(x)/x, x, 4)	10.15513544816981 0.
+derivatives	list	nderiv(diff(erfi(x)/x, y), x, 1)	0. 0.
+Taylor series	list	taylor(erfi(x)/x, x, 1//2, 4)	1.3432159969018875 0.
+derivatives	list	nderiv(log(x)/log(y), x, 1)	5.44499240958343 0.
+derivatives	list	nderiv(log(x)/log(y), x, 2)	-7.778560585119187 0.
+derivatives	list	nderiv(log(x)/log(y), x, 4)	-95.24768063411248 0.
+derivatives	list	nderiv(diff(log(x)/log(y), y), x, 1)	-15.96427664484217 0.
+Taylor series	list	taylor(log(x)/log(y), x, 1//2, 4)	-1.3653301754096066 0.
+derivatives	list	nderiv(2^(x*y), x, 1)	1.6931916161930143 0.
+derivatives	list	nderiv(2^(x*y), x, 2)	1.5257202933855023 0.
+derivatives	list	nderiv(2^(x*y), x, 4)	1.2388323835669537 0.
+derivatives	list	nderiv(diff(2^(x*y), y), x, 1)	2.123996785817589 0.
+Taylor series	list	taylor(2^(x*y), x, 1//2, 4)	1.8790429359020693 0.
+Taylor series	list	taylor(exp(x), x, 0, 6)	2.0137348180555557 0.
+Taylor series	list	taylor(sin(x)/x, x, 0, 6)	0.9203108236111112 0.
+Taylor series	list	taylor((exp(x)-1)/x, x, 0, 6)	1.4482159402777777 0.
+Taylor series	list	taylor(log(1+x), x, 0, 6)	0.5233141666666666 0.
+Taylor series	list	taylor(1/(1-x-x^2), x, 0, 6)	7.783497 0.
+Taylor series	list	taylor(tan(x), x, 0, 6)	0.8367426666666666 0.
+Taylor series	list	taylor(exp(sin(x)), x, 0, 6)	1.9032926291666667 0.
+Taylor series	list	taylor(cos(x)^(1//2), x, 0, 6)	0.8746108800347222 0.
+Taylor series	list	taylor(atan(x), x, 0, 6)	0.6192806666666667 0.
+Taylor series	list	taylor((1-cos(x))/x^2, x, 0, 6)	0.4799138876736111 0.
+Taylor series	list	taylor(sqrt(1+a*x), x, 0, 6)	1.353627028636 0.
+Taylor series	list	taylor(x/(exp(x)-1), x, 0, 6)	0.6905037516203704 0.
+Taylor series	list	taylor(erf(x), x, 0, 6)	0.6798187341903128 0.
+Taylor series	list	taylor(1/(1+a*x)^b, x, 0, 6)	0.7434108834826683 0.
+limits	list	limit(sin(x)/x, x, 0)	1. 0.
+limits	list	limit((1-cos(x))/x^2, x, 0)	0.5 0.
+limits	list	limit((exp(x)-1-x)/x^2, x, 0)	0.5 0.
+limits	list	limit((tan(x)-x)/x^3, x, 0)	0.3333333333333333 0.
+limits	list	limit((tan(x)-sin(x))/x^3, x, 0)	0.5 0.
+limits	list	limit((x^3-8)/(x-2), x, 2)	12. 0.
+limits	list	limit((sqrt(x+4)-2)/x, x, 0)	0.25 0.
+limits	list	limit((a^x-b^x)/x, x, 0)	0.6931471805599453 0.
+limits	list	limit((sin(a*x))/(sin(b*x)), x, 0)	2. 0.
+limits	list	limit(log(1+a*x)/x, x, 0)	1.2 0.
+limits	list	limit((1+a*x)^(1/x), x, 0)	3.3201169227365477 0.
+limits	list	limit((1+a/x)^x, x, ∞)	3.3201169227365477 0.
+limits	list	limit((1+1/x)^(x^2)/exp(x), x, ∞)	0.6065306597126334 0.
+limits	list	limit(log(x)/x, x, ∞)	0. 0.
+limits	list	limit(x^3*exp(-x), x, ∞)	0. 0.
+limits	list	limit(sqrt(x^2+a*x)-x, x, ∞)	0.6 0.
+limits	list	limit((3*x^3-2*x)/(5*x^3+1), x, ∞)	0.6 0.
+limits	list	limit(x*(log(x+1)-log(x)), x, ∞)	1. 0.
+limits	list	limit(atan(x), x, ∞)	1.5707963267948966 0.
+limits	list	limit(atan(x), x, -∞)	-1.5707963267948966 0.
+limits	list	limit((2^x+3^x)^(1/x), x, ∞)	3. 0.
+limits	list	limit(x^(1/x), x, ∞)	1. 0.
+limits	list	limit(x*sin(1/x), x, ∞)	1. 0.
+limits	list	limit(erf(x), x, ∞)	1. 0.
+limits	list	limit(tanh(a*x), x, ∞)	1. 0.
+limits	list	limit((log(x)-log(a))/(x-a), x, a)	0.8333333333333334 0.
+limits	list	limit((x^b-a^b)/(x-a), x, a)	0.5578003108649138 0.
+limits	list	limit((cos(x)-1+x^2//2)/x^4, x, 0)	0.041666666666666664 0.
+limits	list	limit((exp(x)-exp(-x)-2*x)/(x-sin(x)), x, 0)	2. 0.
+limits	list	limit((1/x-1/sin(x)), x, 0)	0. 0.
+limits	list	limit((1/x-1/(exp(x)-1)), x, 0)	0.5 0.
+limits	list	limit((cos(x))^(1/x^2), x, 0)	0.6065306597126334 0.
+limits	list	limit(K/(1+(K-1)*exp(-r*x)), x, ∞)	2.5 0.
+limits	list	limit((1-(1-a*x)^b)/x, x, 0)	0.72 0.
+limits	list	limit((exp(a*x)-1)/(exp(b*x)-1), x, 0)	2. 0.
+limits	list	limit(x^2/(sqrt(x^4+3)+x), x, ∞)	1. 0.
+limits	list	limit((1-exp(-2*a*x))/(1-exp(-2*b*x)), x, 0)	2. 0.
+limits	list	limit(abs(x)/x, x, 0; dir = :right)	1. 0.
+limits	list	limit(abs(x)/x, x, 0; dir = :left)	-1. 0.
+limits	list	limit(x^x, x, 0; dir = :right)	1. 0.
+limits	list	limit(x*log(x), x, 0; dir = :right)	0. 0.
+limits	list	limit(exp(-1/x)/x^2, x, 0; dir = :right)	0. 0.
+limits	list	limit(sqrt(x)*log(x)^2, x, 0; dir = :right)	0. 0.
+limits	list	limit(atan(1/x), x, 0; dir = :left)	-1.5707963267948966 0.
+limits	list	limit(exp(1/x), x, 0; dir = :left)	0. 0.
+sums	list	summation(k, k, 1, m) |> (q -> subs(q, m => 9))	45. 0.
+sums	list	summation(k^2, k, 1, m) |> (q -> subs(q, m => 9))	285. 0.
+sums	list	summation(k^5, k, 1, m) |> (q -> subs(q, m => 9))	120825. 0.
+sums	list	summation(k^3-2*k, k, 2, m) |> (q -> subs(q, m => 9))	1936. 0.
+sums	list	summation((1//2)^k, k, 0, m) |> (q -> subs(q, m => 9))	1.998046875 0.
+sums	list	summation(k*(1//2)^k, k, 0, m) |> (q -> subs(q, m => 9))	1.978515625 0.
+sums	list	summation(k^2*3^k, k, 1, m) |> (q -> subs(q, m => 9))	2.155287e6 0.
+sums	list	summation(1/(k*(k+1)), k, 1, m) |> (q -> subs(q, m => 9))	0.9 0.
+sums	list	summation(1/(k*(k+2)), k, 1, m) |> (q -> subs(q, m => 9))	0.6545454545454545 0.
+sums	list	summation(p^k, k, 0, m) |> (q -> subs(q, m => 9))	1.428562993 0.
+sums	list	summation(k*p^k, k, 1, m) |> (q -> subs(q, m => 9))	0.612156927 0.
+sums	list	summation((a+b*k)*p^k, k, 0, m) |> (q -> subs(q, m => 9))	2.0815697478 0.
+sums	list	summation((1//2)^k, k, 0, ∞)	2. 0.
+sums	list	summation(k*(1//3)^k, k, 0, ∞)	0.75 0.
+sums	list	summation(k^2*(1//2)^k, k, 1, ∞)	6. 0.
+sums	list	summation(p^k, k, 1, ∞)	0.42857142857142855 0.
+sums	list	summation(k*p^k, k, 0, ∞)	0.6122448979591837 0.
+sums	list	summation(k^2*p^k, k, 0, ∞)	1.1370262390670554 0.
+sums	list	summation(1/k^2, k, 1, ∞)	1.6449340668482264 0.
+sums	list	summation(1/k^4, k, 1, ∞)	1.0823232337111381 0.
+sums	list	summation(1/(k*(k+1)), k, 1, ∞)	1. 0.
+sums	list	summation(1/(k*(k+3)), k, 1, ∞)	0.6111111111111112 0.
+sums	list	summation(r^k/factorial(k), k, 0, ∞)	2.2255409284924674 0.
+sums	list	summation(k*r^k/factorial(k), k, 0, ∞)	1.7804327427939741 0.
+sums	list	summation(binomial(8, k)*p^k*(1-p)^(8-k)*k, k, 0, 8)	2.4 0.
+sums	list	summation(binomial(8, k)*p^k*(1-p)^(8-k)*k^2, k, 0, 8)	7.44 0.
+polynomial equations	set	solve(x^2-3*x+1, x)	0.38196601125010515 0.,2.618033988749895 0.
+polynomial equations	set	solve(x^2+x+1, x)	-0.5 -0.8660254037844386,-0.5 0.8660254037844386
+polynomial equations	set	solve(a*x^2+b*x-c, x)	-1.4662099599438687 0.,0.9662099599438687 0.
+polynomial equations	set	solve(x^3-6*x^2+11*x-6, x)	1. 0.,2. 0.,3. 0.
+polynomial equations	set	solve(x^3-2, x)	-0.6299605249474366 -1.0911236359717214,1.2599210498948732 0.,-0.6299605249474366 1.0911236359717214
+polynomial equations	set	solve(x^3-3*x+1, x)	-1.8793852415718169 0.,0.3472963553338607 0.,1.532088886237956 0.
+polynomial equations	set	solve(x^3+x+1, x)	-0.6823278038280193 0.,0.34116390191400964 -1.161541399997252,0.34116390191400964 1.161541399997252
+polynomial equations	set	solve(x^4-5*x^2+4, x)	-2. 0.,-1. 0.,1. 0.,2. 0.
+polynomial equations	set	solve(x^4+1, x)	-0.7071067811865476 -0.7071067811865476,0.7071067811865476 0.7071067811865476,0.7071067811865476 -0.7071067811865476,-0.7071067811865476 0.7071067811865476
+polynomial equations	set	solve(x^4+x+1, x)	-0.7271360844911968 -0.4300142883297158,-0.7271360844911968 0.4300142883297158,0.7271360844911968 -0.9340992894605294,0.7271360844911968 0.9340992894605294
+polynomial equations	set	solve(x^5-x-1, x)	1.1673039782614187 0.,-0.7648844336005848 -0.35247154603172626,-0.7648844336005848 0.35247154603172626,0.18123244446987538 -1.0839541013177107,0.18123244446987538 1.0839541013177107
+polynomial equations	set	solve(x^6-1, x)	-1. 0.,1. 0.,-0.5 -0.8660254037844386,0.5 0.8660254037844386,0.5 -0.8660254037844386,-0.5 0.8660254037844386
+polynomial equations	set	solve(2*x^3-x^2-8*x+4, x)	-2. 0.,0.5 0.,2. 0.
+polynomial equations	set	solve(x^4-10*x^2+1, x)	-0.31783724519578227 0.,0.31783724519578227 0.,-3.1462643699419726 0.,3.1462643699419726 0.
+polynomial equations	set	solve((x^2+1)*(x-3)^1, x)	0. -1.,0. 1.,3. 0.
+polynomial equations	set	solve(x^3+a*x, x)	0. 0.,0. -1.0954451150103321,0. 1.0954451150103321
+equations	set	solve(exp(2*x) ~ 5, x)	0.8047189562170501 0.
+equations	set	solve(exp(x)+exp(-x) ~ 4, x)	-1.3169578969248168 0.,1.3169578969248168 0.
+equations	set	solve(log(x)+log(x+1) ~ 1, x)	1.2228702297210448 0.
+equations	set	solve(sqrt(x+3) ~ x-1, x)	3.5615528128088303 0.
+equations	set	solve(a*exp(-b*x) ~ c/10, x)	3.25713066454305 0.
+equations	set	solve(x/(a+x) ~ b/2, x)	0.5142857142857142 0.
+equations	set	solve(2^x ~ 7, x)	2.807354922057604 0.
+equations	set	solve(log(x)^2 ~ 4, x)	0.1353352832366127 0.,7.38905609893065 0.
+equations	set	solve(1/x+1/(x+1) ~ 1, x)	-0.6180339887498949 0.,1.618033988749895 0.
+equations	set	solve(sqrt(x)+x ~ 6, x)	4. 0.
+equations	set	solve(r*(1-x/K) ~ a*x/(1+x), x)	-3.065521837032503 0.,0.8155218370325029 0.
+equations	set	solve(exp(-r*x) ~ 1//2, x)	0.8664339756999316 0.
+equations	set	solve(x^(3//2) ~ 5, x)	2.924017738212866 0.
+equations	set	solve((x^2-1)/(x+2) ~ a, x)	-1.3390719429665316 0.,2.539071942966532 0.
+systems	set	[complex(evalf(s[x], PT...)) + 10*evalf(s[y], PT...) for s in solve([x+y-a, x-y-b], [x, y])]	3.9 0.
+systems	set	[complex(evalf(s[x], PT...)) + 10*evalf(s[y], PT...) for s in solve([x^2+y^2-1, x-y], [x, y])]	-7.7781745930520225 0.,7.7781745930520225 0.
+systems	set	[complex(evalf(s[x], PT...)) + 10*evalf(s[y], PT...) for s in solve([x*y-1, x+y-3], [x, y])]	26.562305898749052 0.,6.437694101250947 0.
+systems	set	[complex(evalf(s[x], PT...)) + 10*evalf(s[y], PT...) for s in solve([x*(1-x-a*y/3), y*(1-y-b*x)], [x, y])]	10. 0.,6.052631578947368 0.,0. 0.,1. 0.
+systems	set	[complex(evalf(s[x], PT...)) + 10*evalf(s[y], PT...) for s in solve([x^2-y, y^2-x], [x, y])]	0. 0.,11. 0.,-5.5 7.794228634059948,-5.5 -7.794228634059948
+systems	set	[complex(evalf(s[x], PT...)) + 10*evalf(s[y], PT...) for s in solve([x*(r-r*x/K-y), y*(b*x-c/3)], [x, y])]	5.9222222222222225 0.,0. 0.,2.5 0.
+systems	set	[complex(evalf(s[x], PT...)) + 10*evalf(s[y], PT...) for s in solve([x+2*y-3, 2*x-y+1], [x, y])]	14.2 0.
+systems	set	[complex(evalf(s[x], PT...)) + 10*evalf(s[y], PT...) for s in solve([x^2-y^2-a, x*y-b], [x, y])]	0. 11.536955485734074,0. -11.536955485734074,-6.188807791474022 0.,6.188807791474022 0.
+matrices	list	det(Term[(1) (2); (3) (4)])	-2. 0.
+matrices	set	eigvals(Term[(1) (2); (3) (4)])	5.372281323269014 0.,-0.3722813232690143 0.
+matrices	list	inv(Term[(1) (2); (3) (4)])	-2. 0.,1.5 0.,1. 0.,-0.5 0.
+matrices	list	charpoly(Term[(1) (2); (3) (4)], x)	-5.01 0.
+matrices	list	matpow(Term[(1) (2); (3) (4)], 7)	30853. 0.,67449. 0.,44966. 0.,98302. 0.
+matrices	list	matexp(Term[(1) (2); (3) (4)], t)	88.53999029908861 0.,192.10932830413748 0.,128.07288553609163 0.,280.6493186032261 0.
+matrices	list	subs(matpow(Term[(1) (2); (3) (4)], k), k => 6)	5743. 0.,12555. 0.,8370. 0.,18298. 0.
+matrices	list	det(Term[(a) (b); (c) (1)])	0.18 0.
+matrices	set	eigvals(Term[(a) (b); (c) (1)])	0.08511084349077805 0.,2.114889156509222 0.
+matrices	list	inv(Term[(a) (b); (c) (1)])	5.555555555555555 0.,-9.444444444444445 0.,-3.3333333333333335 0.,6.666666666666667 0.
+matrices	list	charpoly(Term[(a) (b); (c) (1)], x)	-0.87 0.
+matrices	list	matpow(Term[(a) (b); (c) (1)], 7)	103.9432656 0.,158.4942776 0.,55.9391568 0.,85.29688 0.
+matrices	list	matexp(Term[(a) (b); (c) (1)], t)	6.119889162267474 0.,7.657232913023374 0.,2.702552792831779 0.,5.219038231323547 0.
+matrices	list	subs(matpow(Term[(a) (b); (c) (1)], k), k => 6)	49.148328 0.,74.94212 0.,26.45016 0.,40.331608 0.
+matrices	list	det(Term[(2) (1) (0); (1) (3) (1); (0) (1) (4)])	18. 0.
+matrices	set	eigvals(Term[(2) (1) (0); (1) (3) (1); (0) (1) (4)])	4.732050807568878 0.,3. 0.,1.2679491924311228 0.
+matrices	list	inv(Term[(2) (1) (0); (1) (3) (1); (0) (1) (4)])	0.6111111111111112 0.,-0.2222222222222222 0.,0.05555555555555555 0.,-0.2222222222222222 0.,0.4444444444444444 0.,-0.1111111111111111 0.,0.05555555555555555 0.,-0.1111111111111111 0.,0.2777777777777778 0.
+matrices	list	charpoly(Term[(2) (1) (0); (1) (3) (1); (0) (1) (4)], x)	-5.267 0.
+matrices	list	matpow(Term[(2) (1) (0); (1) (3) (1); (0) (1) (4)], 7)	3105. 0.,7209. 0.,8127. 0.,7209. 0.,18441. 0.,23463. 0.,8127. 0.,23463. 0.,33777. 0.
+matrices	list	matexp(Term[(2) (1) (0); (1) (3) (1); (0) (1) (4)], t)	19.684644278468525 0.,29.434021484326767 0.,22.006026842137405 0.,29.434021484326767 0.,71.12469260493269 0.,73.44607516860158 0.,22.006026842137405 0.,73.44607516860158 0.,122.56474093139687 0.
+matrices	list	det(Term[(0) (1) (0); (0) (0) (1); (1) (-3) (3)])	1. 0.
+matrices	set	eigvals(Term[(0) (1) (0); (0) (0) (1); (1) (-3) (3)])	1. 0.,1. 0.,1. 0.
+matrices	list	inv(Term[(0) (1) (0); (0) (0) (1); (1) (-3) (3)])	3. 0.,1. 0.,0. 0.,-3. 0.,0. 0.,1. 0.,1. 0.,0. 0.,0. 0.
+matrices	list	charpoly(Term[(0) (1) (0); (0) (0) (1); (1) (-3) (3)], x)	-0.027 0.
+matrices	list	matpow(Term[(0) (1) (0); (0) (0) (1); (1) (-3) (3)], 7)	15. 0.,21. 0.,28. 0.,-35. 0.,-48. 0.,-63. 0.,21. 0.,28. 0.,36. 0.
+matrices	list	matexp(Term[(0) (1) (0); (0) (0) (1); (1) (-3) (3)], t)	1.5171038420929488 0.,1.817520444487592 0.,5.122103070828668 0.,-0.33045826263410766 0.,-3.9354574913698275 0.,-13.548788767998413 0.,1.817520444487592 0.,5.122103070828668 0.,11.430851721116179 0.
+matrices	list	det(Term[(1-p) (p); (p/2) (1-p/2)])	0.55 0.
+matrices	set	eigvals(Term[(1-p) (p); (p/2) (1-p/2)])	1. 0.,0.55 0.
+matrices	list	inv(Term[(1-p) (p); (p/2) (1-p/2)])	1.5454545454545454 0.,-0.2727272727272727 0.,-0.5454545454545454 0.,1.2727272727272727 0.
+matrices	list	charpoly(Term[(1-p) (p); (p/2) (1-p/2)], x)	-0.045 0.
+matrices	list	matpow(Term[(1-p) (p); (p/2) (1-p/2)], 7)	0.3434829015625 0.,0.32825854921875 0.,0.6565170984375 0.,0.67174145078125 0.
+matrices	list	matexp(Term[(1-p) (p); (p/2) (1-p/2)], t)	2.22222348057266 0.,0.3909712716868866 0.,0.7819425433737732 0.,2.6131947522595467 0.
+matrices	list	subs(matpow(Term[(1-p) (p); (p/2) (1-p/2)], k), k => 6)	0.35178709375 0.,0.324106453125 0.,0.64821290625 0.,0.675893546875 0.
+matrices	list	det(Term[(0) (2) (3); (1//2) (0) (0); (0) (1//3) (0)])	0.5 0.
+matrices	set	eigvals(Term[(0) (2) (3); (1//2) (0) (0); (0) (1//3) (0)])	1.1914878839531187 0.,-0.5957439419765593 0.254425889416369,-0.5957439419765593 -0.254425889416369
+matrices	list	inv(Term[(0) (2) (3); (1//2) (0) (0); (0) (1//3) (0)])	0. 0.,0. 0.,0.3333333333333333 0.,2. 0.,0. 0.,0. 0.,0. 0.,3. 0.,-2. 0.
+matrices	list	charpoly(Term[(0) (2) (3); (1//2) (0) (0); (0) (1//3) (0)], x)	-0.857 0.
+matrices	list	matpow(Term[(0) (2) (3); (1//2) (0) (0); (0) (1//3) (0)], 7)	1.5 0.,0.625 0.,0.16666666666666666 0.,3.5 0.,1.5 0.,0.4166666666666667 0.,3.75 0.,1.5 0.,0.5 0.
+matrices	list	matexp(Term[(0) (2) (3); (1//2) (0) (0); (0) (1//3) (0)], t)	1.7941062250334427 0.,0.6843964923904567 0.,0.1126065666437115 0.,3.413225369424096 0.,1.7941062250334427 0.,0.4562643282603045 0.,4.10637895434274 0.,1.0134590997934037 0.,1.1184668251711736 0.
+matrices	list	det(Term[(1) (2) (3); (4) (5) (6); (7) (8) (10)])	-3. 0.
+matrices	set	eigvals(Term[(1) (2) (3); (4) (5) (6); (7) (8) (10)])	16.707493316124747 0.,-0.9057401795217584 0.,0.19824686339701011 0.
+matrices	list	inv(Term[(1) (2) (3); (4) (5) (6); (7) (8) (10)])	-0.6666666666666666 0.,-0.6666666666666666 0.,1. 0.,-1.3333333333333333 0.,3.6666666666666665 0.,-2. 0.,1. 0.,-2. 0.,1. 0.
+matrices	list	charpoly(Term[(1) (2) (3); (4) (5) (6); (7) (8) (10)], x)	-12.897 0.
+matrices	list	matpow(Term[(1) (2) (3); (4) (5) (6); (7) (8) (10)], 7)	3.8151369e7 0.,8.6018196e7 0.,1.42408663e8 0.,4.6758258e7 0.,1.05423765e8 0.,1.74535832e8 0.,5.8889907e7 0.,1.32776454e8 0.,2.1981997e8 0.
+matrices	list	matexp(Term[(1) (2) (3); (4) (5) (6); (7) (8) (10)], t)	1.0062373743058411e7 0.,2.2687185514461134e7 0.,3.756009691486722e7 0.,1.233242863512584e7 0.,2.7805379868043177e7 0.,4.6033594947519116e7 0.,1.553213531900294e7 0.,3.5019614149586976e7 0.,5.797722753726093e7 0.
+matrices	list	det(Term[(a) (0) (b); (0) (1) (0); (b) (0) (a)])	1.08 0.
+matrices	set	eigvals(Term[(a) (0) (b); (0) (1) (0); (b) (0) (a)])	1. 0.,0.6 0.,1.8 0.
+matrices	list	inv(Term[(a) (0) (b); (0) (1) (0); (b) (0) (a)])	1.1111111111111112 0.,0. 0.,-0.5555555555555556 0.,0. 0.,1. 0.,0. 0.,-0.5555555555555556 0.,0. 0.,1.1111111111111112 0.
+matrices	list	charpoly(Term[(a) (0) (b); (0) (1) (0); (b) (0) (a)], x)	0.033 0.
+matrices	list	matpow(Term[(a) (0) (b); (0) (1) (0); (b) (0) (a)], 7)	30.6249984 0.,0. 0.,30.5970048 0.,0. 0.,1. 0.,0. 0.,30.5970048 0.,0. 0.,30.6249984 0.
+matrices	list	matexp(Term[(a) (0) (b); (0) (1) (0); (b) (0) (a)], t)	4.588767659781522 0.,0. 0.,2.6539753253794904 0.,0. 0.,3.004166023946433 0.,0. 0.,2.6539753253794904 0.,0. 0.,4.588767659781522 0.
+matrices	list	det(Term[(0) (1); (-1) (0)])	1. 0.
+matrices	set	eigvals(Term[(0) (1); (-1) (0)])	0. 1.,0. -1.
+matrices	list	inv(Term[(0) (1); (-1) (0)])	0. 0.,1. 0.,-1. 0.,0. 0.
+matrices	list	charpoly(Term[(0) (1); (-1) (0)], x)	1.49 0.
+matrices	list	matpow(Term[(0) (1); (-1) (0)], 7)	0. 0.,1. 0.,-1. 0.,0. 0.
+matrices	list	matexp(Term[(0) (1); (-1) (0)], t)	0.45359612142557737 0.,-0.8912073600614353 0.,0.8912073600614353 0.,0.45359612142557737 0.
+matrices	list	subs(matpow(Term[(0) (1); (-1) (0)], k), k => 6)	-1. 0.,0. 0.,0. 0.,-1. 0.
+matrices	list	det(Term[(-r) (0); (r) (-a)])	0.96 0.
+matrices	set	eigvals(Term[(-r) (0); (r) (-a)])	-1.2 0.,-0.8 0.
+matrices	list	inv(Term[(-r) (0); (r) (-a)])	-1.25 0.,-0.8333333333333334 0.,0. 0.,-0.8333333333333334 0.
+matrices	list	charpoly(Term[(-r) (0); (r) (-a)], x)	2.85 0.
+matrices	list	matpow(Term[(-r) (0); (r) (-a)], 7)	-0.2097152 0.,6.7469312 0.,0. 0.,-3.5831808 0.
+matrices	list	matexp(Term[(-r) (0); (r) (-a)], t)	0.4147829116815814 0.,0.295295219431462 0.,0. 0.,0.2671353019658504 0.
+matrices	list	subs(matpow(Term[(-r) (0); (r) (-a)], k), k => 6)	0.262144 0.,-5.44768 0.,0. 0.,2.985984 0.
+matrices	list	det(Term[(2) (1); (0) (2)])	4. 0.
+matrices	set	eigvals(Term[(2) (1); (0) (2)])	2. 0.,2. 0.
+matrices	list	inv(Term[(2) (1); (0) (2)])	0.5 0.,0. 0.,-0.25 0.,0.5 0.
+matrices	list	charpoly(Term[(2) (1); (0) (2)], x)	1.69 0.
+matrices	list	matpow(Term[(2) (1); (0) (2)], 7)	128. 0.,0. 0.,448. 0.,128. 0.
+matrices	list	matexp(Term[(2) (1); (0) (2)], t)	9.02501349943412 0.,0. 0.,9.927514849377532 0.,9.02501349943412 0.
+matrices	list	subs(matpow(Term[(2) (1); (0) (2)], k), k => 6)	64. 0.,0. 0.,192. 0.,64. 0.
+matrices	list	det(Term[(1//2) (1//4) (1//4); (1//3) (1//3) (1//3); (1//5) (2//5) (2//5)])	0. 0.
+matrices	set	eigvals(Term[(1//2) (1//4) (1//4); (1//3) (1//3) (1//3); (1//5) (2//5) (2//5)])	1. 0.,0.23333333333333334 0.,0. 0.
+matrices	list	charpoly(Term[(1//2) (1//4) (1//4); (1//3) (1//3) (1//3); (1//5) (2//5) (2//5)], x)	-0.098 0.
+matrices	list	matpow(Term[(1//2) (1//4) (1//4); (1//3) (1//3) (1//3); (1//5) (2//5) (2//5)], 7)	0.3478506454046639 0.,0.3478237480566987 0.,0.34780223017832645 0.,0.32607467729766804 0.,0.32608812597165066 0.,0.3260988849108368 0.,0.32607467729766804 0.,0.32608812597165066 0.,0.3260988849108368 0.
+matrices	list	matexp(Term[(1//2) (1//4) (1//4); (1//3) (1//3) (1//3); (1//5) (2//5) (2//5)], t)	1.8879365628150375 0.,0.6789264317114948 0.,0.5117183268286606 0.,0.5581147305656978 0.,1.6626197961174691 0.,0.7462238485588862 0.,0.5581147305656978 0.,0.6626197961174691 0.,1.7462238485588863 0.
+differential equations	list	subs(dsolve(r*n*(1-n/K), n, t; ic = 1//3), t => 1//3)	0.4181626995231297 0.
+differential equations	list	subs(dsolve(a-b*n, n, t; ic = 2), t => 1//3)	2. 0.
+differential equations	list	subs(dsolve(-a*n^2, n, t; ic = 2), t => 1//3)	1.1111111111111114 0.
+differential equations	list	subs(dsolve(r*n*(1-n/K)-b*n, n, t; ic = 1//3), t => 1//3)	0.3436768873658818 0.
+differential equations	list	subs(dsolve(n*t, n, t; ic = 1//2), t => 1//3)	0.528563872380121 0.
+differential equations	list	subs(dsolve(-n+exp(-t), n, t; ic = 2), t => 1//3)	1.6719063913388423 0.
+differential equations	list	subs(dsolve(-n+sin(t), n, t; ic = 1), t => 1//3)	0.7659158411013912 0.
+differential equations	list	subs(dsolve(a*n*(1-n), n, t; ic = 1//10), t => 1//3)	0.14218925121544113 0.
+differential equations	list	subs(dsolve((1-n)*(2-n), n, t; ic = 1//2), t => 1//3)	0.6862092684293215 0.
+differential equations	list	subs(dsolve(-r*n*log(n/K), n, t; ic = 1//3), t => 1//3)	0.5342023439094518 0.
+differential equations	list	subs(dsolve(1+n^2, n, t; ic = 1//10), t => 1//3)	0.46225944694036564 0.
+differential equations	list	subs(dsolve(-sqrt(n), n, t; ic = 4), t => 1//3)	3.361111111111111 0.
+differential equations	list	subs(dsolve(n/(1+t), n, t; ic = 2), t => 1//3)	2.6666666666666665 0.
+differential equations	list	(s = dsolve([(-1)*x + (1)*y, (1)*x + (-2)*y], [x, y], t; ic = [1, 0]); s isa AbstractDict ? [s[x], s[y]] : s)	0.49088402857654817 0.,0.2686841808119043 0.
+differential equations	list	(s = dsolve([(0)*x + (1)*y, (-1)*x + (0)*y], [x, y], t; ic = [1, 1//2]); s isa AbstractDict ? [s[x], s[y]] : s)	0.8991998014562951 0.,-0.6644092993486467 0.
+differential equations	list	(s = dsolve([(-a)*x + (b)*y, (0)*x + (-c)*y], [x, y], t; ic = [1, 2]); s isa AbstractDict ? [s[x], s[y]] : s)	0.5383632383275758 0.,0.30824732363026286 0.
+differential equations	list	(s = dsolve([(1)*x + (2)*y, (2)*x + (1)*y], [x, y], t; ic = [1, 0]); s isa AbstractDict ? [s[x], s[y]] : s)	13.722755002177983 0.,13.389883918479905 0.
+differential equations	list	(s = dsolve([(-1)*x + (1)*y, (0)*x + (-1)*y], [x, y], t; ic = [1, 1]); s isa AbstractDict ? [s[x], s[y]] : s)	0.6990292757659671 0.,0.33287108369807955 0.
+recurrences	list	subs(rsolve(r*n, n, t; ic = 2), t => 6)	0.524288 0.
+recurrences	list	subs(rsolve(a*n+b, n, t; ic = 1//2), t => 6)	7.450944 0.
+recurrences	list	subs(rsolve(r*n/(1+(r-1)*n/K), n, t; ic = 1//3), t => 6)	0.09691600770406546 0.
+recurrences	list	subs(rsolve(n/(1+a*n), n, t; ic = 1//2), t => 6)	0.10869565217391304 0.
+recurrences	list	subs(rsolve(n/2+1, n, t; ic = 5), t => 6)	2.046875 0.
+special functions	list	erf(toterm(1//100))	0.011283415555849616 0.
+special functions	list	erf(toterm(1//3))	0.36264811176606293 0.
+special functions	list	erf(toterm(1))	0.8427007929497149 0.
+special functions	list	erf(toterm(5//2))	0.999593047982555 0.
+special functions	list	erf(toterm(4))	0.9999999845827421 0.
+special functions	list	erf(toterm(7))	1. 0.
+special functions	list	erf(toterm(12))	1. 0.
+special functions	list	erf(toterm(30))	1. 0.
+special functions	list	erf(toterm(-1//3))	-0.36264811176606293 0.
+special functions	list	erf(toterm(-5//2))	-0.999593047982555 0.
+special functions	list	erf(toterm(-13//2))	-1. 0.
+special functions	list	erfi(toterm(1//100))	0.011284167808628218 0.
+special functions	list	erfi(toterm(1//3))	0.3905339043933966 0.
+special functions	list	erfi(toterm(1))	1.6504257587975428 0.
+special functions	list	erfi(toterm(5//2))	130.39575501324694 0.
+special functions	list	erfi(toterm(4))	1.2969597307176392e6 0.
+special functions	list	erfi(toterm(7))	1.553486253460504e20 0.
+special functions	list	erfi(toterm(12))	1.6299357995243493e61 0.
+special functions	list	erfi(toterm(-1//3))	-0.3905339043933966 0.
+special functions	list	erfi(toterm(-5//2))	-130.39575501324694 0.
+special functions	list	erfi(toterm(-13//2))	-1.9622526775478406e17 0.
+special functions	list	Ei(toterm(1//100))	-4.017929465426669 0.
+special functions	list	Ei(toterm(1//3))	-0.15809210897115572 0.
+special functions	list	Ei(toterm(1))	1.8951178163559368 0.
+special functions	list	Ei(toterm(5//2))	7.0737658945786 0.
+special functions	list	Ei(toterm(4))	19.63087447005622 0.
+special functions	list	Ei(toterm(7))	191.5047433355014 0.
+special functions	list	Ei(toterm(12))	14959.532666397528 0.
+special functions	list	Ei(toterm(30))	3.689732094072742e11 0.
+special functions	list	Ei(toterm(-1//3))	-0.8288877453485867 0.
+special functions	list	Ei(toterm(-5//2))	-0.024914917870269736 0.
+special functions	list	Ei(toterm(-13//2))	-0.0002034298668393982 0.
+special functions	list	Si(toterm(1//100))	0.00999994444461111 0.
+special functions	list	Si(toterm(1//3))	0.3312825659301884 0.
+special functions	list	Si(toterm(1))	0.946083070367183 0.
+special functions	list	Si(toterm(5//2))	1.7785201734438267 0.
+special functions	list	Si(toterm(4))	1.7582031389490531 0.
+special functions	list	Si(toterm(7))	1.4545966142480935 0.
+special functions	list	Si(toterm(12))	1.5049712415263734 0.
+special functions	list	Si(toterm(30))	1.5667565400303511 0.
+special functions	list	Si(toterm(-1//3))	-0.3312825659301884 0.
+special functions	list	Si(toterm(-5//2))	-1.7785201734438267 0.
+special functions	list	Si(toterm(-13//2))	-1.4217942744358816 0.
+special functions	list	Ci(toterm(1//100))	-4.027979520982392 0.
+special functions	list	Ci(toterm(1//3))	-0.549046117782153 0.
+special functions	list	Ci(toterm(1))	0.33740392290096816 0.
+special functions	list	Ci(toterm(5//2))	0.2858711963653835 0.
+special functions	list	Ci(toterm(4))	-0.1409816978869304 0.
+special functions	list	Ci(toterm(7))	0.07669527848218452 0.
+special functions	list	Ci(toterm(12))	-0.04978000688411367 0.
+special functions	list	Ci(toterm(30))	-0.033032417282071146 0.
+special functions	list	gamma(toterm(1//100))	99.4325851191506 0.
+special functions	list	gamma(toterm(1//3))	2.6789385347077475 0.
+special functions	list	gamma(toterm(1))	1. 0.
+special functions	list	gamma(toterm(5//2))	1.329340388179137 0.
+special functions	list	gamma(toterm(4))	6. 0.
+special functions	list	gamma(toterm(7))	720. 0.
+special functions	list	gamma(toterm(12))	3.99168e7 0.
+special functions	list	gamma(toterm(30))	8.841761993739702e30 0.
+special functions	list	gamma(toterm(-1//3))	-4.062353818279202 0.
+special functions	list	gamma(toterm(-5//2))	-0.9453087204829419 0.
+special functions	list	gamma(toterm(-13//2))	-0.0016788699664476712 0.

@@ -307,7 +307,7 @@ Base.:+(a::Number, b::Term) = _add((toterm(a), b))
 Base.:+(a::Term) = a
 Base.:-(a::Term) = _mul((MONE, a))
 Base.:-(a::Term, b::Term) = _add((a, _mul((MONE, b))))
-Base.:-(a::Term, b::Number) = _add((a, toterm(-b)))
+Base.:-(a::Term, b::Number) = _add((a, _mul((MONE, toterm(b)))))   # not -b: it wraps for UInt and typemin
 Base.:-(a::Number, b::Term) = _add((toterm(a), _mul((MONE, b))))
 Base.:*(a::Term, b::Term) = _mul((a, b))
 Base.:*(a::Term, b::Number) = _mul((a, toterm(b)))
@@ -319,6 +319,7 @@ Base.:/(a::Term, b::Number) = _mul((a, _pow(toterm(b), MONE)))
 Base.:/(a::Number, b::Term) = _mul((toterm(a), _pow(b, MONE)))
 Base.://(a::Term, b::Number) = a / b
 Base.://(a::Number, b::Term) = a / b
+Base.://(a::Term, b::Complex) = a / b            # ambiguous with Base otherwise
 Base.://(a::Term, b::Term) = a / b
 Base.inv(a::Term) = _pow(a, MONE)
 Base.:^(a::Term, b::Term) = _pow(a, b)
@@ -336,6 +337,7 @@ for (X, Y, Z) in ((:Term, :Term, :Term), (:Term, :Term, :Number), (:Term, :Numbe
     @eval Base.muladd(x::$X, y::$Y, z::$Z) = x * y + z
 end
 Base.muladd(x::T, y::T, z::T) where {T<:Term} = x * y + z
+Base.muladd(x::Real, y::Complex, z::Term) = x * y + z      # ambiguous with Base in Julia 1.10 otherwise
 
 Base.Float64(x::Term) = Float64(real(evalf(x)))
 Base.Rational(x::Num) = x.val isa Q ? x.val : Rational(x.val)

@@ -1,0 +1,473 @@
+# written by sympy_cases.py; answers from SymPy 1.11.1 and mpmath 1.2.1
+# at x = 7//10, y = 13//10, a = 6//5, b = 3//5
+random derivatives	list	(f = exp(-exp(-2*sin(x)^2/5)/5); [f, diff(f, x), nderiv(f, x, 2)])	0.8441643012686994 0.0,0.056370995741796295 0.0,0.00098935829684793687 0.0
+random derivatives	list	(f = y*(b + y)/26 + y/((1 + exp(-2*x^2/5))*(y^2 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.36024046670303614 0.0,0.0670123430472399 0.0,0.09206600954229622 0.0,-0.013222338204917224 0.0
+random derivatives	list	(f = a*x + a - y + exp(-tanh(b)^2/5); [f, diff(f, x), nderiv(f, x, 2)])	1.6839477655394534 0.0,1.2 0.0,0.0 0.0
+random derivatives	list	(f = b*x + cos(x) - atan(a^2); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.22103352453599977 0.0,-0.044217687237691054 0.0,-0.76484218728448843 0.0,0.0 0.0
+random derivatives	list	(f = exp(-sin(a*x)^2/5); [f, diff(f, x), nderiv(f, x, 2)])	0.89502943299150506 0.0,-0.21352750167177695 0.0,0.10712803297564279 0.0
+random derivatives	list	(f = 4*a*(-x + y)*exp(-b^2/5)/(y^4 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.69498430536974469 0.0,-1.1583071756162412 0.0,0.0 0.0,2.6397664633478196 0.0
+random derivatives	list	(f = exp(-(-b + x + exp(-y^2/5))^2/5); [f, diff(f, x), nderiv(f, x, 2)])	0.87611552818467119 0.0,-0.28498120766971573 0.0,-0.25774806118723862 0.0
+random derivatives	list	(f = -(x*y - x/(x^2 + 1))*atan(a - x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.20409829982793875 0.0,-0.14407197566554905 0.0,1.5016497895134318 0.0,0.096352390999193884 0.0
+random derivatives	list	(f = (3*x/2 + y)*cos(x*y); [f, diff(f, x), nderiv(f, x, 2)])	1.4423025112987071 0.0,-1.4913153005195812 0.0,-5.5165558288856217 0.0
+random derivatives	list	(f = (-x + y)*exp(-x^2/5)/(1 + exp(-8*b^2/5)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.34823286693539174 0.0,-0.67789331430089592 0.0,0.21302565246661031 0.0,-0.16250867123651615 0.0
+random derivatives	list	(f = exp(-y^2/(5*(a^2 + 1)^2))/((b + x)^2/(x^2*y^2 + 1)^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	0.62749126637959017 0.0,0.22128652891111411 0.0,0.24640175834419767 0.0
+random derivatives	list	(f = exp(-cos(x)^2/5)*sin(2*x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.8766443687990317 0.0,0.47517929220446581 0.0,-3.2937238231928419 0.0,0.0 0.0
+random derivatives	list	(f = (x + y)*exp(-x^2/4); [f, diff(f, x), nderiv(f, x, 2)])	1.7694118098869671 0.0,0.26541177148304507 0.0,-1.2872470916927686 0.0
+random derivatives	list	(f = x*(a*y - b*x)/(b^2*x^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.67834070044202652 0.0,0.32141812901837694 0.0,-1.7106381999054599 0.0,0.71414689505647796 0.0
+random derivatives	list	(f = a*x/(b^4 + 1) - x*y*exp(-x^2/5); [f, diff(f, x), nderiv(f, x, 2)])	-0.081424440093121863 0.0,0.11469351197203925 0.0,0.92537664350986191 0.0
+random derivatives	list	(f = a*x - b + x + 3/(x^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	2.9534228187919463 0.0,0.30819332462501689 0.0,0.85249198219198664 0.0,0.0 0.0
+random derivatives	list	(f = exp(-(a - b)^2/(5*(x^2*y^2 + 1)^2)); [f, diff(f, x), nderiv(f, x, 2)])	0.97868611045888546 0.0,0.054578401428764161 0.0,-0.13089981855637902 0.0
+random derivatives	list	(f = exp(-16*x^2*(x + 1)^2/45); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.60441016993834934 0.0,-1.2275167611334583 0.0,-1.0055899829340492 0.0,0.0 0.0
+random derivatives	list	(f = b*sin(a^2)*atan(x)/(b^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	0.2671364805225439 0.0,0.29356247972513417 0.0,-0.27583051786254217 0.0
+random derivatives	list	(f = atan(x/(25*b^2 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.069886001634642499 0.0,0.099512389292466912 0.0,-0.0013863801871773677 0.0,0.0 0.0
+random derivatives	list	(f = a + 2*x + y + atan(x/3); [f, diff(f, x), nderiv(f, x, 2)])	4.1292319332769953 0.0,2.3161222339304531 0.0,-0.046635524499750722 0.0
+random derivatives	list	(f = a*b*(b - 1)*(x + y); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.576 0.0,-0.288 0.0,0.0 0.0,0.0 0.0
+random derivatives	list	(f = -b*x*atan(b - y)/(a^2*x^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	0.15038983644668599 0.0,0.037083529759032728 0.0,-0.34160619192945333 0.0
+random derivatives	list	(f = tanh(b*y*sin(x)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.46407299732847152 0.0,0.46809586830426136 0.0,-0.65346129213293327 0.0,0.19214115047958395 0.0
+random derivatives	list	(f = exp(-exp(-2*exp(-2*x^2/5)/5)/5); [f, diff(f, x), nderiv(f, x, 2)])	0.86592525268504156 0.0,-0.022952952055599027 0.0,-0.023554211926182946 0.0
+random derivatives	list	(f = x/82 - y/82 + exp(-exp(-2*b^2/5)/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.83367121127404052 0.0,0.012195121951219512 0.0,0.0 0.0,0.0 0.0
+random derivatives	list	(f = cos(exp(-x^2/5)) + exp(-5*b^2/4); [f, diff(f, x), nderiv(f, x, 2)])	1.2540161530452063 0.0,0.199901508941784 0.0,0.1898775689861035 0.0
+random derivatives	list	(f = exp(-exp(-2*b^2/(5*(x^2 + 1)^2))/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.82907938525106547 0.0,-0.018941686594215594 0.0,0.024457107054925228 0.0,0.0 0.0
+random derivatives	list	(f = a/sqrt(a^2 + 1) + x^2; [f, diff(f, x), nderiv(f, x, 2)])	1.2582212795973758 0.0,1.4 0.0,2.0 0.0
+random derivatives	list	(f = (b/5 + x*y)*(b/(x^2 + 1) + x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	1.1357651006711409 0.0,2.0737777577586595 0.0,1.791873877136558 0.0,1.5378316292058916 0.0
+random derivatives	list	(f = cos(tanh(x^2)); [f, diff(f, x), nderiv(f, x, 2)])	0.89860510069367663 0.0,-0.48753176235436418 0.0,-1.1859195647879176 0.0
+random derivatives	list	(f = atan(a + x) - exp(-(a + b)^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.56322748465537261 0.0,0.21691973969631236 0.0,-0.17880585918568047 0.0,0.0 0.0
+random derivatives	list	(f = a*x + ((1//2) - x)*(x + (1//3)) + exp(-x^2/5); [f, diff(f, x), nderiv(f, x, 2)])	1.5399822370872543 0.0,-0.28719502638443119 0.0,-2.291578287447261 0.0
+random derivatives	list	(f = atan(4*(x + (-2//3))/(x^2 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.089247743697217898 0.0,2.5798251319454443 0.0,-6.158294580726969 0.0,0.0 0.0
+random derivatives	list	(f = (cos(a) + cos(x))/(a^2*y^2*(b - y)^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	0.51412472075307143 0.0,-0.29383273213958863 0.0,-0.34885051124419303 0.0
+random derivatives	list	(f = b*y*exp((-5//4))/((b - x)^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.22126113024846364 0.0,-0.043814085197715573 0.0,-0.4207887390275654 0.0,-0.03370314245978121 0.0
+random derivatives	list	(f = 2*b*(a + x)*atan(x*y); [f, diff(f, x), nderiv(f, x, 2)])	1.6833526653392798 0.0,2.5073305927369911 0.0,-0.39173301598643793 0.0
+random derivatives	list	(f = exp(-(4*x + exp(-b^2/5))^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.061829656380189953 0.0,-0.36905190944590249 0.0,1.8071054797204781 0.0,0.0 0.0
+random derivatives	list	(f = b*x*exp(-x^2/5)*exp(-cos(a)^2/5); [f, diff(f, x), nderiv(f, x, 2)])	0.37092284752649754 0.0,0.42603138487329146 0.0,-0.41602706578571964 0.0
+random derivatives	list	(f = tanh(sin(x)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.5677644846751537 0.0,0.51829032904599481 0.0,-0.88668531138497717 0.0,0.0 0.0
+random derivatives	list	(f = exp(-tanh(x*y)^2/5); [f, diff(f, x), nderiv(f, x, 2)])	0.9012195786475803 0.0,-0.16220394479410095 0.0,0.19297044224603069 0.0
+random derivatives	list	(f = y*(y - 3)*cos(b*x)/(x^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-1.3543131262350344 0.0,1.6353884144201599 0.0,-0.76779043422409827 0.0,0.29599790306247238 0.0
+random derivatives	list	(f = 2*x*y^2*sin(x)/(a^2/676 + 1); [f, diff(f, x), nderiv(f, x, 2)])	1.5209790925409761 0.0,3.97859727951326 0.0,3.6383637773296601 0.0
+random derivatives	list	(f = -2*x*exp(-x^2/5) + x/(y^2 + 1) + tanh(x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.40471763981118825 0.0,-0.45140463535793547 0.0,0.65642406453864024 0.0,-0.35930957283619629 0.0
+random derivatives	list	(f = (x - y + exp(-y^2/5))*exp(-b^2/(5*(x^2 + 1)^2)); [f, diff(f, x), nderiv(f, x, 2)])	0.10958314399110676 0.0,0.9747677201253999 0.0,0.10912117183281575 0.0
+random derivatives	list	(f = 9*b*x*y*(-b/(x^2 + 1) - x + y)/25; [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.038784322147651007 0.0,-0.066783121481014369 0.0,-0.38262543902581328 0.0,0.22942836809152741 0.0
+random derivatives	list	(f = exp(-exp(-8*x^2/5)/5); [f, diff(f, x), nderiv(f, x, 2)])	0.91272996400811773 0.0,0.18669532732016617 0.0,-0.11330212720591599 0.0
+random derivatives	list	(f = (a - x + y/(a^2 + 1))/(b^2*x^2/((-b + x)^2 + 1)^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.88052311043823173 0.0,-1.1720594088078313 0.0,1.0980442950999539 0.0,-0.12678151308995488 0.0
+random derivatives	list	(f = b/(b^2 + 1) + x^3/(x^2 + 1) + atan(y); [f, diff(f, x), nderiv(f, x, 2)])	1.5864785134234749 0.0,0.77028061799018062 0.0,1.0622896544051919 0.0
+random derivatives	list	(f = b*x*(x/(x^2 + 1) + exp(-y^2/5))*tanh(x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.30028463692720421 0.0,0.80266384814163053 0.0,0.53930494742308541 0.0,-0.23335027560939255 0.0
+random derivatives	list	(f = a*y*(x + (4//3))/(cos(a*x)^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	2.1943863470411776 0.0,2.8900440361272809 0.0,4.2933118165193137 0.0
+random derivatives	list	(f = (-2*x + exp((-1//20)))/(sin(b - 1)^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.38967731753526584 0.0,-1.7366437944454129 0.0,0.0 0.0,0.0 0.0
+random derivatives	list	(f = (a*x - x/(b^2 + 1))/(atan(b*x)^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	0.28088409036977145 0.0,0.30288877763359788 0.0,-0.29619871731618558 0.0
+random derivatives	list	(f = (a + 5*x - 1)*tanh(a*x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	2.5374935302476498 0.0,5.7807620410756304 0.0,2.4852024135369009 0.0,0.0 0.0
+random derivatives	list	(f = exp(-exp(-2*x^2*y^2/5)/5); [f, diff(f, x), nderiv(f, x, 2)])	0.86622848641262114 0.0,0.1177284658754798 0.0,0.072765690341668813 0.0
+random derivatives	list	(f = b*x^2*(x - cos(y) + (3//2))/(b^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.41776128263556713 0.0,1.4097801352612842 0.0,2.9404422100371288 0.0,0.59513887922826624 0.0
+random derivatives	list	(f = exp(-(-x + y)^2*sin(x)^2/5); [f, diff(f, x), nderiv(f, x, 2)])	0.97056084596601898 0.0,0.027808084537149955 0.0,0.27501321262253897 0.0
+random derivatives	list	(f = (a - b + x + y)*exp(-a^2*y^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	1.5980616802883493 0.0,0.61463910780321125 0.0,0.0 0.0,-0.46024176392304459 0.0
+random derivatives	list	(f = x*y/(a^2*x^2 + 1) - cos(exp(-b^2/5)); [f, diff(f, x), nderiv(f, x, 2)])	-0.063871736022781596 0.0,0.13156088408914108 0.0,-1.211913022104289 0.0
+random derivatives	list	(f = (-x/2 + exp(-a^2/5))*cos(4*x/3); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.23792154935853638 0.0,-0.72591492510913615 0.0,0.6485060416218169 0.0,0.0 0.0
+random derivatives	list	(f = (1 - x)*(-a + x + (9//2)); [f, diff(f, x), nderiv(f, x, 2)])	1.2 0.0,-3.7 0.0,-2.0 0.0
+random derivatives	list	(f = (-a + x + 1/(3*(x^2 + 1)))*tanh(b); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.14837946649722004 0.0,0.42416134968091002 0.0,0.050870049989500359 0.0,0.0 0.0
+random derivatives	list	(f = (tanh(b) + atan(x))/((sin(x) + 4/(3*(a^2 + 1)))^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	0.47474155548534193 0.0,-0.080046073013475271 0.0,-0.068723795485733213 0.0
+random derivatives	list	(f = exp(-(x^2 + (4//3))^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.51432038587377378 0.0,-0.52515540200284795 0.0,-0.61723050958120872 0.0,0.0 0.0
+random derivatives	list	(f = a*x*exp(-y^2/5) - (a - y)/(x^2/(x^2 + 1)^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	0.68100352820037386 0.0,0.84134950062707307 0.0,0.065021812107355316 0.0
+random derivatives	list	(f = x^2*cos(a + x)*atan(x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.096746252924844508 0.0,-0.6659202851869779 0.0,-3.0463683510561261 0.0,0.0 0.0
+random derivatives	list	(f = (a - y)*(a + y)/((-a - x + atan((2//3)))^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	-0.091866602533621558 0.0,0.088580529270046804 0.0,-0.10330821675555589 0.0
+random derivatives	list	(f = a*x + a - x - exp(-a^2*x^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.4716149007668629 0.0,0.55013287201080088 0.0,0.35901624316353205 0.0,0.0 0.0
+random derivatives	list	(f = exp(-(b + 2)^2/5)*atan(a*x); [f, diff(f, x), nderiv(f, x, 2)])	0.18075887555361427 0.0,0.18202788339092877 0.0,-0.21515490907370568 0.0
+random derivatives	list	(f = atan(tanh(x/(b^2 + 1))); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.44230844541552415 0.0,0.46587202127495375 0.0,-0.5300474757091179 0.0,0.0 0.0
+random derivatives	list	(f = x*y*(a*y + x)*atan((2//3)); [f, diff(f, x), nderiv(f, x, 2)])	1.2092861544559274 0.0,2.2626340184510399 0.0,1.5288067692236756 0.0
+random derivatives	list	(f = -5*a - x + 1 - exp(-a^2/5)*sin(y); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-6.422438919313356 0.0,-1.0 0.0,0.0 0.0,0.0 0.0
+random derivatives	list	(f = x*(b - x)*sin(x*y)/17; [f, diff(f, x), nderiv(f, x, 2)])	-0.0032508977516645017 0.0,-0.040438462056202481 0.0,-0.16248237328890045 0.0
+random derivatives	list	(f = -4*b + exp(-exp(-2*b^2/5)/5) - exp(-x^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-2.4656606193091487 0.0,0.25386169305109786 0.0,0.29157828744726097 0.0,0.0 0.0
+random derivatives	list	(f = b*x/(x^2*y^2 + 1) - (x + (2//3))*cos(a); [f, diff(f, x), nderiv(f, x, 2)])	-0.26547553287221862 0.0,-0.33149552971679756 0.0,-0.50466823494423091 0.0
+random derivatives	list	(f = atan(tanh(b*x)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.37785740012865277 0.0,0.43666890759384503 0.0,-0.35936579282584561 0.0,0.0 0.0
+random derivatives	list	(f = exp(-y^2/5)/(((a + b)^2*(b + y)^2 + 1)*((x + 2)^2 + 1)); [f, diff(f, x), nderiv(f, x, 2)])	0.0067759990769139717 0.0,-0.0044137991574590407 0.0,0.0041154442396537631 0.0
+random derivatives	list	(f = exp(-(x*y + cos(y))^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.75782658569322302 0.0,-0.46401675681625712 0.0,-0.22817359436969091 0.0,-0.31067672178774057 0.0
+random derivatives	list	(f = x*exp(-x^2/5) - 2*x/((-a + b)^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	-0.39475753207813771 0.0,-0.74164251667596523 0.0,-0.71182818731527839 0.0
+random derivatives	list	(f = b*y*(b + y) + 5*b + x + y; [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	6.482 0.0,1.0 0.0,0.0 0.0,0.0 0.0
+random derivatives	list	(f = -x^2*atan(2) + atan(y); [f, diff(f, x), nderiv(f, x, 2)])	0.37259782883425607 0.0,-1.5500082049117267 0.0,-2.214297435588181 0.0
+random derivatives	list	(f = 3*b*y^2*(x + (-1//3))/((-b + x)^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	1.1043564356435644 0.0,2.793196745417116 0.0,-3.2930609598554209 0.0,4.2972257621801784 0.0
+random derivatives	list	(f = -b + 2*x + (x + (-3//2))*(x - y) - 5; [f, diff(f, x), nderiv(f, x, 2)])	-3.72 0.0,0.6 0.0,2.0 0.0
+random derivatives	list	(f = exp(-x^2/(5*(a^2 + 1)^2))/(1 + exp(-2*sin(y)^2/5)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.58213031915488512 0.0,-0.027377803238942461 0.0,-0.037823559317900121 0.0,-0.0023044648401190624 0.0
+random derivatives	list	(f = -(b + 2)/(atan(x)^2 + 1) + tanh(x^2); [f, diff(f, x), nderiv(f, x, 2)])	-1.4394661063135925 0.0,2.241820021789534 0.0,-0.99582452747280127 0.0
+random derivatives	list	(f = b - x - (-a + x)*exp(-b^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.36526544790560287 0.0,-1.9305308958112057 0.0,0.0 0.0,0.0 0.0
+random derivatives	list	(f = tanh(2*x); [f, diff(f, x), nderiv(f, x, 2)])	0.88535164820226251 0.0,0.43230491805107441 0.0,-1.530967486889851 0.0
+random derivatives	list	(f = -tanh(-b + x + tanh(b)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.56288728896153601 0.0,-0.68315789992553226 0.0,0.76908179644347836 0.0,0.0 0.0
+random derivatives	list	(f = 2*exp(-b^2/5)/(4*x^2*tanh(x)^2/9 + 1); [f, diff(f, x), nderiv(f, x, 2)])	1.723930689844184 0.0,-0.62975393096894732 0.0,-1.5407791720760145 0.0
+random derivatives	list	(f = 5*b*sin(a)/3 + b - x - x/(b^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.31733320361428517 0.0,-1.7352941176470588 0.0,0.0 0.0,0.0 0.0
+random derivatives	list	(f = a*b*exp(-x^2/5) - cos(y/(b^2 + 1)); [f, diff(f, x), nderiv(f, x, 2)])	0.075898954424250349 0.0,-0.18278041899679046 0.0,-0.2099363669620279 0.0
+random derivatives	list	(f = y*(a + 4*x/3 + 1)/(4*(y^2 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.37856257744733581 0.0,0.161090458488228 0.0,0.0 0.0,-0.031785077597048134 0.0
+random derivatives	list	(f = (x - sin(b) + (-3//2))/((-y + y/(x^2 + 1) - 2)^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	-0.1979797770971238 0.0,0.25939593101559822 0.0,-0.31247027152576438 0.0
+random derivatives	list	(f = -a*x/(sin(a)^2 + 1) + x^2 + tanh(b); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.57753845635051708 0.0,0.75784127050354542 0.0,2.0 0.0,0.0 0.0
+random derivatives	list	(f = tanh(b*x + exp(-y^2/5)); [f, diff(f, x), nderiv(f, x, 2)])	0.81211001188944551 0.0,0.2042863971533548 0.0,-0.19908363410527554 0.0
+random derivatives	list	(f = exp(-cos(b)^2/5) + exp(-y^2/5)/((b - x)^2 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	1.5787708102992233 0.0,-0.13982850463646353 0.0,-1.3429074207660359 0.0,0.072710822410961038 0.0
+random derivatives	list	(f = -tanh(a - 4) + atan(x)/(y^4 + 1); [f, diff(f, x), nderiv(f, x, 2)])	1.1510107023772149 0.0,0.17404655989142279 0.0,-0.1635336804348939 0.0
+random derivatives	list	(f = y^2*(-cos(y) + exp(-x^2/5))/(1 + exp(-2*b^2/5)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.57890064827967337 0.0,-0.22993144239389812 0.0,-0.26409268526384869 0.0,-0.3537406806059971 0.0
+random derivatives	list	(f = exp(-a^4/5)*sin(5*x/2); [f, diff(f, x), nderiv(f, x, 2)])	0.6499475161974643 0.0,-0.29434002972662513 0.0,-4.0621719762341519 0.0
+random derivatives	list	(f = (4 - a)*(b*x + x/(y^2 + 1))*atan(x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	1.1632036561302033 0.0,2.9399910089695039 0.0,2.4511438163222829 0.0,-1.0870799531434555 0.0
+random derivatives	list	(f = atan(x) + exp(-a^2/5); [f, diff(f, x), nderiv(f, x, 2)])	1.3604875566282499 0.0,0.67114093959731544 0.0,-0.63060222512499437 0.0
+random derivatives	list	(f = y^2*(2*a + cos(x))/(1 + exp(-2*y^2/5)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	3.5452835936053821 0.0,-0.72165822562984118 0.0,-0.8567828339660612 0.0,-1.3632862638789463 0.0
+random derivatives	list	(f = x*y^2*tanh(b - 5)/(b^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	-0.86959074948002251 0.0,-1.242272499257175 0.0,0.0 0.0
+random derivatives	list	(f = x^2*exp(-9*x^2/5)/(4*a^2/9 + 1); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.12368143029690507 0.0,0.041698310785813708 0.0,-0.93601702590966172 0.0,0.0 0.0
+random derivatives	list	(f = exp(-sin(y)^2/5)/(a^2/((b^2 + 1)^2*(a^2/(x^2 + 1)^2 + 1)^2) + 1); [f, diff(f, x), nderiv(f, x, 2)])	0.64560151917531941 0.0,-0.21256310595202659 0.0,-0.035984462675336929 0.0
+random derivatives	list	(f = x*y*(x/2 - atan(y))*exp(-x^2/5); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.46623661690722203 0.0,-0.12298080592540385 0.0,1.4705604237267384 0.0,-0.44687922001830539 0.0
+random derivatives	list	(f = exp(-b^2*x^2*y^2/(5*(x^2 + 1)^2)); [f, diff(f, x), nderiv(f, x, 2)])	0.9735013303921026 0.0,-0.025567905763912106 0.0,0.10640294714715844 0.0
+random derivatives	list	(f = (-b + y)/((a^2 + 1)*((a - x)^2/((x + 5)^2 + 1)^2 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.28682131348310697 0.0,0.00029918819094505073 0.0,-0.00089564899376954027 0.0,0.00042741170135007247 0.0
+random derivatives	list	(f = (x + 1)*exp(-b^2/5)/((exp(-y^2/5) - exp(-x^2/5))^2 + 1); [f, diff(f, x), nderiv(f, x, 2)])	1.5248365790262199 0.0,1.0413306815439104 0.0,0.17354996667571128 0.0
+random derivatives	list	(f = tanh(2*a*x); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.93286155343703496 0.0,0.31144637308570071 0.0,-1.3945744675634742 0.0,0.0 0.0
+random derivatives	list	(f = exp(-a^2*x^2/5)*sin(y); [f, diff(f, x), nderiv(f, x, 2)])	0.83673957046041063 0.0,-0.33737339480963756 0.0,-0.34593303979795065 0.0
+random derivatives	list	(f = b*y/((1 + exp(-2*x^4/5))*(tanh(y)^2 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.23454677178119342 0.0,0.061271457875012294 0.0,0.26097849254105186 0.0,0.031531657562266917 0.0
+random derivatives	list	(f = sin(b*x*y/2); [f, diff(f, x), nderiv(f, x, 2)])	0.26962154475039684 0.0,0.37555688285323027 0.0,-0.041009436956535359 0.0
+random derivatives	list	(f = exp(-a^2/5)/((1 + exp(-8/(5*(x^2 + 1)^2)))*(a^4 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.16411001029500965 0.0,-0.072731505817542016 0.0,0.067078960233232235 0.0,0.0 0.0
+random derivatives	list	(f = -atan(b*y - 2/(x^2 + 1)); [f, diff(f, x), nderiv(f, x, 2)])	0.51222375072468015 0.0,-0.9582448764939397 0.0,-0.60080445235936641 0.0
+random derivatives	list	(f = b*y/((4*a^2 + 1)*(9*x^2 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.021328025024882696 0.0,-0.049673403939652859 0.0,0.16041872991337588 0.0,-0.038210310722809892 0.0
+random derivatives	list	(f = 2*x^3 - 1; [f, diff(f, x), nderiv(f, x, 2)])	-0.314 0.0,2.94 0.0,8.4 0.0
+random derivatives	list	(f = a*exp(-(a + x)^2/5)/((b^2 + 1)*(x^2/(y^2 + 1)^2 + 1)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	0.40144491091335277 0.0,-0.37784154427156154 0.0,0.10431023263847818 0.0,0.085377983877601384 0.0
+random derivatives	list	(f = y + cos(y) - exp(-exp(-2*x^2/5)/5); [f, diff(f, x), nderiv(f, x, 2)])	0.71909831164682295 0.0,-0.078108307744658343 0.0,-0.075033714715839904 0.0
+random derivatives	list	(f = (b + y)*atan(b) - (b + y)/(1 + exp(-2*x^2/5)); [f, diff(f, x), nderiv(f, x, 2), diff(diff(f, x), y)])	-0.01600604588528835 0.0,-0.26346160408803318 0.0,-0.3619610575159046 0.0,-0.13866400215159641 0.0
+random antiderivatives	list	between(integrate((2*x - 4)/((x^2 - x + 2)*(2*x^2 - 4*x - 2)), x), x, 1//3, 7//10)	0.17731791028349298 0.0
+random antiderivatives	list	between(integrate((x + 1)*exp(x), x), x, 1//3, 7//10)	0.94442275353397039 0.0
+random antiderivatives	list	between(integrate((2*x - 1)*sin(4*x + 1), x), x, 1//3, 7//10)	-0.030208022081199101 0.0
+random antiderivatives	list	between(integrate(x^3*log(3*x + 1), x), x, 1//3, 7//10)	0.056817472097733454 0.0
+random antiderivatives	list	between(integrate(sin(2*x)*cos(x)^3, x), x, 1//3, 7//10)	0.19669056954797247 0.0
+random antiderivatives	list	between(integrate(x*(2*x - 2)/sqrt(x^2 + 1) + 2*sqrt(x^2 + 1) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	0.74579659304843827 0.0
+random antiderivatives	list	between(integrate(2*x/((x - 3)*(x^2 + 2)), x), x, 1//3, 7//10)	-0.067040252605560694 0.0
+random antiderivatives	list	between(integrate((x^2 - 2*x - 4)*exp(x), x), x, 1//3, 7//10)	-2.9460202347071358 0.0
+random antiderivatives	list	between(integrate((x^2 + 2*x)*cos(4*x), x), x, 1//3, 7//10)	-0.25022985420044677 0.0
+random antiderivatives	list	between(integrate(x*log(3*x + 2)^2, x), x, 1//3, 7//10)	0.31247815557972277 0.0
+random antiderivatives	list	between(integrate(sin(3*x), x), x, 1//3, 7//10)	0.34838280348933239 0.0
+random antiderivatives	list	between(integrate(-sqrt(x)*exp(-x) + x*(x + 1)/sqrt(x^2 + 4) + sqrt(x^2 + 4) + exp(-x)/(2*sqrt(x)), x), x, 1//3, 7//10)	0.9005689320090101 0.0
+random antiderivatives	list	between(integrate((x + 1)/(x*(x^2 - 4*x - 4)), x), x, 1//3, 7//10)	-0.19359888449497242 0.0
+random antiderivatives	list	between(integrate((2*x^3 + x^2 + 2*x - 1)*exp(x), x), x, 1//3, 7//10)	0.41695113343710665 0.0
+random antiderivatives	list	between(integrate((x^2 - 2*x + 2)*sin(4*x), x), x, 1//3, 7//10)	0.37333963647388226 0.0
+random antiderivatives	list	between(integrate(x^2*log(x + 2)^2, x), x, 1//3, 7//10)	0.090000106205017364 0.0
+random antiderivatives	list	between(integrate(sin(x)^2, x), x, 1//3, 7//10)	0.09156335160365254 0.0
+random antiderivatives	list	between(integrate(-sqrt(x)*exp(-x) + x*(x - 3)/sqrt(x^2 + 2) + sqrt(x^2 + 2) + exp(-x)/(2*sqrt(x)), x), x, 1//3, 7//10)	0.24702158435311601 0.0
+random antiderivatives	list	between(integrate(2/((2*x^2 + 2)*(2*x^2 - 3*x + 4)), x), x, 1//3, 7//10)	0.095965100847170332 0.0
+random antiderivatives	list	between(integrate((x - 1)*exp(x), x), x, 1//3, 7//10)	-0.2918578112348036 0.0
+random antiderivatives	list	between(integrate((2*x + 1)*cos(4*x), x), x, 1//3, 7//10)	-0.35116372472095998 0.0
+random antiderivatives	list	between(integrate(x^2*log(x + 1)^2, x), x, 1//3, 7//10)	0.020309383577205281 0.0
+random antiderivatives	list	between(integrate(sin(2*x)*cos(x)^3, x), x, 1//3, 7//10)	0.19669056954797247 0.0
+random antiderivatives	list	between(integrate(x*(2*x - 4)/sqrt(x^2 + 2) + 2*sqrt(x^2 + 2) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	0.81322344262290357 0.0
+random antiderivatives	list	between(integrate((2*x + 1)/((x + 2)*(2*x - 4)), x), x, 1//3, 7//10)	-0.10055563232790735 0.0
+random antiderivatives	list	between(integrate((2*x^2 - 2*x - 4)*exp(x), x), x, 1//3, 7//10)	-2.7669143975775568 0.0
+random antiderivatives	list	between(integrate((2*x + 2)*cos(x + 1), x), x, 1//3, 7//10)	0.051661816705864501 0.0
+random antiderivatives	list	between(integrate(x*log(2*x + 2)^2, x), x, 1//3, 7//10)	0.23917915453294658 0.0
+random antiderivatives	list	between(integrate(sin(3*x)*cos(x)^3, x), x, 1//3, 7//10)	0.2274159303865903 0.0
+random antiderivatives	list	between(integrate(x*(2*x + 1)/sqrt(x^2 + 1) + 2*sqrt(x^2 + 1) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	1.2454856176001698 0.0
+random antiderivatives	list	between(integrate((2*x - 2)/(x*(2*x + 3)), x), x, 1//3, 7//10)	-0.19075563516299383 0.0
+random antiderivatives	list	between(integrate((x^2 + x - 3)*exp(x), x), x, 1//3, 7//10)	-1.3490325388739986 0.0
+random antiderivatives	list	between(integrate((2*x + 1)*cos(3*x + 1), x), x, 1//3, 7//10)	-0.6014536657845545 0.0
+random antiderivatives	list	between(integrate(x^2*log(2*x + 1)^2, x), x, 1//3, 7//10)	0.057591719957719591 0.0
+random antiderivatives	list	between(integrate(sin(3*x)^2, x), x, 1//3, 7//10)	0.33173943326993915 0.0
+random antiderivatives	list	between(integrate(2*x^2/sqrt(x^2 + 4) + 2*sqrt(x^2 + 4) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	1.6875549994653024 0.0
+random antiderivatives	list	between(integrate(2/((2*x - 2)*(x^2 - 2*x + 1)), x), x, 1//3, 7//10)	-4.4305555555555556 0.0
+random antiderivatives	list	between(integrate((2*x + 3)*exp(3*x), x), x, 1//3, 7//10)	7.4440629516251415 0.0
+random antiderivatives	list	between(integrate((x + 4)*cos(3*x + 1), x), x, 1//3, 7//10)	-1.3130630580167336 0.0
+random antiderivatives	list	between(integrate(x^2*log(3*x), x), x, 1//3, 7//10)	0.050832284973729588 0.0
+random antiderivatives	list	between(integrate(sin(3*x), x), x, 1//3, 7//10)	0.34838280348933239 0.0
+random antiderivatives	list	between(integrate(x*(x - 1)/sqrt(x^2 + 2) + sqrt(x^2 + 2) - exp(-x)*log(x) + exp(-x)/x, x), x, 1//3, 7//10)	1.1053227621551516 0.0
+random antiderivatives	list	between(integrate((2*x^3 + x^2 + 4*x + 4)/((2*x^2 - 4)*(x^2 - 3*x - 4)), x), x, 1//3, 7//10)	0.13521043849309802 0.0
+random antiderivatives	list	between(integrate((x^3 - 3*x^2 + 3*x + 4)*exp(x), x), x, 1//3, 7//10)	3.0158013497939352 0.0
+random antiderivatives	list	between(integrate((x^2 - 2*x)*sin(3*x + 1), x), x, 1//3, 7//10)	-0.13725240039007101 0.0
+random antiderivatives	list	between(integrate(x^3*log(x + 2)^2, x), x, 1//3, 7//10)	0.050981516443367702 0.0
+random antiderivatives	list	between(integrate(sin(x)^2, x), x, 1//3, 7//10)	0.09156335160365254 0.0
+random antiderivatives	list	between(integrate(-sqrt(x)*exp(-x) + x*(2*x - 1)/sqrt(x^2 + 3) + 2*sqrt(x^2 + 3) + exp(-x)/(2*sqrt(x)), x), x, 1//3, 7//10)	1.3369899318868875 0.0
+random antiderivatives	list	between(integrate(2/((2*x + 3)*(2*x + 4)), x), x, 1//3, 7//10)	0.03636764417087485 0.0
+random antiderivatives	list	between(integrate((x^3 - x^2 + x + 4)*exp(-2*x), x), x, 1//3, 7//10)	0.58385854569738669 0.0
+random antiderivatives	list	between(integrate((2*x + 4)*cos(2*x), x), x, 1//3, 7//10)	0.90989133820110261 0.0
+random antiderivatives	list	between(integrate(log(3*x), x), x, 1//3, 7//10)	0.15268947464389745 0.0
+random antiderivatives	list	between(integrate(sin(2*x)^2*cos(x), x), x, 1//3, 7//10)	0.22400952267275721 0.0
+random antiderivatives	list	between(integrate(x*(x - 1)/sqrt(x^2 + 3) + sqrt(x^2 + 3) - exp(-x)*log(x) + exp(-x)/x, x), x, 1//3, 7//10)	1.2255137884374117 0.0
+random antiderivatives	list	between(integrate((2*x^3 + 3*x^2 + 4*x - 1)/((2*x - 4)*(x^2 - x + 4)), x), x, 1//3, 7//10)	-0.075199874859371449 0.0
+random antiderivatives	list	between(integrate((2*x - 1)*exp(3*x), x), x, 1//3, 7//10)	0.18021217281366841 0.0
+random antiderivatives	list	between(integrate((x + 4)*cos(4*x), x), x, 1//3, 7//10)	-0.73291289466696186 0.0
+random antiderivatives	list	between(integrate(x^3*log(x), x), x, 1//3, 7//10)	-0.032253279902922072 0.0
+random antiderivatives	list	between(integrate(sin(3*x)^2*cos(x), x), x, 1//3, 7//10)	0.28673314357721926 0.0
+random antiderivatives	list	between(integrate(x*(2*x - 2)/sqrt(x^2 + 4) + 2*sqrt(x^2 + 4) - exp(-x)*log(x) + exp(-x)/x, x), x, 1//3, 7//10)	2.0421433750620813 0.0
+random antiderivatives	list	between(integrate((2*x^2 - 3*x + 4)/((x - 1)*(2*x - 4)), x), x, 1//3, 7//10)	0.81904413309782519 0.0
+random antiderivatives	list	between(integrate((2*x^3 + 2*x^2 - x - 2)*exp(-2*x), x), x, 1//3, 7//10)	-0.22799039437262548 0.0
+random antiderivatives	list	between(integrate((2*x - 3)*sin(x + 1), x), x, 1//3, 7//10)	-0.71558504373483628 0.0
+random antiderivatives	list	between(integrate(x*log(x + 2)^2, x), x, 1//3, 7//10)	0.16440795140920278 0.0
+random antiderivatives	list	between(integrate(sin(2*x)^2*cos(x)^2, x), x, 1//3, 7//10)	0.19152004653370131 0.0
+random antiderivatives	list	between(integrate(x*(2*x + 4)/sqrt(x^2 + 2) + 2*sqrt(x^2 + 2) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	1.8132799969620408 0.0
+random antiderivatives	list	between(integrate(2/((2*x + 3)*(2*x^2 + 4*x + 2)), x), x, 1//3, 7//10)	0.040515462249483256 0.0
+random antiderivatives	list	between(integrate((x + 1)*exp(3*x), x), x, 1//3, 7//10)	2.8140501284611366 0.0
+random antiderivatives	list	between(integrate((2*x + 3)*sin(2*x), x), x, 1//3, 7//10)	1.2504055605032362 0.0
+random antiderivatives	list	between(integrate(x^2*log(3*x + 1)^2, x), x, 1//3, 7//10)	0.098789785423634323 0.0
+random antiderivatives	list	between(integrate(sin(2*x)^2*cos(x)^2, x), x, 1//3, 7//10)	0.19152004653370131 0.0
+random antiderivatives	list	between(integrate(x*(x + 2)/sqrt(x^2 + 4) + sqrt(x^2 + 4) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	1.0628930956871799 0.0
+random antiderivatives	list	between(integrate(2/((2*x - 3)*(2*x^2 + x - 4)), x), x, 1//3, 7//10)	0.13219348872207848 0.0
+random antiderivatives	list	between(integrate((2*x^2 + 2*x + 3)*exp(3*x), x), x, 1//3, 7//10)	8.5795410018707313 0.0
+random antiderivatives	list	between(integrate((x^2 - 3*x + 1)*sin(3*x), x), x, 1//3, 7//10)	-0.095359544280755207 0.0
+random antiderivatives	list	between(integrate(log(x + 2)^2, x), x, 1//3, 7//10)	0.31238108610016889 0.0
+random antiderivatives	list	between(integrate(sin(x), x), x, 1//3, 7//10)	0.18011475903024924 0.0
+random antiderivatives	list	between(integrate(x*(2*x + 2)/sqrt(x^2 + 2) + 2*sqrt(x^2 + 2) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	1.5632658583772565 0.0
+random antiderivatives	list	between(integrate((2*x + 2)/((x - 3)*(2*x + 1)), x), x, 1//3, 7//10)	-0.22114345060012673 0.0
+random antiderivatives	list	between(integrate((2*x^2 + 4*x + 1)*exp(-x), x), x, 1//3, 7//10)	0.7819621037515564 0.0
+random antiderivatives	list	between(integrate((2*x + 2)*cos(x), x), x, 1//3, 7//10)	0.95759142709124512 0.0
+random antiderivatives	list	between(integrate(log(x + 1)^2, x), x, 1//3, 7//10)	0.06466428591617364 0.0
+random antiderivatives	list	between(integrate(sin(2*x)^3*cos(x)^2, x), x, 1//3, 7//10)	0.1637435753036565 0.0
+random antiderivatives	list	between(integrate(-sqrt(x)*exp(-x) + x*(x + 3)/sqrt(x^2 + 2) + sqrt(x^2 + 2) + exp(-x)/(2*sqrt(x)), x), x, 1//3, 7//10)	0.99706400010746893 0.0
+random antiderivatives	list	between(integrate((x + 3)/((2*x + 2)*(2*x^2 - 4)), x), x, 1//3, 7//10)	-0.12398392817015668 0.0
+random antiderivatives	list	between(integrate((x - 4)*exp(3*x), x), x, 1//3, 7//10)	-6.2657633450532048 0.0
+random antiderivatives	list	between(integrate((x^2 - 3*x + 1)*cos(4*x), x), x, 1//3, 7//10)	0.07034842529547129 0.0
+random antiderivatives	list	between(integrate(x^3*log(2*x), x), x, 1//3, 7//10)	0.0072135364603122703 0.0
+random antiderivatives	list	between(integrate(sin(2*x)^3, x), x, 1//3, 7//10)	0.2278819615040336 0.0
+random antiderivatives	list	between(integrate(x*(2*x - 3)/sqrt(x^2 + 2) + 2*sqrt(x^2 + 2) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	0.93823051191529572 0.0
+random antiderivatives	list	between(integrate((x^2 - 4*x + 4)/((x - 2)*(x^2 + 3*x - 4)), x), x, 1//3, 7//10)	0.25717206715065735 0.0
+random antiderivatives	list	between(integrate(x*exp(-x), x), x, 1//3, 7//10)	0.11118006431965616 0.0
+random antiderivatives	list	between(integrate((x^2 - x - 3)*sin(4*x + 1), x), x, 1//3, 7//10)	-0.081671238991413823 0.0
+random antiderivatives	list	between(integrate(x^3*log(x)^2, x), x, 1//3, 7//10)	0.020037690201254672 0.0
+random antiderivatives	list	between(integrate(sin(2*x)^3*cos(x)^2, x), x, 1//3, 7//10)	0.1637435753036565 0.0
+random antiderivatives	list	between(integrate(x*(2*x - 2)/sqrt(x^2 + 1) + 2*sqrt(x^2 + 1) - exp(-x)*log(x) + exp(-x)/x, x), x, 1//3, 7//10)	1.2831339685298222 0.0
+random antiderivatives	list	between(integrate(1/((2*x - 4)*(x^2 + 2*x + 4)), x), x, 1//3, 7//10)	-0.023373281089262454 0.0
+random antiderivatives	list	between(integrate((x^2 + 1)*exp(-2*x), x), x, 1//3, 7//10)	0.16748261589133709 0.0
+random antiderivatives	list	between(integrate((x^2 - 3*x)*sin(4*x), x), x, 1//3, 7//10)	-0.36007300178707612 0.0
+random antiderivatives	list	between(integrate(x^2*log(3*x + 2), x), x, 1//3, 7//10)	0.13239344306831087 0.0
+random antiderivatives	list	between(integrate(sin(2*x)^2*cos(x), x), x, 1//3, 7//10)	0.22400952267275721 0.0
+random antiderivatives	list	between(integrate(-sqrt(x)*exp(-x) + x*(2*x + 1)/sqrt(x^2 + 4) + 2*sqrt(x^2 + 4) + exp(-x)/(2*sqrt(x)), x), x, 1//3, 7//10)	1.7079798356717376 0.0
+random antiderivatives	list	between(integrate((2*x^3 + 2*x^2 + 3)/((x - 1)*(x^2 - 4*x)), x), x, 1//3, 7//10)	1.7218239620363595 0.0
+random antiderivatives	list	between(integrate((x - 1)*exp(-x), x), x, 1//3, 7//10)	-0.10876594246272358 0.0
+random antiderivatives	list	between(integrate((2*x - 1)*cos(4*x), x), x, 1//3, 7//10)	-0.032688849117256047 0.0
+random antiderivatives	list	between(integrate(x*log(x + 2)^2, x), x, 1//3, 7//10)	0.16440795140920278 0.0
+random antiderivatives	list	between(integrate(sin(3*x)^3*cos(x)^2, x), x, 1//3, 7//10)	0.2371999999589307 0.0
+random antiderivatives	list	between(integrate(x*(x + 2)/sqrt(x^2 + 4) + sqrt(x^2 + 4) - exp(-x)*log(x) + exp(-x)/x, x), x, 1//3, 7//10)	1.6002304711685639 0.0
+random antiderivatives	list	between(integrate(1/((x - 3)*(x - 2)), x), x, 1//3, 7//10)	0.1005412292218774 0.0
+random antiderivatives	list	between(integrate((2*x^3 + 3*x^2 - 2)*exp(-x), x), x, 1//3, 7//10)	-0.19964185998234601 0.0
+random antiderivatives	list	between(integrate((x - 3)*sin(3*x + 1), x), x, 1//3, 7//10)	-0.49250828987787559 0.0
+random antiderivatives	list	between(integrate(x*log(2*x), x), x, 1//3, 7//10)	0.010239315089317411 0.0
+random antiderivatives	list	between(integrate(sin(x)^3, x), x, 1//3, 7//10)	0.047990368400353831 0.0
+random antiderivatives	list	between(integrate(-sqrt(x)*exp(-x) + x*(2*x + 2)/sqrt(x^2 + 2) + 2*sqrt(x^2 + 2) + exp(-x)/(2*sqrt(x)), x), x, 1//3, 7//10)	1.4923161946413892 0.0
+random antiderivatives	list	between(integrate((x^2 - 3*x - 4)/((x + 2)*(2*x + 1)), x), x, 1//3, 7//10)	-0.38205682710375816 0.0
+random antiderivatives	list	between(integrate((2*x^2 + 4*x + 3)*exp(x), x), x, 1//3, 7//10)	3.5177624060106525 0.0
+random antiderivatives	list	between(integrate((2*x^2 - 3*x - 4)*sin(x), x), x, 1//3, 7//10)	-0.90278037907100285 0.0
+random antiderivatives	list	between(integrate(x*log(2*x + 2)^2, x), x, 1//3, 7//10)	0.23917915453294658 0.0
+random antiderivatives	list	between(integrate(sin(x)^3*cos(x)^2, x), x, 1//3, 7//10)	0.03377910585590917 0.0
+random antiderivatives	list	between(integrate(2*x^2/sqrt(x^2 + 2) + 2*sqrt(x^2 + 2) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	1.3132517197924722 0.0
+random antiderivatives	list	between(integrate(1/((2*x^2 + 1)*(2*x^2 - 2*x - 4)), x), x, 1//3, 7//10)	-0.053664510696486277 0.0
+random antiderivatives	list	between(integrate((2*x^3 - 4*x - 1)*exp(x), x), x, 1//3, 7//10)	-1.7198495305899727 0.0
+random antiderivatives	list	between(integrate(x*sin(4*x), x), x, 1//3, 7//10)	0.14468268127513463 0.0
+random antiderivatives	list	between(integrate(x^3*log(3*x), x), x, 1//3, 7//10)	0.030300144055652478 0.0
+random antiderivatives	list	between(integrate(sin(3*x)*cos(x)^2, x), x, 1//3, 7//10)	0.26125674846604954 0.0
+random antiderivatives	list	between(integrate(x*(x + 2)/sqrt(x^2 + 3) + sqrt(x^2 + 3) - exp(-x)*log(x) + exp(-x)/x, x), x, 1//3, 7//10)	1.5384736739890518 0.0
+random antiderivatives	list	between(integrate((2*x^3 + x^2 + 4*x + 4)/(2*x*(2*x + 4)), x), x, 1//3, 7//10)	0.48259871983307043 0.0
+random antiderivatives	list	between(integrate(2*x*exp(-2*x), x), x, 1//3, 7//10)	0.13193124246389892 0.0
+random antiderivatives	list	between(integrate((x^2 + 3*x + 3)*sin(2*x + 1), x), x, 1//3, 7//10)	1.5343850261381064 0.0
+random antiderivatives	list	between(integrate(log(2*x + 2), x), x, 1//3, 7//10)	0.40597922974196172 0.0
+random antiderivatives	list	between(integrate(sin(x)*cos(x)^2, x), x, 1//3, 7//10)	0.13212439062989541 0.0
+random antiderivatives	list	between(integrate(x*(2*x + 3)/sqrt(x^2 + 1) + 2*sqrt(x^2 + 1) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	1.5786116339679909 0.0
+random antiderivatives	list	between(integrate((2*x^3 + x^2 - 2*x - 1)/((x^2 + 4)*(x^2 + 3*x + 4)), x), x, 1//3, 7//10)	-0.021515067109425069 0.0
+random antiderivatives	list	between(integrate((2*x^3 - 2*x + 1)*exp(x), x), x, 1//3, 7//10)	0.16899597647796807 0.0
+random antiderivatives	list	between(integrate((x^2 - 4*x - 4)*cos(4*x + 1), x), x, 1//3, 7//10)	1.9355759133105476 0.0
+random antiderivatives	list	between(integrate(x^3*log(x + 1), x), x, 1//3, 7//10)	0.02579433256045947 0.0
+random antiderivatives	list	between(integrate(sin(x)^2*cos(x)^3, x), x, 1//3, 7//10)	0.056002380668189302 0.0
+random antiderivatives	list	between(integrate(x*(2*x + 3)/sqrt(x^2 + 2) + 2*sqrt(x^2 + 2) - exp(-x)*atan(x) + exp(-x)/(x^2 + 1), x), x, 1//3, 7//10)	1.6882729276696486 0.0
+random antiderivatives	list	between(integrate((2*x^2 + x + 1)/((x + 1)*(2*x^2 - 2*x - 3)), x), x, 1//3, 7//10)	-0.14329297714706938 0.0
+random antiderivatives	list	between(integrate((x^2 - 2*x)*exp(-2*x), x), x, 1//3, 7//10)	-0.097858704118054599 0.0
+random antiderivatives	list	between(integrate((x^2 - 2*x + 2)*cos(x + 1), x), x, 1//3, 7//10)	0.028507317560283481 0.0
+random antiderivatives	list	between(integrate(x^2*log(3*x + 2), x), x, 1//3, 7//10)	0.13239344306831087 0.0
+random antiderivatives	list	between(integrate(sin(x)*cos(x), x), x, 1//3, 7//10)	0.15398002946917677 0.0
+random antiderivatives	list	between(integrate(-sqrt(x)*exp(-x) + x*(2*x + 4)/sqrt(x^2 + 4) + 2*sqrt(x^2 + 4) + exp(-x)/(2*sqrt(x)), x), x, 1//3, 7//10)	1.9821033354986451 0.0
+random antiderivatives	list	between(integrate((2*x^2 + 4*x + 3)/((2*x + 3)*(2*x^2 - x - 2)), x), x, 1//3, 7//10)	-0.26178361512961655 0.0
+random antiderivatives	list	between(integrate((x^2 - 2*x - 4)*exp(-x), x), x, 1//3, 7//10)	-1.0434962359235552 0.0
+random antiderivatives	list	between(integrate((x^2 + 3*x)*sin(x + 1), x), x, 1//3, 7//10)	0.66647104746819521 0.0
+random antiderivatives	list	between(integrate(x*log(2*x + 2)^2, x), x, 1//3, 7//10)	0.23917915453294658 0.0
+random antiderivatives	list	between(integrate(sin(3*x)^3, x), x, 1//3, 7//10)	0.31656074519988431 0.0
+random antiderivatives	list	between(integrate(x*(x - 2)/sqrt(x^2 + 4) + sqrt(x^2 + 4) - exp(-x)*log(x) + exp(-x)/x, x), x, 1//3, 7//10)	1.2347324713993538 0.0
+random limits	list	limit(((exp(x) - 1)*atan(2*x))/(sin(2*x)*atan(2*x)), x, 0)	0.5 0.0
+random limits	list	limit((atan(2*x))/(sin(4*x)), x, 0)	0.5 0.0
+random limits	list	limit((x*cos(x))/(sin(4*x)), x, 0)	0.25 0.0
+random limits	list	limit((x*cos(x)*tan(x))/(log(2*x + 1)*sin(4*x)), x, 0)	0.125 0.0
+random limits	list	limit((log(4*x + 1))/(log(4*x + 1)), x, 0)	1.0 0.0
+random limits	list	limit((tan(x))/(log(2*x + 1)), x, 0)	0.5 0.0
+random limits	list	limit((sin(3*x)*atan(2*x))/((sqrt(x + 1) - 1)*sin(3*x)), x, 0)	4.0 0.0
+random limits	list	limit((log(2*x + 1))/(tan(x)), x, 0)	2.0 0.0
+random limits	list	limit((exp(3*x) - 1)/(tan(x)), x, 0)	3.0 0.0
+random limits	list	limit(((sqrt(x + 1) - 1)*log(3*x + 1))/(x*cos(x)*atan(2*x)), x, 0)	0.75 0.0
+random limits	list	limit((sqrt(x + 1) - 1)/(exp(3*x) - 1), x, 0)	0.16666666666666667 0.0
+random limits	list	limit((exp(3*x) - 1)/(sin(2*x)), x, 0)	1.5 0.0
+random limits	list	limit(((exp(2*x) - 1)*atan(2*x))/((sqrt(x + 1) - 1)*log(3*x + 1)), x, 0)	2.6666666666666667 0.0
+random limits	list	limit((sin(2*x))/(tan(x)), x, 0)	2.0 0.0
+random limits	list	limit((sin(2*x))/(x*cos(x)), x, 0)	2.0 0.0
+random limits	list	limit((sin(x)*tan(x))/(tan(x)*atan(2*x)), x, 0)	0.5 0.0
+random limits	list	limit((log(2*x + 1))/(sqrt(x + 1) - 1), x, 0)	4.0 0.0
+random limits	list	limit((x*cos(x))/(x*cos(x)), x, 0)	1.0 0.0
+random limits	list	limit((x*(sqrt(x + 1) - 1)*cos(x))/(x*sin(2*x)*cos(x)), x, 0)	0.25 0.0
+random limits	list	limit((exp(2*x) - 1)/(exp(2*x) - 1), x, 0)	1.0 0.0
+random limits	list	limit((log(3*x + 1))/(log(3*x + 1)), x, 0)	1.0 0.0
+random limits	list	limit((x*(exp(3*x) - 1)*cos(x))/((sqrt(x + 1) - 1)*atan(2*x)), x, 0)	3.0 0.0
+random limits	list	limit((sin(2*x))/(tan(x)), x, 0)	2.0 0.0
+random limits	list	limit((sqrt(x + 1) - 1)/(log(2*x + 1)), x, 0)	0.25 0.0
+random limits	list	limit((log(3*x + 1)*tan(x))/(log(3*x + 1)*atan(2*x)), x, 0)	0.5 0.0
+random limits	list	limit((x*cos(x))/(atan(2*x)), x, 0)	0.5 0.0
+random limits	list	limit((sin(3*x))/(log(x + 1)), x, 0)	3.0 0.0
+random limits	list	limit(((sqrt(x + 1) - 1)*sin(3*x))/((sqrt(x + 1) - 1)*atan(2*x)), x, 0)	1.5 0.0
+random limits	list	limit((sin(2*x))/(log(3*x + 1)), x, 0)	0.66666666666666667 0.0
+random limits	list	limit((x*cos(x))/(atan(2*x)), x, 0)	0.5 0.0
+random limits	list	limit(((exp(2*x) - 1)*log(x + 1))/(tan(x)*atan(2*x)), x, 0)	1.0 0.0
+random limits	list	limit((sin(2*x))/(x*cos(x)), x, 0)	2.0 0.0
+random limits	list	limit((sin(2*x))/(x*cos(x)), x, 0)	2.0 0.0
+random limits	list	limit((x*sin(x)*cos(x))/(log(x + 1)*sin(x)), x, 0)	1.0 0.0
+random limits	list	limit((sin(4*x))/(tan(x)), x, 0)	4.0 0.0
+random limits	list	limit((sqrt(x + 1) - 1)/(sin(2*x)), x, 0)	0.25 0.0
+random limits	list	limit((sin(x)*tan(x))/((sqrt(x + 1) - 1)*atan(2*x)), x, 0)	1.0 0.0
+random limits	list	limit((x*cos(x))/(log(2*x + 1)), x, 0)	0.5 0.0
+random limits	list	limit((sin(x))/(sin(x)), x, 0)	1.0 0.0
+random limits	list	limit((x*log(3*x + 1)*cos(x))/((sqrt(x + 1) - 1)*(exp(x) - 1)), x, 0)	6.0 0.0
+random polynomial equations	set	solve(2*x^2 - x + 3, x)	0.25 -1.1989578808281799,0.25 1.1989578808281799
+random polynomial equations	set	solve(x^3 + 4*x^2 - x + 5, x)	-4.4734020218358578 0.0,0.23670101091792892 -1.0303835174594651,0.23670101091792892 1.0303835174594651
+random polynomial equations	set	solve(2*x^4 + x^3 + x^2 - 3*x - 3, x)	-0.74619932539601978 0.0,1.1569727617363703 0.0,-0.45538671817017526 -1.2369627178684417,-0.45538671817017526 1.2369627178684417
+random polynomial equations	set	solve(x^5 - 3*x^4 - 4*x^3 - x^2 - 4*x - 3, x)	-1.0 0.0,-0.77522954900460961 0.0,4.1028436212741755 0.0,0.33619296386521704 -0.91114160594965672,0.33619296386521704 0.91114160594965672
+random polynomial equations	set	solve(x^2 - 4*x, x)	0.0 0.0,4.0 0.0
+random polynomial equations	set	solve(2*x^3 - 4*x^2 - 3*x - 1, x)	2.6399385202088447 0.0,-0.31996926010442236 -0.29498817375109114,-0.31996926010442236 0.29498817375109114
+random polynomial equations	set	solve(x^4 + 4*x^3 - 2*x^2 - 4*x - 2, x)	-4.2745750387054373 0.0,1.2425904041846684 0.0,-0.48400768273961558 -0.37719328466805499,-0.48400768273961558 0.37719328466805499
+random polynomial equations	set	solve(x^5 - 4*x^3 - 2*x^2 - x + 4, x)	-1.9442537792744286 0.0,0.82004637398181235 0.0,2.1776033622276251 0.0,-0.52669797846750442 -0.93524775806525892,-0.52669797846750442 0.93524775806525892
+random polynomial equations	set	solve(x^2 - 4*x + 2, x)	0.58578643762690495 0.0,3.414213562373095 0.0
+random polynomial equations	set	solve(2*x^3 - 3*x^2 + x - 3, x)	1.7174206841084504 0.0,-0.10871034205422521 -0.92821594554894151,-0.10871034205422521 0.92821594554894151
+random polynomial equations	set	solve(x^4 + 2*x^3 - 2*x + 7, x)	-1.8325491063617575 -1.101497829179028,-1.8325491063617575 1.101497829179028,0.83254910636175752 -0.91546533197326811,0.83254910636175752 0.91546533197326811
+random polynomial equations	set	solve(x^5 - 3*x^4 + 2*x^3 + x^2 - 4*x + 1, x)	-1.0 0.0,0.27550804099948439 0.0,2.2207440846057595 0.0,0.75187393719737807 -1.0339820609759678,0.75187393719737807 1.0339820609759678
+random polynomial equations	set	solve(x^2 - x + 7, x)	0.5 -2.5980762113533159,0.5 2.5980762113533159
+random polynomial equations	set	solve(2*x^3 - x^2 + 2*x, x)	0.0 0.0,0.25 -0.96824583655185422,0.25 0.96824583655185422
+random polynomial equations	set	solve(2*x^4 + x^3 - 4*x^2 + 2*x + 3, x)	-1.7110201270850386 0.0,-0.66470546991152734 0.0,0.93786279849828297 -0.66279578100440103,0.93786279849828297 0.66279578100440103
+random polynomial equations	set	solve(2*x^5 + 2*x^2 + 3*x - 1, x)	0.27994210599875229 0.0,-0.88289386633328608 -0.61119169628066681,-0.88289386633328608 0.61119169628066681,0.74292281333390993 -0.99853111495535254,0.74292281333390993 0.99853111495535254
+random polynomial equations	set	solve(2*x^2 + 4*x + 3, x)	-1.0 -0.70710678118654752,-1.0 0.70710678118654752
+random polynomial equations	set	solve(2*x^3 - 4*x^2 + 3*x + 6, x)	-0.80120748986399489 0.0,1.4006037449319974 -1.3351620018651735,1.4006037449319974 1.3351620018651735
+random polynomial equations	set	solve(2*x^4 + 4*x^3 + 3*x^2 + 4*x + 1, x)	-1.7071067811865475 0.0,-0.29289321881345248 0.0,0.0 -1.0,0.0 1.0
+random polynomial equations	set	solve(2*x^5 - 3*x^3 + x^2 + 2*x, x)	-1.0 0.0,-0.87555035118801672 0.0,0.0 0.0,0.93777517559400836 -0.5125587660874633,0.93777517559400836 0.5125587660874633
+random polynomial equations	set	solve(x^2 + 3*x + 7, x)	-1.5 -2.1794494717703368,-1.5 2.1794494717703368
+random polynomial equations	set	solve(2*x^3 + 2*x^2 - 4*x + 1, x)	-2.0781625873293308 0.0,0.3154488069075723 0.0,0.76271378042175854 0.0
+random polynomial equations	set	solve(2*x^4 + 4*x^3 + 4*x^2 + 4*x + 7, x)	-1.3522074537008668 -0.82637869247478965,-1.3522074537008668 0.82637869247478965,0.35220745370086677 -1.1267712034438433,0.35220745370086677 1.1267712034438433
+random polynomial equations	set	solve(x^5 - 2*x^4 - 4*x^3 - 2*x + 3, x)	-1.5676117207998416 0.0,0.69097898890757802 0.0,3.2586824117579159 0.0,-0.19102483993282616 -0.90190091194761807,-0.19102483993282616 0.90190091194761807
+random polynomial equations	set	solve(2*x^2 - 3*x + 3, x)	0.75 -0.96824583655185422,0.75 0.96824583655185422
+random polynomial equations	set	solve(2*x^3 + x^2 + 3*x + 1, x)	-0.34562739226941669 0.0,-0.077186303865291656 -1.2002861628161277,-0.077186303865291656 1.2002861628161277
+random polynomial equations	set	solve(2*x^4 - x^3 + 3*x^2 + 4*x + 1, x)	-0.5 0.0,-0.39264678170264081 0.0,0.69632339085132041 -1.4359498641099561,0.69632339085132041 1.4359498641099561
+random polynomial equations	set	solve(x^5 - 2*x^3 + 4*x^2 - 3*x - 2, x)	-2.0924816618453007 0.0,-0.40597754639034849 0.0,1.2841027220036766 0.0,0.6071782431159863 -1.2102784621350746,0.6071782431159863 1.2102784621350746
+random polynomial equations	set	solve(2*x^2 - x + 2, x)	0.25 -0.96824583655185422,0.25 0.96824583655185422
+random polynomial equations	set	solve(2*x^3 - 3*x^2 + 2*x - 1, x)	1.0 0.0,0.25 -0.66143782776614765,0.25 0.66143782776614765
+random polynomial equations	set	solve(2*x^4 - 3*x^3 + 2*x^2 + 4*x + 3, x)	-0.51465976872761209 -0.46411389934170608,-0.51465976872761209 0.46411389934170608,1.2646597687276121 -1.2344380489205496,1.2646597687276121 1.2344380489205496
+random polynomial equations	set	solve(2*x^5 - 2*x^4 + x^3 + 3*x^2 - x - 3, x)	1.0 0.0,-0.75566258817807986 -0.39919290342496128,-0.75566258817807986 0.39919290342496128,0.75566258817807986 -1.2176604289370408,0.75566258817807986 1.2176604289370408
+random polynomial equations	set	solve(2*x^2 - 2*x + 1, x)	0.5 -0.5,0.5 0.5
+random polynomial equations	set	solve(x^3 + x^2 + x + 6, x)	-2.0 0.0,0.5 -1.6583123951776999,0.5 1.6583123951776999
+random polynomial equations	set	solve(2*x^4 + 3*x^3 - 2*x^2 - 3*x + 5, x)	-1.5185256747463519 -0.67639585291308467,-1.5185256747463519 0.67639585291308467,0.76852567474635185 -0.56039324386557276,0.76852567474635185 0.56039324386557276
+random polynomial equations	set	solve(x^5 - 4*x^4 - 3*x^3 + x^2 - x - 2, x)	4.617374064997689 0.0,-0.77948061354757665 -0.30054698321707223,-0.77948061354757665 0.30054698321707223,0.47079358104873215 -0.63164844794312125,0.47079358104873215 0.63164844794312125
+random polynomial equations	set	solve(2*x^2 + 4*x + 1, x)	-1.7071067811865475 0.0,-0.29289321881345248 0.0
+random polynomial equations	set	solve(x^3 + 2*x^2 + 3, x)	-2.4855839976886002 0.0,0.2427919988443001 -1.071453153192258,0.2427919988443001 1.071453153192258
+random polynomial equations	set	solve(x^4 + x^3 + x + 2, x)	-1.1287020616223029 -0.5143373922867531,-1.1287020616223029 0.5143373922867531,0.62870206162230289 -0.95115281269322515,0.62870206162230289 0.95115281269322515
+random polynomial equations	set	solve(2*x^5 - 4*x^4 - x^3 - 2*x^2 + 2*x + 4, x)	-0.75425255679075192 0.0,1.0851718286690459 0.0,2.253851778674 0.0,-0.29238552527614697 -0.99933008765279295,-0.29238552527614697 0.99933008765279295
+random polynomials	list	[factor(x^5 + 4*x^4 - 4*x^2 - x), apart((2*x + 1)/(2*x^4 + 12*x^3 + 12*x^2 + 12*x + 10), x), degree(x^5 + 4*x^4 - 4*x^2 - x, x), length(factor_list(x^5 + 4*x^4 - 4*x^2 - x)[2])]	-1.53153 0.0,0.083113429052299125 0.0,5.0 0.0,4.0 0.0
+random polynomials	list	[factor(x^5 - 4*x^4 - 3*x^3 + 14*x^2 + 12*x), apart((x + 2)/(x^4 + 4*x^3 - 2*x^2 + 12*x - 15), x), degree(x^5 - 4*x^4 - 3*x^3 + 14*x^2 + 12*x, x), length(factor_list(x^5 - 4*x^4 - 3*x^3 + 14*x^2 + 12*x)[2])]	13.43867 0.0,-0.45242044940431307 0.0,5.0 0.0,4.0 0.0
+random polynomials	list	[factor(2*x^5 - 11*x^3 - 19*x^2 - 8*x + 6), apart((x + 3)/(x^4 + x^3 - 17*x^2 + 3*x - 60), x), degree(2*x^5 - 11*x^3 - 19*x^2 - 8*x + 6, x), length(factor_list(2*x^5 - 11*x^3 - 19*x^2 - 8*x + 6)[2])]	-12.34686 0.0,-0.056362143528483447 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(2*x^5 - 4*x^4 - 19*x^3 + 18*x^2 + 12*x - 9), apart((2*x + 2)/(2*x^4 + 7*x^3 - 11*x^2 + 14*x - 30), x), degree(2*x^5 - 4*x^4 - 19*x^3 + 18*x^2 + 12*x - 9, x), length(factor_list(2*x^5 - 4*x^4 - 19*x^3 + 18*x^2 + 12*x - 9)[2])]	1.07874 0.0,-0.14972169379271472 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(2*x^5 + 4*x^4 - 3*x^3 - 7*x^2 + x + 3), apart((x)/(2*x^4 + 12*x^3 + 16*x^2 + 36*x + 30), x), degree(2*x^5 + 4*x^4 - 3*x^3 - 7*x^2 + x + 3, x), length(factor_list(2*x^5 + 4*x^4 - 3*x^3 - 7*x^2 + x + 3)[2])]	0.53754 0.0,0.010349487404673829 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(8*x^5 - 4*x^4 - 16*x^3 - 8*x^2 + 2*x + 3), apart((2*x + 4)/(x^4 + 4*x^3 - 3*x^2 + 8*x - 10), x), degree(8*x^5 - 4*x^4 - 16*x^3 - 8*x^2 + 2*x + 3, x), length(factor_list(8*x^5 - 4*x^4 - 16*x^3 - 8*x^2 + 2*x + 3)[2])]	-4.62384 0.0,-1.2682308180088776 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(2*x^5 + 6*x^4 - 9*x^3 - 4*x^2), apart((2*x + 4)/(x^4 + x^3 - 18*x^2 + 2*x - 40), x), degree(2*x^5 + 6*x^4 - 9*x^3 - 4*x^2, x), length(factor_list(2*x^5 + 6*x^4 - 9*x^3 - 4*x^2)[2])]	-3.27026 0.0,-0.11529371072807978 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(2*x^5 + 4*x^4 + 6*x^3 + 4*x^2 + 4*x), apart((2*x - 1)/(2*x^4 + 11*x^3 + 11*x^2 + 33*x + 15), x), degree(2*x^5 + 4*x^4 + 6*x^3 + 4*x^2 + 4*x, x), length(factor_list(2*x^5 + 4*x^4 + 6*x^3 + 4*x^2 + 4*x)[2])]	8.11454 0.0,0.0083781564704502421 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(x^5 + x^4 - 13*x^3 - 33*x^2 - 24*x - 4), apart((x - 4)/(2*x^4 + 10*x^3 + 4*x^2 + 20*x), x), degree(x^5 + x^4 - 13*x^3 - 33*x^2 - 24*x - 4, x), length(factor_list(x^5 + x^4 - 13*x^3 - 33*x^2 - 24*x - 4)[2])]	-41.02083 0.0,-0.16607784521544826 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(8*x^5 - 16*x^4 + 10*x^3 + 14*x^2 - 16*x + 4), apart((x - 2)/(2*x^4 + 6*x^3 - 10*x^2 + 30*x - 100), x), degree(8*x^5 - 16*x^4 + 10*x^3 + 14*x^2 - 16*x + 4, x), length(factor_list(8*x^5 - 16*x^4 + 10*x^3 + 14*x^2 - 16*x + 4)[2])]	0.59296 0.0,0.015978014252388713 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 + 2*x^4 - 26*x^3 - 41*x^2 - 20*x - 3), apart((2*x + 4)/(x^4 + 2*x^3 - 13*x^2 + 4*x - 30), x), degree(4*x^5 + 2*x^4 - 26*x^3 - 41*x^2 - 20*x - 3, x), length(factor_list(4*x^5 + 2*x^4 - 26*x^3 - 41*x^2 - 20*x - 3)[2])]	-44.85552 0.0,-0.16542141104463621 0.0,5.0 0.0,4.0 0.0
+random polynomials	list	[factor(4*x^5 + 12*x^4 + 14*x^3 + 30*x^2 + 6*x - 18), apart((x + 2)/(2*x^4 + 9*x^3 + 3*x^2 + 36*x - 20), x), degree(4*x^5 + 12*x^4 + 14*x^3 + 30*x^2 + 6*x - 18, x), length(factor_list(4*x^5 + 12*x^4 + 14*x^3 + 30*x^2 + 6*x - 18)[2])]	9.25548 0.0,0.26374399249794866 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(8*x^5 + 24*x^4 + 12*x^3 - 4*x^2), apart((2*x)/(2*x^4 + 8*x^3 - 2*x^2 + 32*x - 40), x), degree(8*x^5 + 24*x^4 + 12*x^3 - 4*x^2, x), length(factor_list(8*x^5 + 24*x^4 + 12*x^3 - 4*x^2)[2])]	9.26296 0.0,-0.091170762838797067 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 + 10*x^4 - 22*x^3 + 28*x^2 - 14*x + 2), apart((x)/(2*x^4 + 14*x^3 + 24*x^2 + 28*x + 40), x), degree(4*x^5 + 10*x^4 - 22*x^3 + 28*x^2 - 14*x + 2, x), length(factor_list(4*x^5 + 10*x^4 - 22*x^3 + 28*x^2 - 14*x + 2)[2])]	1.44728 0.0,0.0091333495124096125 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 + 14*x^4 + 8*x^3 - 8*x^2 - 16*x + 8), apart((2*x + 2)/(x^4 + 6*x^3 + 10*x^2 + 30*x + 25), x), degree(4*x^5 + 14*x^4 + 8*x^3 - 8*x^2 - 16*x + 8, x), length(factor_list(4*x^5 + 14*x^4 + 8*x^3 - 8*x^2 - 16*x + 8)[2])]	-0.34232 0.0,0.063912057009554853 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(2*x^5 + 12*x^4 + 16*x^3 + 16*x^2 - 2*x - 12), apart((x - 3)/(2*x^4 + 11*x^3 + 13*x^2 + 44*x + 20), x), degree(2*x^5 + 12*x^4 + 16*x^3 + 16*x^2 - 2*x - 12, x), length(factor_list(2*x^5 + 12*x^4 + 16*x^3 + 16*x^2 - 2*x - 12)[2])]	3.14534 0.0,-0.037445134737363081 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 - 12*x^4 + 28*x^3 - 28*x^2 + 24*x - 16), apart((2*x + 4)/(x^4 + 7*x^3 + 14*x^2 + 28*x + 40), x), degree(4*x^5 - 12*x^4 + 28*x^3 - 28*x^2 + 24*x - 16, x), length(factor_list(4*x^5 - 12*x^4 + 28*x^3 - 28*x^2 + 24*x - 16)[2])]	-5.52492 0.0,0.078146368147540343 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(2*x^5 - 6*x^4 - 4*x^3 + 8*x^2), apart((x + 1)/(x^4 + 2*x^3 - 12*x^2 + 6*x - 45), x), degree(2*x^5 - 6*x^4 - 4*x^3 + 8*x^2, x), length(factor_list(2*x^5 - 6*x^4 - 4*x^3 + 8*x^2)[2])]	1.44354 0.0,-0.037155302608083682 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 + 10*x^4 - 4*x^3 - 23*x^2 - 8*x + 6), apart((2*x + 3)/(2*x^4 + 11*x^3 + 11*x^2 + 33*x + 15), x), degree(4*x^5 + 10*x^4 - 4*x^3 - 23*x^2 - 8*x + 6, x), length(factor_list(4*x^5 + 10*x^4 - 4*x^3 - 23*x^2 - 8*x + 6)[2])]	-9.16872 0.0,0.092159721174952663 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 - 2*x^4 - 26*x^3 - 18*x^2 + 6*x + 36), apart((2*x - 4)/(x^4 + 7*x^3 + 12*x^2 + 14*x + 20), x), degree(4*x^5 - 2*x^4 - 26*x^3 - 18*x^2 + 6*x + 36, x), length(factor_list(4*x^5 - 2*x^4 - 26*x^3 - 18*x^2 + 6*x + 36)[2])]	22.65408 0.0,-0.067847739235042835 0.0,5.0 0.0,4.0 0.0
+random polynomials	list	[factor(2*x^5 - 4*x^4 - 38*x^3 + 48*x^2 + 24*x - 32), apart((x - 2)/(x^4 + 6*x^3 + 9*x^2 + 24*x + 20), x), degree(2*x^5 - 4*x^4 - 38*x^3 + 48*x^2 + 24*x - 32, x), length(factor_list(2*x^5 - 4*x^4 - 38*x^3 + 48*x^2 + 24*x - 32)[2])]	-5.33826 0.0,-0.029879493703471308 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 + 14*x^4 - 34*x^3 - 38*x^2 + 90*x - 36), apart((2*x + 3)/(x^4 + 7*x^3 + 11*x^2 + 7*x + 10), x), degree(4*x^5 + 14*x^4 - 34*x^3 - 38*x^2 + 90*x - 36, x), length(factor_list(4*x^5 + 14*x^4 - 34*x^3 - 38*x^2 + 90*x - 36)[2])]	0.75168 0.0,0.19187915102197452 0.0,5.0 0.0,4.0 0.0
+random polynomials	list	[factor(8*x^5 + 16*x^4 - 2*x^3 - 18*x^2 - 15*x - 9), apart((2*x)/(2*x^4 + 12*x^3 + 16*x^2 + 36*x + 30), x), degree(8*x^5 + 16*x^4 - 2*x^3 - 18*x^2 - 15*x - 9, x), length(factor_list(8*x^5 + 16*x^4 - 2*x^3 - 18*x^2 - 15*x - 9)[2])]	-23.81984 0.0,0.020698974809347657 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 - 16*x^4 + 10*x^3 - 40*x^2 + 6*x - 24), apart((2*x - 3)/(2*x^4 + 6*x^3 - 16*x^2 + 12*x - 40), x), degree(4*x^5 - 16*x^4 + 10*x^3 - 40*x^2 + 6*x - 24, x), length(factor_list(4*x^5 - 16*x^4 + 10*x^3 - 40*x^2 + 6*x - 24)[2])]	-39.13932 0.0,0.043358318564406072 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(2*x^5 + 9*x^4 + 18*x^3 + 39*x^2 + 40*x + 12), apart((2*x - 3)/(2*x^4 + 8*x^3 - 8*x^2 + 8*x - 10), x), degree(2*x^5 + 9*x^4 + 18*x^3 + 39*x^2 + 40*x + 12, x), length(factor_list(2*x^5 + 9*x^4 + 18*x^3 + 39*x^2 + 40*x + 12)[2])]	67.78104 0.0,0.31398406530868558 0.0,5.0 0.0,4.0 0.0
+random polynomials	list	[factor(8*x^5 + 28*x^4 + 28*x^3 - 8*x^2 - 40*x - 16), apart((x - 1)/(x^4 + 4*x^3 - x^2 + 16*x - 20), x), degree(8*x^5 + 28*x^4 + 28*x^3 - 8*x^2 - 40*x - 16, x), length(factor_list(8*x^5 + 28*x^4 + 28*x^3 - 8*x^2 - 40*x - 16)[2])]	-30.24864 0.0,0.039073184073770172 0.0,5.0 0.0,4.0 0.0
+random polynomials	list	[factor(x^5 + 7*x^4 + 19*x^3 + 27*x^2 + 14*x - 12), apart((x)/(x^4 + 6*x^3 + 7*x^2 + 12*x + 10), x), degree(x^5 + 7*x^4 + 19*x^3 + 27*x^2 + 14*x - 12, x), length(factor_list(x^5 + 7*x^4 + 19*x^3 + 27*x^2 + 14*x - 12)[2])]	19.39577 0.0,0.029011816098242298 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(4*x^5 + 14*x^4 - 22*x^3 - 59*x^2 - 9*x + 12), apart((2*x - 4)/(2*x^4 + 9*x^3 + 5*x^2 + 45*x - 25), x), degree(4*x^5 + 14*x^4 - 22*x^3 - 59*x^2 - 9*x + 12, x), length(factor_list(4*x^5 + 14*x^4 - 22*x^3 - 59*x^2 - 9*x + 12)[2])]	-26.72232 0.0,-0.20771418528105327 0.0,5.0 0.0,3.0 0.0
+random polynomials	list	[factor(2*x^5 - 6*x^4 + 2*x^3 + 6*x^2 - 4*x), apart((x - 1)/(x^4 + 9*x^3 + 21*x^2 + 9*x + 20), x), degree(2*x^5 - 6*x^4 + 2*x^3 + 6*x^2 - 4*x, x), length(factor_list(2*x^5 - 6*x^4 + 2*x^3 + 6*x^2 - 4*x)[2])]	-0.27846 0.0,-0.0075155760313249209 0.0,5.0 0.0,4.0 0.0
+random polynomials	list	[factor(4*x^5 - 4*x^4 - 24*x^3 + 4*x^2 + 36*x + 16), apart((2*x + 3)/(x^4 + 6*x^3 + 7*x^2 + 12*x + 10), x), degree(4*x^5 - 4*x^4 - 24*x^3 + 4*x^2 + 36*x + 16, x), length(factor_list(4*x^5 - 4*x^4 - 24*x^3 + 4*x^2 + 36*x + 16)[2])]	34.63988 0.0,0.1823599869032373 0.0,5.0 0.0,3.0 0.0
+random matrices	list	(A = Term[2 (-3//2) 0; -1 -1 -4; (-3//2) -2 -1]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-21.5 0.0,0.32558139534883721 0.0,-0.23255813953488372 0.0,-0.023255813953488372 0.0,0.069767441860465116 0.0,0.093023255813953488 0.0,-0.29069767441860465 0.0,-0.27906976744186047 0.0,-0.37209302325581395 0.0,0.1627906976744186 0.0,-74.5 0.0,-263.75 0.0,-245.125 0.0,-202.125 0.0,-650.75 0.0,-446.875 0.0,-129.0 0.0,-797.0 0.0,-618.5 0.0
+random matrices	list	matexp(Term[2 (-3//2) 0; -1 -1 -4; (-3//2) -2 -1], 1//3)	2.0048680705742472 0.0,-0.096429122325106492 0.0,-0.57517938499628177 0.0,-0.69818958542731664 0.0,1.1005297014437534 0.0,-0.42350237045840336 0.0,0.3690306012931046 0.0,-1.1237776918866352 0.0,1.0082720511204772 0.0
+random matrices	set	eigvals(Term[2 (-3//2) 0; -1 -1 -4; (-3//2) -2 -1])	-4.1978213806512617 1.2328359056508794e-31,2.0989106903256309 -0.84633223847945733,2.0989106903256309 0.84633223847945733
+random matrices	list	(A = Term[2 (1//2) 2 -1; 0 0 -2 2; -1 2 (1//2) (-1//2); -1 -2 -2 -1]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-19.0 0.0,0.63157894736842105 0.0,0.31578947368421053 0.0,-0.42105263157894737 0.0,-0.42105263157894737 0.0,0.43421052631578947 0.0,0.34210526315789474 0.0,-0.53947368421052632 0.0,-0.039473684210526316 0.0,0.052631578947368421 0.0,0.52631578947368421 0.0,-0.36842105263157895 0.0,-0.36842105263157895 0.0,0.21052631578947368 0.0,0.10526315789473684 0.0,-0.47368421052631579 0.0,-0.47368421052631579 0.0,18.0 0.0,-25.5 0.0,28.375 0.0,-27.5 0.0,-144.0 0.0,160.5 0.0,101.375 0.0,-36.0 0.0,-30.25 0.0,-35.125 0.0,178.78125 0.0,-111.875 0.0,-41.25 0.0,95.875 0.0,-80.96875 0.0,53.125 0.0
+random matrices	list	(A = Term[-3 4; 2 1]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-11.0 0.0,-0.090909090909090909 0.0,0.18181818181818182 0.0,0.36363636363636364 0.0,0.27272727272727273 0.0,-1379.0 0.0,538.0 0.0,1076.0 0.0,-303.0 0.0
+random matrices	list	matexp(Term[-3 4; 2 1], 1//3)	0.6585651483558056 0.0,0.59114605283688298 0.0,1.182292105673766 0.0,1.8408572540295716 0.0
+random matrices	set	eigvals(Term[-3 4; 2 1])	-4.4641016151377546 0.0,2.4641016151377546 0.0
+random matrices	list	(A = Term[-1 2 (-1//2); 2 3 (1//2); 2 2 2]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-10.0 0.0,-0.5 0.0,0.3 0.0,0.2 0.0,0.5 0.0,0.1 0.0,-0.6 0.0,-0.25 0.0,0.05 0.0,0.7 0.0,105.0 0.0,424.0 0.0,502.0 0.0,268.0 0.0,953.0 0.0,1126.0 0.0,30.5 0.0,125.5 0.0,156.0 0.0
+random matrices	list	matexp(Term[-1 2 (-1//2); 2 3 (1//2); 2 2 2], 1//3)	0.92964802927122787 0.0,1.1744935834204524 0.0,1.2679643864126051 0.0,0.98755197743614686 0.0,3.2786351961121326 0.0,2.0157308103498272 0.0,-0.13004949061884577 0.0,0.31699109660315128 0.0,1.9903573819607607 0.0
+random matrices	set	eigvals(Term[-1 2 (-1//2); 2 3 (1//2); 2 2 2])	-1.6261980685272936 0.0,4.1413361156553641 0.0,1.4848619528719295 0.0
+random matrices	list	(A = Term[(-1//2) 2 -1 -2; 1 1 1 (3//2); -2 -1 4 -3; (-1//2) 1 2 (1//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-27.5 0.0,0.12727272727272727 0.0,0.27272727272727273 0.0,-0.045454545454545455 0.0,-0.23636363636363636 0.0,1.1090909090909091 0.0,0.090909090909090909 0.0,0.31818181818181818 0.0,-0.34545454545454545 0.0,0.29090909090909091 0.0,-0.090909090909090909 0.0,0.18181818181818182 0.0,-0.25454545454545455 0.0,-1.0727272727272727 0.0,0.27272727272727273 0.0,-0.045454545454545455 0.0,0.56363636363636364 0.0,50.84375 0.0,-163.5625 0.0,-3.5625 0.0,-206.28125 0.0,246.5 0.0,-357.6875 0.0,-297.25 0.0,-474.3125 0.0,51.1875 0.0,146.9375 0.0,-465.375 0.0,56.375 0.0,110.25 0.0,-288.15625 0.0,-62.375 0.0,-369.34375 0.0
+random matrices	list	(A = Term[(3//2) 2; -4 (-1//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	7.25 0.0,-0.06896551724137931 0.0,0.55172413793103448 0.0,-0.27586206896551724 0.0,0.20689655172413793 0.0,145.59375 0.0,-127.25 0.0,63.625 0.0,81.96875 0.0
+random matrices	list	matexp(Term[(3//2) 2; -4 (-1//2)], 1//3)	1.0956473330392004 0.0,-1.378756553688794 0.0,0.68937827684439701 0.0,0.40626905619480338 0.0
+random matrices	set	eigvals(Term[(3//2) 2; -4 (-1//2)])	0.5 -2.6457513110645906,0.5 2.6457513110645906
+random matrices	list	(A = Term[0 (-3//2) 2; 1 (-3//2) (-1//2); -4 0 (-1//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-15.75 0.0,-0.047619047619047619 0.0,-0.15873015873015873 0.0,0.38095238095238095 0.0,0.047619047619047619 0.0,-0.50793650793650794 0.0,-0.38095238095238095 0.0,-0.2380952380952381 0.0,-0.12698412698412698 0.0,-0.095238095238095238 0.0,-65.4375 0.0,104.1875 0.0,-347.75 0.0,-104.53125 0.0,-31.96875 0.0,103.5 0.0,186.8125 0.0,3.96875 0.0,-83.03125 0.0
+random matrices	list	matexp(Term[0 (-3//2) 2; 1 (-3//2) (-1//2); -4 0 (-1//2)], 1//3)	0.53527678616818551 0.0,0.29589828327809481 0.0,-1.0208611467072683 0.0,-0.32179843511330903 0.0,0.5389423238650983 0.0,0.24409797960766637 0.0,0.54094282080459246 0.0,-0.015729402684894789 0.0,0.46869363773169356 0.0
+random matrices	set	eigvals(Term[0 (-3//2) 2; 1 (-3//2) (-1//2); -4 0 (-1//2)])	-0.1839086455933507 -3.1009405972057155,-1.6321827088132986 -1.1429264029119615e-31,-0.1839086455933507 3.1009405972057155
+random matrices	list	(A = Term[3 (-1//2) 4 (-3//2); (3//2) 0 4 4; 1 4 (-1//2) -1; -4 -3 1 1]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	320.0 0.0,0.01875 0.0,-0.02734375 0.0,0.1671875 0.0,-0.17421875 0.0,0.025 0.0,0.046875 0.0,0.05625 0.0,0.184375 0.0,-0.20625 0.0,0.30078125 0.0,0.1609375 0.0,-0.08359375 0.0,-0.278125 0.0,0.072265625 0.0,0.18671875 0.0,-0.082421875 0.0,3201.8125 0.0,-893.78125 0.0,945.4375 0.0,-2384.25 0.0,2946.34375 0.0,156.625 0.0,84.125 0.0,-1200.6875 0.0,3064.625 0.0,-496.625 0.0,1929.96875 0.0,-3878.6875 0.0,-80.21875 0.0,-497.625 0.0,838.5625 0.0,-316.9375 0.0
+random matrices	list	(A = Term[-2 3; (3//2) -3]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	1.5 0.0,-2.0 0.0,-1.0 0.0,-2.0 0.0,-1.3333333333333333 0.0,-864.5 0.0,772.125 0.0,1544.25 0.0,-1379.25 0.0
+random matrices	list	matexp(Term[-2 3; (3//2) -3], 1//3)	0.63339219248209457 0.0,0.23692416684209433 0.0,0.47384833368418866 0.0,0.47544274792069835 0.0
+random matrices	set	eigvals(Term[-2 3; (3//2) -3])	-0.32055052822966322 0.0,-4.6794494717703368 0.0
+random matrices	list	(A = Term[4 -1 -2; 2 (1//2) 1; 1 (1//2) 0]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-4.0 0.0,0.125 0.0,-0.25 0.0,-0.125 0.0,0.25 0.0,-0.5 0.0,0.75 0.0,0.0 0.0,2.0 0.0,-1.0 0.0,-4.0 0.0,178.0 0.0,89.0 0.0,-107.8125 0.0,-155.59375 0.0,-77.78125 0.0,-140.375 0.0,-230.8125 0.0,-115.4375 0.0
+random matrices	list	matexp(Term[4 -1 -2; 2 (1//2) 1; 1 (1//2) 0], 1//3)	3.1944357807559169 0.0,1.4847525690446902 0.0,0.74237628452234511 0.0,-0.78855020194026372 0.0,0.98859708298001722 0.0,0.071057679044701575 0.0,-1.392404734208853 0.0,-0.042580311582271298 0.0,0.82519156909947843 0.0
+random matrices	set	eigvals(Term[4 -1 -2; 2 (1//2) 1; 1 (1//2) 0])	2.5 -1.3228756555322953,2.5 1.3228756555322953,-0.5 0.0
+random matrices	list	(A = Term[-2 4 1 -3; 1 -4 (-3//2) (1//2); -2 0 -3 -4; -4 0 -2 2]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-96.0 0.0,-0.58333333333333333 0.0,-0.5 0.0,0.83333333333333333 0.0,-0.33333333333333333 0.0,-0.58333333333333333 0.0,-0.75 0.0,0.83333333333333333 0.0,-0.33333333333333333 0.0,0.25 0.0,0.25 0.0,-0.5 0.0,0.0 0.0,-0.22916666666666667 0.0,-0.0625 0.0,0.041666666666666667 0.0,0.083333333333333333 0.0,102.0 0.0,-1367.0 0.0,-4210.0 0.0,-2708.0 0.0,4584.0 0.0,-1252.0 0.0,8008.0 0.0,3920.0 0.0,3169.0 0.0,-2086.5 0.0,1917.0 0.0,1138.0 0.0,-50.0 0.0,-1219.0 0.0,-2666.0 0.0,1116.0 0.0
+random matrices	list	(A = Term[2 -1; -1 (-3//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-4.0 0.0,0.375 0.0,-0.25 0.0,-0.25 0.0,-0.5 0.0,54.625 0.0,-19.0625 0.0,-19.0625 0.0,-12.09375 0.0
+random matrices	list	matexp(Term[2 -1; -1 (-3//2)], 1//3)	2.0243940272404511 0.0,-0.39017963345347331 0.0,-0.39017963345347331 0.0,0.65876531015329453 0.0
+random matrices	set	eigvals(Term[2 -1; -1 (-3//2)])	2.2655644370746374 0.0,-1.7655644370746374 0.0
+random matrices	list	(A = Term[2 -2 0; (-1//2) -2 -1; 1 1 4]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-16.0 0.0,0.4375 0.0,-0.0625 0.0,-0.09375 0.0,-0.5 0.0,-0.5 0.0,0.25 0.0,-0.125 0.0,-0.125 0.0,0.3125 0.0,112.0 0.0,-88.0 0.0,456.0 0.0,-32.0 0.0,-32.0 0.0,16.0 0.0,160.0 0.0,-176.0 0.0,944.0 0.0
+random matrices	list	matexp(Term[2 -2 0; (-1//2) -2 -1; 1 1 4], 1//3)	2.0417986571061309 0.0,-0.27335423130421548 0.0,0.87593461878852344 0.0,-0.71715846101104191 0.0,0.51341711903259203 0.0,0.35857923050552096 0.0,0.18812923210290999 0.0,-0.54670846260843095 0.0,3.6996032786317227 0.0
+random matrices	set	eigvals(Term[2 -2 0; (-1//2) -2 -1; 1 1 4])	-2.0 0.0,2.0 0.0,4.0 0.0
+random matrices	list	(A = Term[0 -1 0 1; -3 -1 -2 0; -1 -1 1 2; (3//2) 1 -1 0]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-10.5 0.0,0.57142857142857143 0.0,-1.1428571428571429 0.0,-0.28571428571428571 0.0,-0.14285714285714286 0.0,-0.19047619047619048 0.0,0.047619047619047619 0.0,-0.2380952380952381 0.0,0.047619047619047619 0.0,-0.28571428571428571 0.0,0.57142857142857143 0.0,0.14285714285714286 0.0,0.57142857142857143 0.0,0.095238095238095238 0.0,0.47619047619047619 0.0,-0.38095238095238095 0.0,0.47619047619047619 0.0,-97.0 0.0,-253.25 0.0,-122.25 0.0,78.875 0.0,-77.75 0.0,-187.5 0.0,-93.5 0.0,63.0 0.0,-29.5 0.0,-48.5 0.0,-35.5 0.0,31.25 0.0,46.25 0.0,118.5 0.0,46.5 0.0,-37.5 0.0
+random matrices	list	(A = Term[(-3//2) 4; (1//2) -4]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	4.0 0.0,-1.0 0.0,-0.125 0.0,-1.0 0.0,-0.375 0.0,-362.59375 0.0,284.03125 0.0,2272.25 0.0,-1782.75 0.0
+random matrices	list	matexp(Term[(-3//2) 4; (1//2) -4], 1//3)	0.65944652824393178 0.0,0.07112594266068139 0.0,0.56900754128545112 0.0,0.30381681494052483 0.0
+random matrices	set	eigvals(Term[(-3//2) 4; (1//2) -4])	-0.86254139118231258 0.0,-4.6374586088176874 0.0
+random matrices	list	(A = Term[-4 -2 1; 1 4 2; (1//2) 1 2]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-23.0 0.0,-0.2608695652173913 0.0,0.043478260869565217 0.0,0.043478260869565217 0.0,-0.21739130434782609 0.0,0.36956521739130435 0.0,-0.13043478260869565 0.0,0.34782608695652174 0.0,-0.39130434782608696 0.0,0.60869565217391304 0.0,-901.0 0.0,343.25 0.0,146.125 0.0,-533.5 0.0,1513.5 0.0,547.25 0.0,-13.75 0.0,1247.5 0.0,444.5 0.0
+random matrices	list	matexp(Term[-4 -2 1; 1 4 2; (1//2) 1 2], 1//3)	0.18436439294660681 0.0,0.53267848234547178 0.0,0.22579676360539265 0.0,-0.82210209928688413 0.0,3.9187400433349189 0.0,0.85701830288421768 0.0,-0.034916203597333553 0.0,1.9572914711724948 0.0,2.2452459151338268 0.0
+random matrices	set	eigvals(Term[-4 -2 1; 1 4 2; (1//2) 1 2])	-3.8456908623872152 0.0,1.3221251305706684 0.0,4.5235657318165468 0.0
+random matrices	list	(A = Term[(3//2) 2 -4 3; 2 0 (-1//2) 0; 2 1 2 (-3//2); (3//2) -2 1 (-1//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-16.125 0.0,0.10852713178294574 0.0,0.10077519379844961 0.0,0.43410852713178295 0.0,0.79069767441860465 0.0,0.12403100775193798 0.0,-0.17054263565891473 0.0,-1.5038759689922481 0.0,-1.9534883720930233 0.0,0.15503875968992248 0.0,0.28682170542635659 0.0,0.62015503875968992 0.0,0.55813953488372093 0.0,0.18604651162790698 0.0,-0.25581395348837209 0.0,0.74418604651162791 0.0,1.0697674418604651 0.0,-267.78125 0.0,-180.96875 0.0,-222.1875 0.0,-32.15625 0.0,-36.875 0.0,-188.0 0.0,-373.125 0.0,-116.0 0.0,523.875 0.0,210.5625 0.0,-118.3125 0.0,31.5625 0.0,-362.4375 0.0,-132.09375 0.0,135.65625 0.0,-19.15625 0.0
+random matrices	list	(A = Term[(1//2) 4; -3 3]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	13.5 0.0,0.22222222222222222 0.0,0.22222222222222222 0.0,-0.2962962962962963 0.0,0.037037037037037037 0.0,615.03125 0.0,491.4375 0.0,-655.25 0.0,205.5 0.0
+random matrices	list	matexp(Term[(1//2) 4; -3 3], 1//3)	0.23902285154406926 0.0,-1.4651700458390809 0.0,1.9535600611187746 0.0,1.4599978897433034 0.0
+random matrices	set	eigvals(Term[(1//2) 4; -3 3])	1.75 -3.2307119958300214,1.75 3.2307119958300214
+random matrices	list	(A = Term[1 0 -3; 3 -1 2; -2 -1 -3]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	20.0 0.0,0.25 0.0,0.25 0.0,-0.25 0.0,0.15 0.0,-0.45 0.0,0.05 0.0,-0.15 0.0,-0.55 0.0,-0.05 0.0,31.0 0.0,178.0 0.0,-57.0 0.0,-111.0 0.0,307.0 0.0,-158.0 0.0,-252.0 0.0,649.0 0.0,-231.0 0.0
+random matrices	list	matexp(Term[1 0 -3; 3 -1 2; -2 -1 -3], 1//3)	1.7705201694441605 0.0,0.92914144437382282 0.0,-0.69139169643758873 0.0,0.12953532033907234 0.0,0.69052251198935473 0.0,-0.19457130782320997 0.0,-0.84278456414777459 0.0,0.0005366546292029191 0.0,0.56045053702107947 0.0
+random matrices	set	eigvals(Term[1 0 -3; 3 -1 2; -2 -1 -3])	2.4331614241571084 -5.2963073470648986e-33,-2.7165807120785542 -0.91648678290543209,-2.7165807120785542 0.91648678290543209
+random matrices	list	(A = Term[1 -1 -3 1; -2 -1 1 1; (3//2) 1 4 0; 0 -3 2 (3//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	40.5 0.0,0.16049382716049383 0.0,0.27777777777777778 0.0,-0.12962962962962963 0.0,0.72839506172839506 0.0,-0.30864197530864198 0.0,0.38888888888888889 0.0,0.018518518518518519 0.0,0.75308641975308642 0.0,0.14814814814814815 0.0,0.33333333333333333 0.0,0.11111111111111111 0.0,0.51851851851851852 0.0,0.098765432098765432 0.0,-0.44444444444444444 0.0,0.074074074074074074 0.0,-0.32098765432098765 0.0,-347.75 0.0,204.0 0.0,281.875 0.0,68.5 0.0,-32.375 0.0,-26.625 0.0,-64.125 0.0,-109.0625 0.0,-697.25 0.0,389.75 0.0,266.5 0.0,-154.75 0.0,-131.5625 0.0,98.0625 0.0,126.8125 0.0,32.59375 0.0
+random matrices	list	(A = Term[4 (3//2); -3 0]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	4.5 0.0,0.0 0.0,0.66666666666666667 0.0,-0.33333333333333333 0.0,0.88888888888888889 0.0,115.0 0.0,-180.75 0.0,90.375 0.0,-126.0 0.0
+random matrices	list	matexp(Term[4 (3//2); -3 0], 1//3)	3.1803799987852071 0.0,-1.9297494964271174 0.0,0.96487474821355869 0.0,0.60738067021571727 0.0
+random matrices	set	eigvals(Term[4 (3//2); -3 0])	2.0 -0.70710678118654752,2.0 0.70710678118654752
+random matrices	list	(A = Term[0 -2 -1; 4 -1 1; -1 0 -2]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-13.0 0.0,-0.15384615384615385 0.0,-0.53846153846153846 0.0,0.076923076923076923 0.0,0.30769230769230769 0.0,0.076923076923076923 0.0,-0.15384615384615385 0.0,0.23076923076923077 0.0,0.30769230769230769 0.0,-0.61538461538461538 0.0,-98.0 0.0,86.0 0.0,-11.0 0.0,-50.0 0.0,-137.0 0.0,28.0 0.0,-39.0 0.0,-59.0 0.0,-8.0 0.0
+random matrices	list	matexp(Term[0 -2 -1; 4 -1 1; -1 0 -2], 1//3)	0.67696563554873431 0.0,0.95675917275517266 0.0,-0.21106357849210949 0.0,-0.49713039617537545 0.0,0.39089881786546835 0.0,0.075003239191156477 0.0,-0.28606681768326596 0.0,0.023555480514218293 0.0,0.55485143532914125 0.0
+random matrices	set	eigvals(Term[0 -2 -1; 4 -1 1; -1 0 -2])	-0.55768889980154735 -2.5664990411212502,-0.55768889980154735 2.5664990411212502,-1.8846222003969053 0.0
+random matrices	list	(A = Term[-3 -2 0 1; (-1//2) (1//2) (3//2) (-3//2); -2 -2 (1//2) 4; 4 (3//2) -1 2]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	1.25 0.0,12.5 0.0,-22.0 0.0,6.0 0.0,-5.5 0.0,7.0 0.0,-12.0 0.0,4.0 0.0,-3.0 0.0,-4.6 0.0,8.0 0.0,-2.0 0.0,2.2 0.0,8.2 0.0,-14.0 0.0,4.0 0.0,-3.4 0.0,-155.125 0.0,113.71875 0.0,-163.5 0.0,54.03125 0.0,-71.6875 0.0,49.1875 0.0,-71.5 0.0,30.65625 0.0,38.875 0.0,-35.875 0.0,34.78125 0.0,-10.34375 0.0,-32.875 0.0,25.53125 0.0,-59.875 0.0,-5.40625 0.0
+random matrices	list	(A = Term[-2 -1; -2 (-1//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-1.0 0.0,0.5 0.0,-2.0 0.0,-1.0 0.0,2.0 0.0,-138.25 0.0,-117.625 0.0,-58.8125 0.0,-50.03125 0.0
+random matrices	list	matexp(Term[-2 -1; -2 (-1//2)], 1//3)	0.58259576454334386 0.0,-0.46064828326638917 0.0,-0.23032414163319458 0.0,0.92808197699313574 0.0
+random matrices	set	eigvals(Term[-2 -1; -2 (-1//2)])	-2.8507810593582122 0.0,0.35078105935821217 0.0
+random matrices	list	(A = Term[-4 (3//2) 3; 3 1 -2; -2 -2 -1]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	18.5 0.0,-0.27027027027027027 0.0,0.37837837837837838 0.0,-0.21621621621621622 0.0,-0.24324324324324324 0.0,0.54054054054054054 0.0,-0.59459459459459459 0.0,-0.32432432432432432 0.0,0.054054054054054054 0.0,-0.45945945945945946 0.0,-682.0 0.0,350.25 0.0,-282.5 0.0,763.125 0.0,-343.25 0.0,232.0 0.0,1305.75 0.0,-650.0 0.0,440.0 0.0
+random matrices	list	matexp(Term[-4 (3//2) 3; 3 1 -2; -2 -2 -1], 1//3)	0.22062305918025805 0.0,0.87747401637303867 0.0,-0.55908849686217824 0.0,0.12800683954834887 0.0,1.8125506567345602 0.0,-0.8309773944205774 0.0,0.37253749233601167 0.0,-0.3648821414633217 0.0,0.69026372921569798 0.0
+random matrices	set	eigvals(Term[-4 (3//2) 3; 3 1 -2; -2 -2 -1])	2.0597582107468666 6.0782349044861164e-31,-3.4754469043130747 -4.8232941199177085e-31,-2.5843113064337919 -2.0430890737822229e-31
+random matrices	list	(A = Term[1 -3 -1 0; (-3//2) 3 -2 0; (3//2) 3 3 (3//2); -2 (-3//2) -4 1]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	45.375 0.0,0.82644628099173554 0.0,0.099173553719008264 0.0,-0.47107438016528926 0.0,-0.082644628099173554 0.0,0.47933884297520661 0.0,0.29752066115702479 0.0,-0.41322314049586777 0.0,-0.24793388429752066 0.0,0.19834710743801653 0.0,0.077134986225895317 0.0,-0.033057851239669421 0.0,0.38016528925619835 0.0,-0.29752066115702479 0.0,-0.11570247933884298 0.0,0.049586776859504132 0.0,0.42975206611570248 0.0,500.125 0.0,-138.9375 0.0,-196.6875 0.0,497.75 0.0,-443.625 0.0,556.875 0.0,25.875 0.0,125.8125 0.0,389.375 0.0,24.75 0.0,31.875 0.0,561.25 0.0,318.0 0.0,-81.75 0.0,-338.8125 0.0,329.125 0.0
+random matrices	list	(A = Term[-2 4; (3//2) (3//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-9.0 0.0,-0.16666666666666667 0.0,0.16666666666666667 0.0,0.44444444444444444 0.0,0.22222222222222222 0.0,-257.75 0.0,131.71875 0.0,351.25 0.0,49.59375 0.0
+random matrices	list	matexp(Term[-2 4; (3//2) (3//2)], 1//3)	0.79205152058843908 0.0,0.54120645920662562 0.0,1.4432172245510016 0.0,2.0548665920705655 0.0
+random matrices	set	eigvals(Term[-2 4; (3//2) (3//2)])	-3.2603986446980739 0.0,2.7603986446980739 0.0
+random matrices	list	(A = Term[0 -4 -2; -1 1 1; 1 -2 (1//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-8.0 0.0,-0.3125 0.0,-0.1875 0.0,-0.125 0.0,-0.75 0.0,-0.25 0.0,0.5 0.0,0.25 0.0,-0.25 0.0,0.5 0.0,-26.25 0.0,12.875 0.0,-28.1875 0.0,51.5 0.0,-45.25 0.0,68.625 0.0,56.375 0.0,-34.3125 0.0,2.53125 0.0
+random matrices	list	matexp(Term[0 -4 -2; -1 1 1; 1 -2 (1//2)], 1//3)	1.074992935320973 0.0,-0.32528976309897267 0.0,0.48893714152833662 0.0,-1.3011590523958907 0.0,1.4657416497916913 0.0,-1.1087921858001644 0.0,-0.97787428305667324 0.0,0.5543960929000822 0.0,0.8612488464829223 0.0
+random matrices	set	eigvals(Term[0 -4 -2; -1 1 1; 1 -2 (1//2)])	-1.5416607640190414 -3.5590122279129733e-32,1.5208303820095207 -1.6959610863758378,1.5208303820095207 1.6959610863758378
+random matrices	list	(A = Term[(-1//2) 4 1 (3//2); -1 3 -1 2; 1 3 -4 -2; 3 -4 4 -3]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-49.0 0.0,-0.71428571428571429 0.0,0.30612244897959184 0.0,0.3673469387755102 0.0,-0.6326530612244898 0.0,1.8571428571428571 0.0,-0.22448979591836735 0.0,-0.46938775510204082 0.0,1.5306122448979592 0.0,0.14285714285714286 0.0,0.08163265306122449 0.0,-0.10204081632653061 0.0,-0.10204081632653061 0.0,0.78571428571428571 0.0,-0.051020408163265306 0.0,-0.061224489795918367 0.0,0.43877551020408163 0.0,-123.53125 0.0,414.5625 0.0,-454.4375 0.0,-942.8125 0.0,372.875 0.0,-795.75 0.0,-486.75 0.0,2264.75 0.0,-200.0625 0.0,488.125 0.0,960.125 0.0,-1483.625 0.0,120.84375 0.0,-380.1875 0.0,1049.8125 0.0,752.9375 0.0
+random matrices	list	(A = Term[(-1//2) 1; -4 -4]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	6.0 0.0,-0.66666666666666667 0.0,0.66666666666666667 0.0,-0.16666666666666667 0.0,-0.083333333333333333 0.0,181.96875 0.0,-326.25 0.0,81.5625 0.0,-103.5 0.0
+random matrices	list	matexp(Term[(-1//2) 1; -4 -4], 1//3)	0.71876515559585175 0.0,-0.61894446839424245 0.0,0.15473611709856061 0.0,0.1771887457508896 0.0
+random matrices	set	eigvals(Term[(-1//2) 1; -4 -4])	-2.25 -0.96824583655185422,-2.25 0.96824583655185422
+random matrices	list	(A = Term[-3 3 (1//2); (-3//2) -1 (-1//2); 1 -2 0]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	3.5 0.0,-0.28571428571428571 0.0,-0.14285714285714286 0.0,1.1428571428571429 0.0,-0.28571428571428571 0.0,-0.14285714285714286 0.0,-0.85714285714285714 0.0,-0.28571428571428571 0.0,-0.64285714285714286 0.0,2.1428571428571429 0.0,194.5 0.0,42.25 0.0,-74.0 0.0,-59.5 0.0,140.25 0.0,85.5 0.0,0.5 0.0,40.125 0.0,16.25 0.0
+random matrices	list	matexp(Term[-3 3 (1//2); (-3//2) -1 (-1//2); 1 -2 0], 1//3)	0.26890801869040847 0.0,-0.26665347509457996 0.0,0.30811899582920906 0.0,0.46220694340762043 0.0,0.61852098491805347 0.0,-0.43848797470456937 0.0,0.04740948774229528 0.0,-0.16294699876229697 0.0,1.0688399943103415 0.0
+random matrices	set	eigvals(Term[-3 3 (1//2); (-3//2) -1 (-1//2); 1 -2 0])	-2.2200205919816538 -1.7393417003609404,-2.2200205919816538 1.7393417003609404,0.44004118396330765 0.0
+random matrices	list	(A = Term[-4 -2 (-3//2) (1//2); -4 0 -2 (3//2); 0 -2 -2 2; 0 -1 4 2]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	140.0 0.0,-0.13571428571428571 0.0,-0.34285714285714286 0.0,0.057142857142857143 0.0,-0.28571428571428571 0.0,-0.11428571428571429 0.0,0.34285714285714286 0.0,-0.057142857142857143 0.0,0.28571428571428571 0.0,0.15178571428571429 0.0,-0.14285714285714286 0.0,-0.14285714285714286 0.0,0.21428571428571429 0.0,-0.032142857142857143 0.0,-0.028571428571428571 0.0,0.17142857142857143 0.0,0.14285714285714286 0.0,-5193.0 0.0,-4033.0 0.0,-2028.0 0.0,680.0 0.0,-2862.0 0.0,-2429.0 0.0,-1342.5 0.0,-0.25 0.0,-4958.5 0.0,-3890.5 0.0,-2214.0 0.0,856.0 0.0,1983.375 0.0,1714.375 0.0,941.5 0.0,-130.5 0.0
+random matrices	list	(A = Term[3 (-3//2); 1 -1]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-1.5 0.0,0.66666666666666667 0.0,0.66666666666666667 0.0,-1.0 0.0,-2.0 0.0,129.75 0.0,36.25 0.0,-54.375 0.0,-15.25 0.0
+random matrices	list	matexp(Term[3 (-3//2); 1 -1], 1//3)	2.5680611284214938 0.0,0.48704248466792284 0.0,-0.73056372700188425 0.0,0.61989118974980247 0.0
+random matrices	set	eigvals(Term[3 (-3//2); 1 -1])	2.5811388300841897 0.0,-0.58113883008418967 0.0
+random matrices	list	(A = Term[1 2 (-1//2); -3 0 0; 0 -3 0]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-4.5 0.0,0.0 0.0,0.0 0.0,-2.0 0.0,-0.33333333333333333 0.0,0.0 0.0,-0.66666666666666667 0.0,0.0 0.0,-0.33333333333333333 0.0,-1.3333333333333333 0.0,125.5 0.0,-30.0 0.0,-139.5 0.0,-3.25 0.0,115.5 0.0,-76.5 0.0,-5.0 0.0,-23.25 0.0,22.5 0.0
+random matrices	list	matexp(Term[1 2 (-1//2); -3 0 0; 0 -3 0], 1//3)	0.96951452550393257 0.0,-1.0519288990203325 0.0,0.52790107989792089 0.0,0.78926944599654183 0.0,0.61887155916382173 0.0,-0.87596187238769223 0.0,-0.17532148317005542 0.0,0.087983513316320148 0.0,0.97080561242910232 0.0
+random matrices	set	eigvals(Term[1 2 (-1//2); -3 0 0; 0 -3 0])	0.81930956390758538 -2.5249129404231233,0.81930956390758538 2.5249129404231233,-0.63861912781517075 0.0
+random matrices	list	(A = Term[-1 (-3//2) -1 -1; 1 -3 3 -1; 2 (1//2) 1 (1//2); 2 1 (3//2) 4]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-29.875 0.0,0.46861924686192469 0.0,-0.62761506276150628 0.0,-0.7196652719665272 0.0,0.19246861924686192 0.0,-0.10460251046025105 0.0,-0.092050209205020921 0.0,0.26778242677824268 0.0,-0.025104602510460251 0.0,0.79497907949790795 0.0,-0.100418410041841 0.0,-0.43514644351464435 0.0,-0.20920502092050209 0.0,-0.0083682008368200837 0.0,-0.16736401673640167 0.0,-0.058577405857740586 0.0,0.31799163179916318 0.0,-65.0 0.0,-75.375 0.0,21.375 0.0,378.4375 0.0,-143.25 0.0,-308.8125 0.0,94.09375 0.0,86.6875 0.0,59.625 0.0,201.6875 0.0,-51.5625 0.0,191.59375 0.0,-131.375 0.0,-161.5625 0.0,36.65625 0.0,624.5 0.0
+random matrices	list	(A = Term[3 2; -2 -1]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	1.0 0.0,-1.0 0.0,2.0 0.0,-2.0 0.0,3.0 0.0,11.0 0.0,-10.0 0.0,10.0 0.0,-9.0 0.0
+random matrices	list	matexp(Term[3 2; -2 -1], 1//3)	2.3260207084768159 0.0,-0.93040828339072635 0.0,0.93040828339072635 0.0,0.46520414169536318 0.0
+random matrices	set	eigvals(Term[3 2; -2 -1])	0.99999999999999911 0.0,1.0000000000000009 0.0
+random matrices	list	(A = Term[(3//2) (-1//2) -1; 0 2 3; 4 (3//2) -2]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-10.75 0.0,0.79069767441860465 0.0,-1.1162790697674419 0.0,0.74418604651162791 0.0,0.23255813953488372 0.0,-0.093023255813953488 0.0,0.39534883720930233 0.0,-0.046511627906976744 0.0,0.4186046511627907 0.0,-0.27906976744186047 0.0,-61.90625 0.0,73.5 0.0,44.75 0.0,-27.03125 0.0,8.0 0.0,9.125 0.0,-20.375 0.0,42.75 0.0,-73.5 0.0
+random matrices	list	matexp(Term[(3//2) (-1//2) -1; 0 2 3; 4 (3//2) -2], 1//3)	1.3419527101907048 0.0,0.8224908207380458 0.0,1.3007539817408585 0.0,-0.40248740376620401 0.0,2.2242264260541022 0.0,0.40210661599260885 0.0,-0.42799984802747036 0.0,1.0783768388978996 0.0,0.51222703394422079 0.0
+random matrices	set	eigvals(Term[(3//2) (-1//2) -1; 0 2 3; 4 (3//2) -2])	1.9266550616476393 -0.92522105184355206,1.9266550616476393 0.92522105184355206,-2.3533101232952787 0.0
+random matrices	list	(A = Term[-3 1 -1 0; 4 1 -3 (-1//2); -1 -2 -2 0; 0 -2 0 0]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	-5.0 0.0,-0.4 0.0,0.0 0.0,0.2 0.0,-4.4 0.0,0.0 0.0,0.0 0.0,0.0 0.0,-2.0 0.0,0.2 0.0,0.0 0.0,-0.6 0.0,5.2 0.0,-0.4 0.0,-0.5 0.0,0.7 0.0,-8.4 0.0,-617.0 0.0,981.0 0.0,228.0 0.0,246.0 0.0,114.0 0.0,103.0 0.0,-333.0 0.0,-288.0 0.0,-297.0 0.0,-237.0 0.0,-215.0 0.0,72.0 0.0,-1.5 0.0,-72.0 0.0,-10.5 0.0,10.0 0.0
+random matrices	list	(A = Term[-2 1; -2 (1//2)]; [det(A); vec(inv(A)); vec(matpow(A, 5))])	1.0 0.0,0.5 0.0,2.0 0.0,-1.0 0.0,-2.0 0.0,1.75 0.0,1.375 0.0,-0.6875 0.0,0.03125 0.0
+random matrices	list	matexp(Term[-2 1; -2 (1//2)], 1//3)	0.43807049857727497 0.0,-0.51500424860832376 0.0,0.25750212430416188 0.0,1.0818258093376797 0.0
+random matrices	set	eigvals(Term[-2 1; -2 (1//2)])	-0.75 -0.66143782776614765,-0.75 0.66143782776614765

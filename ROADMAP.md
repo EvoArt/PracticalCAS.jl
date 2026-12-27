@@ -17,7 +17,7 @@ PracticalProbability.jl using it for the algebra inside probability expressions.
 - [x] Text and LaTeX printing; `evalf`, `lambdify`.
 - [x] Multivariate polynomials over ℚ: gcd, `cancel`, `expand`, `factor`
       (content, square-free, linear factors, quadratic discriminants, polynomials
-      in xᵏ), `collect`, `polycoeffs`.
+      in xᵏ; complete in one variable), `collect`, `polycoeffs`.
 - [x] `simplify` (cancel/factor/expand/trig, sqrt and abs under assumptions,
       logs of positives); conditions simplified and decided under assumptions.
 - [x] `solve`: polynomial and rational equations and systems with parameters,
@@ -75,6 +75,10 @@ PracticalProbability.jl using it for the algebra inside probability expressions.
       numerical trajectories, equilibria marked by local stability, and SVG,
       TikZ, and CeTZ output, in the style of PracticalProbability's diagrams.
 
+- [x] Tests against other systems (Mathematica, SymPy, mpmath: `test/reference/`) and
+      against finite differences, quadrature and Runge–Kutta (`test/numeric.jl`).
+- [x] A precompiled workload covering the first call of each kind (`src/precompile.jl`).
+
 ## Next, for Otto & Day
 
 - [ ] Kolmogorov equations through generating-function PDEs (first-order
@@ -93,13 +97,15 @@ PracticalProbability.jl using it for the algebra inside probability expressions.
 
 ## Next, general CAS
 
-- [ ] Full univariate factorisation over ℤ (Zassenhaus) and multivariate (Wang).
+- [ ] Zassenhaus for univariate polynomials with very many roots (all smaller ones are
+      factored by recombining roots); multivariate factorisation (Wang).
 - [ ] Gröbner bases for polynomial systems; `RootOf` arithmetic.
 - [ ] Integration, beyond the current heuristic completeness: the full Risch
       decision procedure for transcendental towers (proving non-integrability),
       algebraic functions beyond √quadratic (Trager), real forms of `RootOf`
       sums of higher degree, polylogarithms, Fresnel integrals, incomplete
-      gamma; hyperbolic forms of results; precompiled workloads for latency.
+      gamma; hyperbolic forms of results. `test/reference/unsolved.txt` lists
+      textbook integrals, limits and sums that Mathematica does and this doesn't.
 - [ ] Gruntz algorithm for limits.
 - [ ] Symbolic sums and products (Gosper), recurrence solving (Petkovšek).
 - [ ] Piecewise functions and conditions in results (`x^(n+1)/(n+1)` for

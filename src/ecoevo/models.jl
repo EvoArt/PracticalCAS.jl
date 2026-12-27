@@ -16,7 +16,7 @@ struct ODEModel <: DynModel
     vars::Vector{Sym}
     rhs::Vector{Term}
 end
-ode(ps::Pair...) = ODEModel(Sym[p.first for p in ps], Term[toterm(p.second) for p in ps])
+@doc (@doc ODEModel) ode(ps::Pair...) = ODEModel(Sym[p.first for p in ps], Term[toterm(p.second) for p in ps])
 
 """
     recurrence(n => next, ...)
@@ -29,7 +29,7 @@ struct MapModel <: DynModel
     vars::Vector{Sym}
     rhs::Vector{Term}
 end
-recurrence(ps::Pair...) = MapModel(Sym[p.first for p in ps], Term[toterm(p.second) for p in ps])
+@doc (@doc MapModel) recurrence(ps::Pair...) = MapModel(Sym[p.first for p in ps], Term[toterm(p.second) for p in ps])
 
 function Base.show(io::IO, m::ODEModel)
     println(io, "Continuous-time model:")
@@ -51,11 +51,13 @@ _iscont(::MapModel) = false
     equilibria(m) -> Vector{Dict}
 
 The equilibria of a model: where the rates are zero (continuous time) or where
-`n(t+1) = n(t)` (discrete time).
+`n(t+1) = n(t)` (discrete time). Solutions that are certainly not real are left out.
 """
 function equilibria(m::DynModel)
     eqs = _iscont(m) ? m.rhs : Term[f - v for (f, v) in zip(m.rhs, m.vars)]
     sols = solve(eqs, m.vars)
+    # the variables are real, so drop solutions that certainly are not
+    filter!(s -> !any(p -> p.first.info.real && _nonreal(p.second), s), sols)
     # unknowns left free are free parameters of a line of equilibria; keep them
     return [Dict{Sym,Term}(v => get(s, v, v) for v in m.vars) for s in sols]
 end

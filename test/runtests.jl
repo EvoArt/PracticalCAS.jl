@@ -2,6 +2,7 @@ using PracticalCAS
 using PracticalCAS: Add, Mul, Pow, Q
 using LinearAlgebra
 using Test
+using Random
 
 # equal as functions (a - b simplifies to zero)
 ≅(a, b) = isequiv(a, b)
@@ -18,5 +19,11 @@ numeq(a, b, ps...) = isapprox(evalf(toterm(a), ps...), evalf(toterm(b), ps...); 
     include("ode.jl")
     include("ecoevo.jl")
     include("plotting.jl")
+    include("properties.jl")
+    include("interface.jl")
+    include("theory.jl")
+    include("corners.jl")
+    include("numeric.jl")
+    include("reference.jl")
     include("examples.jl")
 end

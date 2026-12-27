@@ -68,7 +68,7 @@ function _integrate(f::Term, x::Sym)
     ctx = _IntCtx()
     F = _irec(ctx, g, x)
     F === nothing && return nothing
-    F = _dropconst(_postint(F), x)
+    F = _dropconst(_postint(F, x), x)
     S = _safe(simplify, F)
     if S !== nothing && S != F && complexity(S) <= complexity(F) && _verify(S, g, x)
         F = S
@@ -155,15 +155,6 @@ function _facts_ok(d)
     return true
 end
 
-function _numval(t::Term, d)
-    try
-        v = _ev(subs(t, d))
-        return v isa Number ? v : nothing
-    catch err
-        err isa InterruptException && rethrow()
-        return nothing
-    end
-end
 
 _hasintegral(F::Term) = !isempty(_collect_sub!(Term[], y -> y isa Fn && y.head in (:Integral, :Limit, :re, :im), F))
 
@@ -228,10 +219,19 @@ function _dropconst(F::Term, x::Sym)
     return F isa Add ? H : (complexity(H) <= complexity(F) + 4 ? H : F)
 end
 
-# atan(tan(u)) = u and log(-u) for log(u) with u ≤ 0, each up to a constant
-function _postint(F::Term)::Term
-    F isa Union{Num,Const,Sym} && return F
-    y = _map(_postint, F)
+# atan(tan(u)) = u, log(-u) for log(u) with u ≤ 0, and log(u) for log(k u): each up to a
+# constant, so only in a summand that is x-free apart from it
+function _postint(F::Term, x::Sym)::Term
+    has(F, x) || return F
+    F isa Add && return _map(y -> _postint(y, x), F)
+    if F isa Mul
+        deps = [i for (i, (b, e)) in enumerate(F.factors) if has(b, x) || has(e, x)]
+        length(deps) == 1 || return F
+        b, e = F.factors[deps[1]]
+        e == ONE || return F
+        return _mul(Term[Num(F.c); [i == deps[1] ? _postint(b, x) : _pow(c, k) for (i, (c, k)) in enumerate(F.factors)]])
+    end
+    y = F
     if y isa Fn && y.head === :atan && y.args[1] isa Fn && y.args[1].head === :tan
         return y.args[1].args[1]
     end
@@ -261,6 +261,7 @@ function integrate(f, x::Sym, a, b)
     r === nothing || return r
     F = integrate(f, x)
     F isa Fn && F.head === :Integral && return unev
+    _cut_risk(F, x) && return unev
     _pole_inside(f, x, a, b) && return unev
     pts = _tan_jumps(F, x, a, b)
     pts === nothing && return unev
@@ -277,6 +278,11 @@ function integrate(f, x::Sym, a, b)
     (has(r, INF) && length(total) > 1) && return unev
     return simplify(r)
 end
+
+# whether F has the logarithm of a complex function of x that isn't linear in x: it may cross
+# the branch cut, and F jump there
+_cut_risk(F::Term, x::Sym) = !isempty(_collect_sub!(Term[], y -> y isa Fn && y.head === :log && has(y, x) &&
+    !isempty(_collect_sub!(Term[], z -> z isa Fn && z.head === :RootOf, y)) && _linear(y.args[1], x) === nothing, F))
 
 _numbound(a::Term) = (a == INF ? Inf : a == MINF ? -Inf : (v = _numval(a, Dict{Term,Term}()); v isa Real ? Float64(v) : nothing))
 

@@ -207,3 +207,10 @@ function Base.collect(x::Term, v::Term)
     num = _add(Term[_mul((factor(c), _pow(v, Num(k - 1)))) for (k, c) in enumerate(cs)])
     return d == ONE ? num : _quot(num, factor(d))
 end
+
+# linear in x: (α, β) with u = αx + β, α ≠ 0
+function _linear(u::Term, x::Sym)
+    cs = polycoeffs(u, x)
+    (cs === nothing || length(cs) != 2 || iszero(cs[2]) || has(cs[2], x)) && return nothing
+    return (cs[2], cs[1])
+end

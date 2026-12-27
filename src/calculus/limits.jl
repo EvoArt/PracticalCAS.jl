@@ -253,6 +253,34 @@ or `:right`). Returns `∞`/`-∞` for divergence to infinity, and an unevaluate
 `Limit(…)` if it cannot decide (or the one-sided limits differ).
 """
 function limit(f, x::Sym, a; dir::Symbol = :both)
+    r = _limit(f, x, a, dir)
+    r isa Fn && r.head === :Limit || return r
+    s = _squeeze(toterm(f), x, a, dir)
+    return s === nothing ? r : s
+end
+
+# summand by summand, those with a bounded sin or cos times something that tends to 0
+function _squeeze(f::Term, x::Sym, a, dir::Symbol)
+    f = _safe(expand, f)
+    f === nothing && return nothing
+    osc(b) = b isa Fn && b.head in (:sin, :cos) && has(b, x) && _isreal_struct(b.args[1])
+    rest, any0 = Term[], false
+    for s in _summands(f)
+        fs = s isa Mul ? s.factors : [s => ONE]
+        if any(p -> osc(p.first) && p.second isa Num && p.second.val > 0, fs)
+            g = _mul(Term[s isa Mul ? Num(s.c) : ONE; [_pow(b, e) for (b, e) in fs if !(osc(b) && e isa Num && e.val > 0)]])
+            _limit(g, x, a, dir) == ZERO || return nothing
+            any0 = true
+        else
+            push!(rest, s)
+        end
+    end
+    any0 || return nothing
+    r = _limit(_add(rest), x, a, dir)
+    return r isa Fn && r.head === :Limit ? nothing : r
+end
+
+function _limit(f, x::Sym, a, dir::Symbol)
     _LIMBUDGET[] = 200
     f = toterm(f)
 
@@ -286,7 +314,7 @@ _limres(v, f, x, a) = v === nothing ? Fn(:Limit, Term[f, x, a]) : v
 # a value that is not a usable limit: log(0), 0^negative, ∞ inside
 function _singular(v::Term)
     has(v, INF) && return true
-    bad = _collect_sub!(Term[], y -> (y isa Fn && y.head === :log && y.args[1] == ZERO) ||
+    bad = _collect_sub!(Term[], y -> (y isa Fn && y.head in (:log, :Ei, :Ci) && y.args[1] == ZERO) ||
                                      (y isa Pow && y.base == ZERO), v)
     return !isempty(bad)
 end

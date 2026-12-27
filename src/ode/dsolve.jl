@@ -1,6 +1,7 @@
 # Ordinary differential equations.
 
 const _REAL = SymInfo(true, false, nothing, false, nothing, false)
+const _CPLXCONST = Sym(:_D, SymInfo(false, false, nothing, false, nothing, false))
 _const(i::Int) = Sym(Symbol("C", join(Char(0x2080 + d) for d in reverse(digits(i)))), _REAL)
 
 """
@@ -36,6 +37,16 @@ function dsolve(rhs, y::Sym, t::Sym; ic = nothing, t0 = 0)
         C = _const(1)
         out = Term[]
         for s in sols
+            # exp(C) stands for any nonzero constant, so take C = log(D) for a D of either sign
+            if any(e -> has(e, C), _collect_sub!(Term[], e -> e isa Fn && e.head === :exp, s))
+                sD = simplify(subs(s, C => _log(_CPLXCONST)))
+                ds = has(sD, _CPLXCONST) && isempty(_collect_sub!(Term[], e -> e == _log(_CPLXCONST), sD)) ?
+                     _solve1(subs(sD, t => t0) - toterm(ic), _CPLXCONST) : Term[]
+                if !isempty(ds)
+                    append!(out, simplify(subs(sD, _CPLXCONST => c)) for c in ds)
+                    continue
+                end
+            end
             cs = _solve1(subs(s, t => t0) - toterm(ic), C)
             for c in cs
                 push!(out, simplify(subs(s, C => c)))
@@ -44,6 +55,12 @@ function dsolve(rhs, y::Sym, t::Sym; ic = nothing, t0 = 0)
         out = _dedupe(out)
         # keep the branches that really pass through the initial value
         out = filter(s -> isequiv(subs(s, t => t0), ic), out)
+        # and, of several, the ones that solve the equation from there on (squaring
+        # while solving for y brings in others)
+        if length(out) > 1
+            good = filter(s -> _verify(s, subs(f, y => s), t), out)
+            isempty(good) || (out = good)
+        end
         sols = out
     end
     return length(sols) == 1 ? sols[1] : sols

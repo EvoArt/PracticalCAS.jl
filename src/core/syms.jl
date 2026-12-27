@@ -3,6 +3,8 @@
 _q(x::Real) = isinf(x) ? nothing : Q(x)
 _q(::Nothing) = nothing
 _q(x::Num) = x.val isa Q ? x.val : Q(x.val)
+_q(x::Term) = (x == INF || x == -INF) ? nothing :
+              throw(ArgumentError("a bound on a symbol must be a number or ±∞, got $x"))
 
 """
     sym(name; real = true, positive, negative, nonnegative, nonpositive,
@@ -36,13 +38,23 @@ const _FLAGS = Dict(:positive => :positive, :negative => :negative,
     :nonpositive => :nonpositive, :nonpos => :nonpositive, :real => :real,
     :complex => :complex, :integer => :integer, :natural => :natural)
 
+function _allflags(xs)
+    for a in xs
+        a isa Symbol && haskey(_FLAGS, a) || return false
+    end
+    return true
+end
 function _spec_kwargs(spec)
     if spec isa Symbol
         haskey(_FLAGS, spec) || error("@syms: unknown assumption `$spec`")
         f = _FLAGS[spec]
         return f === :real ? Any[] : Any[Expr(:kw, f, true)]
-    elseif spec isa Expr && spec.head === :tuple && all(a -> a isa Symbol && haskey(_FLAGS, a), spec.args)
-        return reduce(vcat, (_spec_kwargs(a) for a in spec.args); init = Any[])
+    elseif spec isa Expr && spec.head === :tuple && _allflags(spec.args)
+        out = Any[]                       # a plain loop: it compiles in no time
+        for a in spec.args
+            append!(out, _spec_kwargs(a))
+        end
+        return out
     elseif spec isa Expr && spec.head === :tuple && length(spec.args) == 2
         return Any[Expr(:kw, :lo, esc(spec.args[1])), Expr(:kw, :hi, esc(spec.args[2]))]
     elseif spec isa Expr && spec.head === :vect && length(spec.args) == 2

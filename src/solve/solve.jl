@@ -29,8 +29,31 @@ which case solutions may be missing.
 solve(eq::Eqn, x::Sym) = solve(eq.lhs - eq.rhs, x)
 solve(f::Number, x::Sym) = solve(toterm(f), x)
 function solve(f::Term, x::Sym)
-    sols = _solve1(f, x)
+    sols = filter(s -> !_spurious(f, x, s), _solve1(f, x))
     return _dedupe([simplify(s) for s in sols])
+end
+
+# whether the number s plainly does not satisfy f = 0: combining logarithms and undoing
+# powers can bring in such values. (Undecided, so kept, when parameters are left.)
+function _spurious(f::Term, x::Sym, s::Term)
+    isempty(filter(!=(x), free_symbols(f))) && isempty(free_symbols(s)) || return false
+    z, scale = _numval(s, Dict{Term,Term}()), 1.0
+    z === nothing && return false
+    v = _numval(f, Dict{Term,Term}(x => toterm(z)))
+    v === nothing && return false
+    for t in _summands(f)
+        w = _numval(t, Dict{Term,Term}(x => toterm(z)))
+        w === nothing || (scale = max(scale, abs(w)))
+    end
+    return abs(v) > 1e-5 * scale
+end
+
+# certainly not real
+function _nonreal(s::Term)
+    im_ = _safe(z -> simplify(_reim(z)[2]), s)
+    im_ === nothing && return false
+    m = sign_of(im_)
+    return m == POS || m == NEG
 end
 
 function _dedupe(xs)
@@ -77,7 +100,23 @@ function _solve_factor(g::Term, x::Sym)::Vector{Term}
     xg = _xgens(g, x)
     if xg == Term[x]
         return _solve_poly(g, x)
-    elseif length(xg) == 1
+    end
+    # u^(1/q) with u = αx + β, and perhaps x: substitute x = (y^q - β)/α
+    roots = filter(h -> h isa Pow && h.exp isa Num && h.exp.val isa Q && numerator(h.exp.val) == 1, xg)
+    if length(roots) == 1 && all(h -> h == x || h == roots[1], xg)
+        other = roots[1]
+        lin = _linear(other.base, x)
+        if lin !== nothing
+            q = Int(denominator(other.exp.val))
+            y = Sym(gensym(:y), SymInfo(true, false, Q(0), false, nothing, false))
+            back(v) = cancel((_pow(v, Num(q)) - lin[2]) / lin[1])
+            gy = cancel(subs(subs(g, other => y), x => back(y)))
+            if !has(gy, x)
+                return Term[back(v) for v in _solve1(gy, y) if !isnegative(v) && !_nonreal(v)]
+            end
+        end
+    end
+    if length(xg) == 1
         h = xg[1]
         H = Sym(gensym(:H), SymInfo(false, false, nothing, false, nothing, false))
         gh = subs(g, h => H)
@@ -88,19 +127,48 @@ function _solve_factor(g::Term, x::Sym)::Vector{Term}
             append!(out, _invert(h, v, x))
         end
         return out
-    elseif length(xg) == 2 && x in xg
-        # x and x^(1/q): substitute x = y^q
-        other = xg[1] == x ? xg[2] : xg[1]
-        if other isa Pow && other.base == x && other.exp isa Num && other.exp.val isa Q && numerator(other.exp.val) == 1
-            q = Int(denominator(other.exp.val))
-            y = Sym(gensym(:y), SymInfo(true, false, Q(0), false, nothing, false))
-            gy = cancel(subs(g, Dict{Term,Term}(other => y, x => _pow(y, Num(q)))))
-            ys = _solve1(gy, y)
-            return Term[_pow(v, Num(q)) for v in ys if !isnegative(v)]
-        end
+    end
+    # several exponentials, all integer powers of one: exp(x) and exp(-x), or 2^x and 4^x
+    r = _common_exp(xg, x)
+    if r !== nothing
+        u, ks = r
+        H = Sym(gensym(:H), SymInfo(false, false, nothing, false, nothing, false))
+        gh = cancel(subs(g, Dict{Term,Term}(h => _pow(H, Num(k)) for (h, k) in zip(xg, ks))))
+        has(gh, x) || return reduce(vcat, (_invert(_exp(u), v, x) for v in _solve1(gh, H) if !iszero(v)); init = Term[])
     end
     _warn_unsolved(g, x)
     return Term[]
+end
+
+# (u, [k₁, …]) with the generators equal to exp(k₁u), …, for integers kᵢ; or nothing
+function _common_exp(xg, x::Sym)
+    logs = Term[]
+    for h in xg
+        if h isa Fn && h.head === :exp
+            push!(logs, h.args[1])
+        elseif h isa Pow && !has(h.base, x) && ispositive(h.base)
+            push!(logs, h.exp * _log(h.base))
+        else
+            return nothing
+        end
+    end
+    length(logs) >= 2 || return nothing
+    qs = Q[]
+    for l in logs
+        q = simplify(l / logs[1])
+        if !(q isa Num)                 # log(4)/log(2)
+            v = _numval(q, Dict{Term,Term}())
+            v isa Real && isfinite(v) || return nothing
+            w = Num(Q(rationalize(BigInt, v; tol = 1e-10)))
+            max(abs(numerator(w.val)), denominator(w.val)) < 1000 || return nothing
+            l isa Mul && logs[1] isa Mul && isequiv(_exp(expand(denominator(w.val) * subs(l, x => 1))), _exp(expand(numerator(w.val) * subs(logs[1], x => 1)))) || return nothing
+            q = w
+        end
+        q.val isa Q || return nothing
+        push!(qs, q.val)
+    end
+    k = Q(gcd(numerator.(qs)), lcm(denominator.(qs)))
+    return cancel(k * logs[1]), Int[Int(q / k) for q in qs]
 end
 
 function _solve_poly(g::Term, x::Sym)::Vector{Term}
@@ -127,9 +195,15 @@ function _solve_poly(g::Term, x::Sym)::Vector{Term}
         gy = _add(Term[_mul((cs[i+1], _pow(Y, Num(div(i, k))))) for i in nz])
         out = Term[]
         for v in _solve_poly(gy, Y)
-            r = _pow(v, Num(Q(1) // k))
+            # all k-th roots of v; for odd k and v < 0 start from the real one
+            neg = isodd(k) && isnegative(v)
+            r = neg ? -_pow(-v, Num(Q(1) // k)) : _pow(v, Num(Q(1) // k))
             push!(out, r)
             iseven(k) && push!(out, -r)
+            for j in 1:(k-1)÷2
+                θ = PI * Q(2j, k)
+                push!(out, expand(r * (_cos(θ) + IM * _sin(θ))), expand(r * (_cos(θ) - IM * _sin(θ))))
+            end
         end
         return out
     end
@@ -156,6 +230,14 @@ function _invert(h::Term, v::Term, x::Sym)::Vector{Term}
             _fncall(:acos, Term[v])
         elseif h.head === :tan
             _fncall(:atan, Term[v])
+        elseif h.head === :asin
+            _sin(v)
+        elseif h.head === :acos
+            _cos(v)
+        elseif h.head === :atan
+            _fncall(:tan, Term[v])
+        elseif h.head === :tanh
+            _log((1 + v) / (1 - v)) / 2
         else
             nothing
         end

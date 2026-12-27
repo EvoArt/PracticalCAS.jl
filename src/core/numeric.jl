@@ -113,7 +113,7 @@ end
 
 # ---- compilation -------------------------------------------------------------------
 
-_jl(x::Num, env) = x.val isa Q ? (isone(denominator(x.val)) ? Int(numerator(x.val)) : Float64(x.val)) : x.val
+_jl(x::Num, env) = x.val isa Q ? (isone(denominator(x.val)) && abs(x.val) <= 2^53 ? Int(numerator(x.val)) : Float64(x.val)) : x.val
 function _jl(x::Const, env)
     x.name === :π && return :(π)
     x.name === :I && return :(im)
@@ -142,6 +142,7 @@ _jl(x::Deriv, env) = throw(ArgumentError("lambdify: cannot compile the derivativ
 
 A compiled Julia function of the symbols `vars` that computes `x` (a term or an
 array of terms). `lambdify(r*n*(1 - n/K), [n, r, K])(10.0, 1.0, 100.0)`.
+Integer arguments are converted to floating point, so powers cannot overflow.
 """
 function lambdify(x, vars::AbstractVector)
     args = [Symbol("_x", i) for i in eachindex(vars)]
@@ -151,5 +152,17 @@ function lambdify(x, vars::AbstractVector)
         body = :(reshape($body, $(size(x))))
     end
     f = Core.eval(@__MODULE__, Expr(:->, Expr(:tuple, args...), body))
-    return (xs...) -> Base.invokelatest(f, xs...)
+    return (xs...) -> Base.invokelatest(f, map(_floatarg, xs)...)
+end
+_floatarg(x) = x
+_floatarg(x::Integer) = float(x)
+
+function _numval(t::Term, d)
+    try
+        v = _ev(subs(t, d))
+        return v isa Number ? v : nothing
+    catch err
+        err isa InterruptException && rethrow()
+        return nothing
+    end
 end

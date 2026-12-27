@@ -32,11 +32,19 @@ subs(x::Term, ps::Pair...) = subs(x, Dict{Term,Term}(toterm(p.first) => toterm(p
 subs(x::Term, d::AbstractDict) = _subs(x, d isa Dict{Term,Term} ? d : Dict{Term,Term}(toterm(k) => toterm(v) for (k, v) in d))
 subs(x::Number, args...) = x
 subs(x::AbstractArray, args...) = map(y -> subs(y, args...), x)
+# functions f(expr, v, …) of three or more arguments that bind v in expr
+const _BINDERS = (:RootOf, :Sum, :Product, :Integral, :Limit)
 function _subs(x::Term, d)::Term
     haskey(d, x) && return d[x]
     x isa Union{Num,Const,Sym} && return x
+    if _isbinder(x) && haskey(d, x.args[2])
+        # args[2] is bound in args[1]: only the rest (the bounds) may contain it
+        inner = filter(p -> p.first != x.args[2], d)
+        return _fncall(x.head, Term[_subs(x.args[1], inner); x.args[2]; [_subs(a, d) for a in x.args[3:end]]])
+    end
     return _map(y -> _subs(y, d), x)
 end
+_isbinder(x::Term) = x isa Fn && x.head in _BINDERS && length(x.args) >= 3
 
 """
     free_symbols(x) -> Vector{Sym}
@@ -53,7 +61,18 @@ _syms!(s, ::Union{Num,Const}) = s
 _syms!(s, x::Add) = (foreach(p -> _syms!(s, p.first), x.terms); s)
 _syms!(s, x::Mul) = (foreach(p -> (_syms!(s, p.first); _syms!(s, p.second)), x.factors); s)
 _syms!(s, x::Pow) = (_syms!(s, x.base); _syms!(s, x.exp); s)
-_syms!(s, x::Fn) = (foreach(a -> _syms!(s, a), x.args); s)
+function _syms!(s, x::Fn)
+    if _isbinder(x)
+        inner = Set{Sym}()
+        _syms!(inner, x.args[1])
+        delete!(inner, x.args[2])
+        union!(s, inner)
+        foreach(a -> _syms!(s, a), x.args[3:end])
+    else
+        foreach(a -> _syms!(s, a), x.args)
+    end
+    return s
+end
 _syms!(s, x::Deriv) = (_syms!(s, x.f); foreach(p -> push!(s, p.first), x.vars); s)
 _syms!(s, x::AbstractArray) = (foreach(y -> _syms!(s, y), x); s)
 _syms!(s, ::Number) = s

@@ -12,6 +12,8 @@ function sign_of(x::Term)::UInt8
     s = _signset(x)
     _definite(s) && return s
     x isa Union{Num,Const,Sym} && return s
+    n = _numeric_sign(x)
+    n === nothing || return n
     for y in (_safe(factor, x), _safe(cancel, x), _safe(expand, x))
         y === nothing && continue
         t = s & _signset(y)
@@ -30,6 +32,75 @@ function sign_of(x::Term)::UInt8
     return s
 end
 sign_of(x::Number) = sign_of(toterm(x))
+
+# The sign of a real constant such as `sqrt(9985) - 85`, from its Float64 value and a bound
+# on the rounding error in it. `nothing` when `x` contains a symbol, or a function without
+# an error bound below, or when the value is too close to zero to tell.
+function _numeric_sign(x::Term)
+    r = _errval(x)
+    r === nothing && return nothing
+    v, e = r
+    (isfinite(v) && isfinite(e) && abs(v) > 2e) || return nothing
+    return v > 0 ? POS : NEG
+end
+
+const _EPS = 4eps(Float64)      # a few ulps for each operation
+
+# (value, bound on the absolute error), or nothing
+_errval(x::Term) = nothing
+_errval(x::Num) = (v = Float64(x.val); (v, _EPS * abs(v)))
+_errval(x::Const) = x.name === :π ? (Float64(π), _EPS * π) : nothing
+function _errval(x::Add)
+    v, e = _errval(Num(x.c))
+    for (t, k) in x.terms
+        r = _errval(t)
+        r === nothing && return nothing
+        c = Float64(k)
+        v += c * r[1]
+        e += abs(c) * r[2] + _EPS * (abs(c * r[1]) + abs(v))
+    end
+    return v, e
+end
+function _errval(x::Mul)
+    v, e = _errval(Num(x.c))
+    for (b, p) in x.factors
+        r = _errpow(b, p)
+        r === nothing && return nothing
+        e = abs(v) * r[2] + abs(r[1]) * e + e * r[2]
+        v *= r[1]
+        e += _EPS * abs(v)
+    end
+    return v, e
+end
+_errval(x::Pow) = _errpow(x.base, x.exp)
+function _errpow(b::Term, p::Term)
+    r, q = _errval(b), _errval(p)
+    (r === nothing || q === nothing) && return nothing
+    rel = r[2] / abs(r[1])
+    rel < 1e-3 || return nothing                    # also when the base may be zero
+    if r[1] < 0                                     # real only for an integer power
+        p isa Num && isinteger(p.val) || return nothing
+    end
+    d = 1.01 * abs(q[1]) * rel + 1.01 * q[2] * (abs(log(abs(r[1]))) + rel)   # error of p log b
+    d < 1e-3 || return nothing
+    v = p isa Num && isinteger(p.val) ? r[1]^Float64(p.val) : r[1]^q[1]
+    return v, abs(v) * (1.01 * d + _EPS)
+end
+function _errval(x::Fn)
+    x.head in (:exp, :log, :sin, :cos, :atan, :tanh) || return nothing
+    r = _errval(x.args[1])
+    r === nothing && return nothing
+    a, e = r
+    e < 1e-3 || return nothing
+    x.head === :exp && return (v = exp(a); (v, v * (1.01e + _EPS)))
+    if x.head === :log
+        a > 0 && e / a < 1e-3 || return nothing
+        v = log(a)
+        return v, 1.01e / a + _EPS * abs(v)
+    end
+    v = x.head === :sin ? sin(a) : x.head === :cos ? cos(a) : x.head === :atan ? atan(a) : tanh(a)
+    return v, e + _EPS * abs(v)                     # all have slope at most 1
+end
 _definite(s) = s == POS || s == NEG || s == ZER || s == (POS | ZER) || s == (NEG | ZER)
 
 function _safe(f, x)
@@ -74,13 +145,13 @@ means "not known", not "known false".
 @static if isdefined(Base, :ispositive)
     import Base: ispositive, isnegative
     @doc _SIGNDOC ispositive(x::Term) = sign_of(x) == POS
-    isnegative(x::Term) = sign_of(x) == NEG
+    @doc _SIGNDOC isnegative(x::Term) = sign_of(x) == NEG
 else
     @doc _SIGNDOC ispositive(x) = sign_of(x) == POS
-    isnegative(x) = sign_of(x) == NEG
+    @doc _SIGNDOC isnegative(x) = sign_of(x) == NEG
 end
-isnonnegative(x) = (s = sign_of(x); (s & (NEG | CPX)) == 0)
-isnonpositive(x) = (s = sign_of(x); (s & (POS | CPX)) == 0)
+@doc _SIGNDOC isnonnegative(x) = (s = sign_of(x); (s & (NEG | CPX)) == 0)
+@doc _SIGNDOC isnonpositive(x) = (s = sign_of(x); (s & (POS | CPX)) == 0)
 iszero_known(x) = sign_of(x) == ZER || iszero(cancel(toterm(x)))
 
 """

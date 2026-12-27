@@ -9,12 +9,6 @@ const _IREAL = SymInfo(true, false, nothing, false, nothing, false)
 const _IPOS = SymInfo(true, false, Q(0), true, nothing, false)
 _isym(name::Symbol, info::SymInfo = _IREAL) = Sym(gensym(name), info)
 
-# linear in x: (α, β) with u = αx + β, α ≠ 0
-function _linear(u::Term, x::Sym)
-    cs = polycoeffs(u, x)
-    (cs === nothing || length(cs) != 2 || iszero(cs[2]) || has(cs[2], x)) && return nothing
-    return (cs[2], cs[1])
-end
 
 # 1/α, with the denominator made real when α = a + b i
 function _cinv(α::Term)
@@ -247,8 +241,9 @@ function _im_subst(ctx, f::Term, x::Sym)
     return nothing
 end
 
+# not asin and atan: undoing u = sin(x) with x = asin(u) would go round in circles
 _invertible_kernel(u::Term, x::Sym) =
-    (u isa Fn && u.head in (:exp, :log, :sin, :cos, :tan, :asin, :atan) && _linear(u.args[1], x) !== nothing) ||
+    (u isa Fn && u.head in (:exp, :log, :sin, :cos, :tan) && _linear(u.args[1], x) !== nothing) ||
     (u isa Pow && _linear(u.base, x) !== nothing && !has(u.exp, x))
 
 # ---- Risch–Norman without trigonometric functions (they would become

@@ -408,6 +408,10 @@ for M in (:(AbstractMatrix{<:Term}), :(Matrix{<:Term}))
         LinearAlgebra.eigvals(A::$M) = _eigvals(A)
         LinearAlgebra.eigen(A::$M) = _eigen(A)
         LinearAlgebra.eigvecs(A::$M) = _eigvecs(A)
-        Base.:\(A::$M, b::AbstractVector) = linsolve(A, b)
     end
+end
+# not for every AbstractMatrix: LinearAlgebra has its own (generic) methods for the
+# structured types, and the two would be ambiguous
+for M in (:(StridedMatrix{<:Term}), :(LinearAlgebra.Adjoint{<:Term,<:StridedMatrix}), :(LinearAlgebra.Transpose{<:Term,<:StridedMatrix}))
+    @eval Base.:\(A::$M, b::AbstractVector) = linsolve(A, b)
 end

@@ -112,7 +112,7 @@ export simulate, cobweb, bifurcation_data, gillespie, markov_path, wright_fisher
 export DynamicsEdge, DynamicsGraph, dynamics_graph, PhaseData, phase_data, ternary_data
 export dynamicsplot, dynamicsplot!, phaseplot, phaseplot!, ternaryplot, ternaryplot!
 
-# compile the integrator while precompiling
-include("calculus/precompile.jl")
+# compile what people call first while precompiling
+include("precompile.jl")
 
 end

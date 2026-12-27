@@ -184,12 +184,28 @@ function _lrt_term(P::Term, S::Term, x::Sym, dP::Int)
         return lg + _mul((sq, _pow(2a, MONE), _log(_lognice(U + sq * V, x)) - _log(_lognice(U - sq * V, x))))
     end
     # higher degree: a sum over the roots
+    S = _monic_linear(S, P, x)
     out = Term[]
     for k in 1:dP
         α = RootOf(P, t, k)
         push!(out, _mul((α, _log(cancel(subs(S, t => α))))))
     end
     return _add(out)
+end
+
+# S(α, x) = c₁(α) x + c₀(α) as x + c₀/c₁ reduced modulo P(α) = 0 (they differ by a
+# constant factor). For real x its logarithm never crosses the branch cut, as that of
+# S itself can. Other S are returned as they are.
+function _monic_linear(S::Term, P::Term, x::Sym)
+    cs = polycoeffs(S, x)
+    (cs === nothing || length(cs) != 2) && return S
+    r = _terms2ups(Term[cs[1], cs[2], P], _TSYM)
+    r === nothing && return S
+    (c0, c1, p), g = r
+    s, _, h = ugcdex(c1, p)
+    udeg(h) == 0 || return S
+    _, ρ = udivrem(uscale(c0 * s, inv(ulc(h))), p)
+    return x + _up2term(ρ, _TSYM, g)
 end
 
 # a tidy argument for a logarithm of a polynomial in x: the numerator, with
